@@ -664,6 +664,15 @@ footer a {
   align-items: center;
 }
 
+a.lang-link, a.lang-link:visited {
+  color: #fadd4b;
+  text-decoration: none;
+  margin-right: 5px;
+  font-family: "Inter", sans-serif;
+  font-style: normal;
+  font-weight: bold;
+}
+
 @media (min-width: 768px) {
   .margin-16, .hero {
     padding: 0 80px;
@@ -743,15 +752,6 @@ footer a {
   .nav-yellow-link:visited {
     width: 32px;
     height: 32px;
-  }
-
-  a.lang-link, a.lang-link:visited {
-    color: #fadd4b;
-    text-decoration: none;
-    margin-right: 5px;
-    font-family: "Inter", sans-serif;
-    font-style: normal;
-    font-weight: bold;
   }
 
   .nav-logo-box {
