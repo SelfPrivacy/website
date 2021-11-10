@@ -208,15 +208,6 @@ textarea {
     text-decoration: underline;
   }
 
-  .git-link {
-    color: white;
-  }
-  
-  .git-link:visited {
-    color: white;
-    text-decoration: underline;
-  }
-
   a[href]::after {
     content: " (" attr(href) ")";
   }
@@ -356,6 +347,7 @@ textarea {
 .nav-yellow-link img {
   width: 100%;
   height: auto;
+  fill: #1D2934;
 }
 
 .w-25 {
@@ -497,6 +489,15 @@ body {
 
 .blue-border-img img {
   width: 100%;
+}
+
+.git-link {
+  color: white;
+}
+
+.git-link:visited {
+  color: white;
+  text-decoration: underline;
 }
 
 .header-p {
@@ -646,18 +647,21 @@ h2:last-of-type {
 }
 
 footer {
-  height: 40px;
+  height: 64px;
   background: #1D2934;
   display: flex;
   justify-content: center;
 }
 
 footer a img {
-  margin: 10px 2px;
+  width: 32px;
+  height: auto;
+  margin: 0 8px;
 }
 
 footer a {
-  display: block;
+  display: flex;
+  align-items: center;
 }
 
 @media (min-width: 768px) {

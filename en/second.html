@@ -1,5 +1,5 @@
 <!doctype html>
-<html class="no-js" lang="">
+<html class="no-js" lang="en">
 
 <head>
     <meta charset="utf-8">
@@ -12,7 +12,6 @@
     <meta property="og:url" content="">
     <meta property="og:image" content="">
 
-    <!-- Place favicon.ico in the root directory -->
     <link rel="stylesheet" href="../font/stylesheet.css">
     <link rel="stylesheet" href="../css/normalize.css">
     <link rel="stylesheet" href="../css/main.css">
@@ -22,17 +21,14 @@
 </head>
 
 <body>
-
-    <!-- Add your site or application content here -->
-
-
-
     <div class="nav">
         <div class="flex-box-wrap max-width">
             <div class="w-25">
-                <div class="nav-logo-box">
-                    <img src="../img/Logo.png" alt="">
-                </div>
+                <a href="index.html">
+                    <div class="nav-logo-box">
+                        <img src="../img/logos/self-privacy.png" alt="SelfPrivacy">
+                    </div>
+                </a>
             </div>
             <div class="w-50">
                 <div>
@@ -43,13 +39,13 @@
             </div>
             <div class="w-25">
                 <div class="flex-box-wrap jc-fe">
-                    <a href="https://selfprivacy.org/en/index.html">en</a>
-                    <a href="https://selfprivacy.org/">ru</a>
+                    <!-- <a href="https://selfprivacy.org/en/index.html">en</a> -->
+                    <a class="lang-link" href="../second.html">ru</a>
                     <a class="nav-yellow-link" href="https://social.selfprivacy.org">
-                        <img src="../img/Twitter%20Logo.svg" alt="">
+                        <img src="../img/logos/fediverse-yellow.svg" alt="Fediverse">
                     </a>
                     <a class="nav-yellow-link" href="https://git.selfprivacy.org">
-                        <img src="../img/Vector.svg" alt="">
+                        <img src="../img/logos/git-yellow.svg" alt="Git">
                     </a>
                 </div>
             </div>
@@ -189,9 +185,7 @@
                 Enabled 2FA? Then let's proceed to the most interesting part!
             </p>
             <div class="blue-border-img">
-
-                <img src="../img/nc-buy-domain.gif" alt="gif">
-
+                <img src="../img/screencasts/nc-buy-domain.gif" alt="gif">
             </div>
 
             <p class="bottom-p pb-25">
@@ -235,7 +229,7 @@
             </p>
 
             <div class="blue-border-img">
-                <img src="../img/add-domain-to-cf.gif" alt="gif">
+                <img src="../img/screencasts/add-domain-to-cf.gif" alt="gif">
             </div>
 
             <p class="bottom-p">
@@ -246,7 +240,7 @@
             </p>
 
             <div class="blue-border-img">
-                <img src="../img/nc-to-cf.gif" alt="gif">
+                <img src="../img/screencasts/nc-to-cf.gif" alt="gif">
             </div>
 
             <p class="bottom-p">
@@ -310,27 +304,29 @@
                     <li>In the leftmost field of the new line, we select, similar to the last line — <b>Zone</b>. In the
                         center — a little different.
                         Here we choose the same as in the left — <b>Zone</b>. In the rightmost field, select
-                        <b>Read</b>.</li>
+                        <b>Read</b>.
+                    </li>
                     <li>Next we look at <b>Zone Resources</b>. Under this inscription there is a line with two fields.
                         The left must have <b>Include</b> and the right must have <b>Specific Zone</b>. Once you select
                         <b>Specific Zone</b>, another field appears on the right. We choose our domain in it.
                     </li>
                     <li>We flick to the bottom and press the blue <b>Continue to Summary</b> button.</li>
                     <li>We're checking to see if we got everything right. A similar string must be present: Domain —
-                        <b>DNS:Edit, Zone:Read.</b></li>
+                        <b>DNS:Edit, Zone:Read.</b>
+                    </li>
                     <li>Click on <b>Create Token.</b></li>
                     <li>We copy the created token, and save it in a reliable place (preferably in the <a
                             href="https://keepassxc.org/download/">password manager</a>).</li>
                 </ul>
 
-                <img src="../img/CloudFlare.gif" alt="gif">
+                <img src="../img/screencasts/CloudFlare.gif" alt="gif">
 
                 <p class="header-p">
                     Hetzner
                 </p>
 
                 <ul>
-                    <li>Visit the following<a href="https://console.hetzner.cloud/">link</a> and authorize in the
+                    <li>Visit the following <a href="https://console.hetzner.cloud/">link</a> and authorize in the
                         previously created account.</li>
                     <li>We go into the project we created. If there is none, then we create.</li>
                     <li>Point the mouse to the side panel. It should open by showing us menu items. We are interested
@@ -356,7 +352,7 @@
                     </li>
                 </ul>
 
-                <img src="../img/Hetzner.gif" alt="gif">
+                <img src="../img/screencasts/Hetzner.gif" alt="gif">
 
                 <p class="header-p">
                     Backblaze B2
@@ -374,46 +370,26 @@
                     </li>
                 </ul>
 
-                <img src="../img/Backblaze.GIF" alt="gif">
+                <img src="../img/screencasts/Backblaze.gif" alt="gif">
 
                 <p class="header-p">
                     🎉 Congratulations. Now you are ready to use private services.
                 </p>
-
             </div>
-
         </div>
     </div>
 
-
-
     <footer>
         <a href="https://social.selfprivacy.org">
-            <img src="img/Twitter-Logo.svg" alt="">
+            <img src="../img/logos/fediverse-blue.svg" alt="Fediverse">
         </a>
         <a href="https://t.me/selfprivacy">
-            <img src="img/Telegram%20Logo.svg" alt="">
+            <img src="../img/logos/telegram.svg" alt="Telegram">
         </a>
         <a href="https://git.selfprivacy.org">
-            <img src="img/GitHub%20Logo.svg" alt="">
+            <img src="../img/logos/git-blue.svg" alt="Git">
         </a>
     </footer>
-
-
-
-
-
-
-    <!--<script src="js/vendor/modernizr-3.11.2.min.js"></script>
-<script src="js/plugins.js"></script>
-<script src="js/main.js"></script>
--->
-    <!-- Google Analytics: change UA-XXXXX-Y to be your site's ID. -->
-    <!--<script>
-  window.ga = function () { ga.q.push(arguments) }; ga.q = []; ga.l = +new Date;
-  ga('create', 'UA-XXXXX-Y', 'auto'); ga('set', 'anonymizeIp', true); ga('set', 'transport', 'beacon'); ga('send', 'pageview')
-</script>
-<script src="https://www.google-analytics.com/analytics.js" async></script>-->
 </body>
 
 </html>
