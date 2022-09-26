@@ -1,3 +1,5 @@
 public/
 resources/
+vid/
+.well-known/
 .hugo_build.lock
