@@ -1,2 +1,5 @@
-.idea/
-.DS_Store
+public/
+resources/
+vid/
+.well-known/
+.hugo_build.lock
