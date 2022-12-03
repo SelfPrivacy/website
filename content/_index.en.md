@@ -37,8 +37,8 @@ Platform on user's hosting provider for deploying private services, managed via 
 <a class="download-btn" href="https://f-droid.org/en/packages/pro.kherel.selfprivacy/">Download from F-Droid</a>
 <a class="download-btn color-grey" href="second">Detailed manual</a>
 <p class="paragraph"><a class="git-link" href="https://git.selfprivacy.org/kherel/selfprivacy.org.app/releases/latest">.APK, Linux, Windows, macOS</a></p>
-<p class="paragraph"><a class="git-link" href="https://fdroid.selfprivacy.org">Our F-Droid repository</a></p>
-<p class="paragraph"><a class="git-link" href="https://git.selfprivacy.org">Source code</a></p>
+<p class="paragraph"><a class="git-link" href="https://git.selfprivacy.org/explore/repos">Our F-Droid repository</a></p>
+<p class="paragraph"><a class="git-link" href="м">Source code</a></p>
 </div>
 </div>
 </div>
