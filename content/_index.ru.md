@@ -38,7 +38,7 @@ images: ["brand.png"]
 <a class="download-btn color-grey" href="second">Подробная инструкция</a>
 <p class="paragraph"><a class="git-link" href="https://git.selfprivacy.org/kherel/selfprivacy.org.app/releases/latest">.APK, Linux, Windows, macOS</a></p>
 <p class="paragraph"><a class="git-link" href="https://fdroid.selfprivacy.org">Наш F-Droid репозиторий</a></p>
-<p class="paragraph"><a class="git-link" href="https://git.selfprivacy.org">Исходный код</a></p>
+<p class="paragraph"><a class="git-link" href="https://git.selfprivacy.org/explore/repos">Исходный код</a></p>
 </div>
 </div>
 </div>
