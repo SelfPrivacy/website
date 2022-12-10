@@ -13,7 +13,7 @@ images: ["brand.png"]
 </div>
 <div class="hero-second-block">
 <h3 class="paragraph">
-SelfPrivacy it's a platform on user's hosting provider for deploying private services, managed via mobile application.
+SelfPrivacy is a platform on user's hosting provider for deploying private services, managed via mobile application.
 </h3>
 <div class="img-box-slider">
 <div class="side-screens">
