@@ -12,9 +12,9 @@ images: ["brand.png"]
 </div>
 </div>
 <div class="hero-second-block">
-<p class="paragraph">
-Platform on user's hosting provider for deploying private services, managed via mobile application.
-</p>
+<h3 class="paragraph">
+SelfPrivacy is a platform on user's hosting provider for deploying private services, managed via mobile application.
+</h3>
 <div class="img-box-slider">
 <div class="side-screens">
 <img src="/images/screenshots/1-en.png" alt="Digital independence, available to all of us">

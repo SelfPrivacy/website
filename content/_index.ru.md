@@ -12,9 +12,9 @@ images: ["brand.png"]
 </div>
 </div>
 <div class="hero-second-block">
-<p class="paragraph">
-Платформа на хостинге пользователя для разворачивания приватных сервисов, управляемых мобильным приложением.
-</p>
+<h3 class="paragraph">
+SelfPrivacy - это платформа на хостинге пользователя для разворачивания приватных сервисов, управляемых мобильным приложением.
+</h3>
 <div class="img-box-slider">
 <div class="side-screens">
 <img src="/images/screenshots/1-ru.png" alt="Цифровая независимость доступна каждому">
