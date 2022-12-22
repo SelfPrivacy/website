@@ -1,6 +1,6 @@
 baseURL = 'https://selfprivacy.org/'
 title = 'SelfPrivacy'
-defaultContentLanguage = 'ru'
+defaultContentLanguage = 'en'
 
 [params]
 description = 'Self-hosted services without pain'
