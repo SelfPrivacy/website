@@ -1,5 +1,5 @@
-public/
+/public
 resources/
-vid/
-.well-known/
+node_modules/
+package-lock.json
 .hugo_build.lock

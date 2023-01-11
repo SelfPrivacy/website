@@ -1,0 +1,180 @@
++++
+title = "SelfPrivacy"
+linkTitle = "SelfPrivacy"
+
++++
+
+{{< blocks/section color="dark" type="section" >}}
+	<div class="row">
+		<div class="col-xs-12 col-md-4">
+			<div class="container rounded">
+				<div id="screenshotsCarouselControls" class="carousel slide" data-ride="carousel">
+					<ol class="carousel-indicators">
+						<li data-target="#screenshotsCarouselControls" data-slide-to="0"></li>
+						<li data-target="#screenshotsCarouselControls" data-slide-to="1"></li>
+						<li data-target="#screenshotsCarouselControls" data-slide-to="2" class="active"></li>
+						<li data-target="#screenshotsCarouselControls" data-slide-to="3"></li>
+						<li data-target="#screenshotsCarouselControls" data-slide-to="4"></li>
+					  </ol>
+				  <div class="carousel-inner rounded">
+					<div class="carousel-item">
+					  <img class="d-block w-100" src="/images/screenshots/1-en.png" alt="First slide">
+					</div>
+					<div class="carousel-item">
+					  <img class="d-block w-100" src="/images/screenshots/2-en.png" alt="Second slide">
+					</div>
+					<div class="carousel-item active">
+					  <img class="d-block w-100" src="/images/screenshots/3-en.png" alt="Third slide">
+					</div>
+					  <div class="carousel-item">
+					  <img class="d-block w-100" src="/images/screenshots/4-en.png" alt="Third slide">
+					</div>
+					  <div class="carousel-item">
+					  <img class="d-block w-100" src="/images/screenshots/5-en.png" alt="Third slide">
+					</div>
+				  </div>
+				  <a class="carousel-control-prev" href="#screenshotsCarouselControls" role="button" data-slide="prev">
+					<span class="carousel-control-prev-icon" aria-hidden="true"></span>
+					<span class="sr-only">Previous</span>
+				  </a>
+				  <a class="carousel-control-next" href="#screenshotsCarouselControls" role="button" data-slide="next">
+					<span class="carousel-control-next-icon" aria-hidden="true"></span>
+					<span class="sr-only">Next</span>
+				  </a>
+				</div>
+			</div>
+ 		</div>
+		<div class="col-xs-12 col-md-8 my-auto">
+			<div class="container my-4">
+				<h1>
+					SelfPrivacy app allows you to set up self-hosted services and manage them.
+				</h1>
+				<a class="btn btn-lg btn-primary mb-4 mt-4 btn-block sp-button-shadow sp-button-big-padding" href="{{< relref "/download" >}}">
+					Download
+				</a>
+			</div>
+		</div>
+</div>
+{{< /blocks/section >}}
+
+{{< blocks/section color="white" type="section" >}}
+	<div class="row w-100">
+		<h2 class="mx-auto text-center">Your personal services</h2>
+	</div>
+
+	<div class="row w-100 mt-5 mb-3">
+		<h3 class="mx-auto text-center">For serious business</h3>
+	</div>
+
+	<div class="row justify-content-md-center">
+		<div class="col-md-4 col-xs-12 sp-services-row">
+			{{< landing-service "/images/services/email.svg" "E-mail" >}}
+				<p class="card-text">Unlimited mailboxes amount for a company or family.</p>
+			{{< /landing-service >}}
+		</div>
+
+		<div class="col-md-4 col-xs-12 sp-services-row">
+			{{< landing-service "/images/services/nextcloud.svg" "Cloud storage" >}}
+				<p class="card-text">Nextcloud is a private and functional replacement for Dropbox and G-drive.</p>
+			{{< /landing-service >}}
+		</div>
+
+		<div class="col-md-4 col-xs-12 sp-services-row">
+			{{< landing-service "/images/services/gitea.svg" "Git repository" >}}
+				<p class="card-text">Gitea is an excellent analogue of Github, which belongs to you, not Microsoft.</p>
+			{{< /landing-service >}}
+		</div>
+	</div>
+
+	<div class="row w-100 mt-5 mb-3">
+		<h3 class="mx-auto text-center">For entertainment and communication</h3>
+	</div>
+
+	<div class="row justify-content-md-center">
+		<div class="col-md-4 col-xs-12 sp-services-row">
+			{{< landing-service "/images/services/deltachat.svg" "Messenger" >}}
+				<p class="card-text">The most private messenger is the one with the server part located on your personal server. That's what makes DeltaChat more private than Telegram and Signal.</p>
+			{{< /landing-service >}}
+		</div>
+
+		<div class="col-md-4 col-xs-12 sp-services-row">
+			{{< landing-service "/images/services/pleroma.svg" "Decentralized social network" >}}
+				<p class="card-text">Pleroma is a social network where you decide who to block and what to publish. No more advertising and surveillance.</p>
+			{{< /landing-service >}}
+		</div>
+
+		<div class="col-md-4 col-xs-12 sp-services-row">
+			{{< landing-service "/images/services/jitsi.svg" "Videomeet" >}}
+				<p class="card-text">Zoom and Google-meet are no longer needed when there is a Jitsi-meet. Very simple and convenient video conferencing solution. </p>
+			{{< /landing-service >}}
+		</div>
+	</div>
+
+
+	<div class="row w-100 mt-5 mb-3">
+		<h3 class="mx-auto text-center">For a good life</h3>
+	</div>
+
+	<div class="row justify-content-md-center">
+		<div class="col-md-4 col-xs-12 sp-services-row">
+			{{< landing-service "/images/services/openconnect.svg" "VPN for all of your friends and relatives devices" >}}
+				<p class="card-text">No public VPN can be private, just those one which is on your server. OpenConnect — connect an unlimited number of devices.</p>
+			{{< /landing-service >}}
+		</div>
+
+		<div class="col-md-4 col-xs-12 sp-services-row">
+			{{< landing-service "/images/services/bitwarden.svg" "Password Manager" >}}
+				<p class="card-text">Passwords no longer need to be remembered, copied between devices, invented or entered manually.</p>
+				<p class="card-text">Bitwarden is a trusted password manager for all devices.</p>
+			{{< /landing-service >}}
+		</div>
+	</div>
+{{< /blocks/section >}}
+
+{{< blocks/section color="white" type="section" >}}
+	<div class="row w-100">
+		<h2 class="mx-auto text-center">Advantages</h2>
+	</div>
+
+	{{< landing-feature privacy "Privacy" >}}
+		<p class="card-text">No registration, cookies or telemetry.</p>
+	{{< /landing-feature >}}
+
+	{{< landing-feature zerotrust "Zero trust" "right">}}
+		<p class="card-text">SelfPrivacy is developed on the «zero trust» principle, even in relation to SelfPrivacy developers. That means you're the sole owner of your data.</p>
+	{{< /landing-feature >}}
+
+	{{< landing-feature security "Security">}}
+		<p class="card-text">Open source. The $2,000 reward for RCE vulnerability significantly increases security compared to conventional self-hosted solutions.</p>
+	{{< /landing-feature >}}
+
+	{{< landing-feature simplicity "Simplicity" "right">}}
+		<p class="card-text">It is simple. Without console, complicated instructions, monitoring and involvement of specialists.</p>
+	{{< /landing-feature >}}
+
+	{{< landing-feature arrow "No license agreements">}}
+		<p class="card-text">What is written in the license agreements that you accept without reading? It says that you allow companies to do anything with your data. SelfPrivacy has no license agreements.</p>
+	{{< /landing-feature >}}
+
+	{{< landing-feature coolhack3r "Save your time and money" "right">}}
+		<p class="card-text">How to save $500 or two weeks of your life? Will it take the same time and money for a specialist to set everything up from scratch?</p>
+		<p class="card-text">SelfPrivacy team works continuously to speed up and simplify this process to a few clicks.</p>
+		<p class="card-text">Now anyone will be capable to set up their own data center.</p>
+	{{< /landing-feature >}}
+
+	{{< landing-feature thisisfine "Functionality">}}
+		<p class="card-text">Your data will not be lost thanks to regular automatic backups to a separate data center. </p>
+	{{< /landing-feature >}}
+
+	{{< landing-feature smartphonecomparison "Independence" "right">}}
+		<p class="card-text">Your communications on the internet no longer depend on Google, Facebook, Amazon and others E-Corps.</p>
+		<p class="card-text">Your services, your rules! You will not be blocked or disabled, accidentally or for any other reason. Your infrastructure and data will always remain with you.</p>
+	{{< /landing-feature >}}
+
+	{{< landing-feature datactrl "Data control">}}
+		<p class="card-text">Why do corporations need your data? To make you buy more and vote as they want. With SelfPrivacy, only you have your data.</p>
+	{{< /landing-feature >}}
+
+{{< /blocks/section >}}
+
+
