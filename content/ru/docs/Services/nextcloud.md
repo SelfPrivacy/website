@@ -5,6 +5,10 @@ description: >
   Nextcloud is a self-hosted file sharing and collaboration platform.
 ---
 
+{{% pageinfo %}}
+This article is a stub. More information will be added soon.
+{{% /pageinfo %}}
+
 # Authentication
 
 When creating a server, `admin` Nextcloud user is created with the password you've used for

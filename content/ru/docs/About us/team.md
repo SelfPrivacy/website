@@ -2,6 +2,7 @@
 title: "Team"
 date: 2017-01-05T
 weight: 3
+draft: true
 description: >
   Our team, contributors and like-minded people.
 ---
@@ -10,8 +11,11 @@ description: >
 
 International team of independent professionals:
 - [Zholnay Kirill](https://s.zholnay.name/@kirill) - Founder/CEO/CISO. For more than 15 years builds and protects corporate infrastructure in medium and large companies
-- **ilchub** - core-team DevOps, Backend-dev
-- **kherel** - core-team Flutter dev
+- **Inex Code** - core-team full-stack developer
+- **NaiJi** - core-team Flutter developer
+- **Dettlaff** - core-team backend developer
+- **ilchub** - DevOps, Backend developer
+- **kherel** - Flutter developer
 - **nikolai** - QA Engeneer
 - and a lot of cool cotributors and [volonteers]
 

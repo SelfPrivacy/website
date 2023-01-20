@@ -5,6 +5,10 @@ description: >
   Self-hosted e-mail service.
 ---
 
+{{% pageinfo %}}
+This article is a stub. More information will be added soon.
+{{% /pageinfo %}}
+
 ## Authentication
 
 Users from the "users" tab of your app are used.
