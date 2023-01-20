@@ -5,3 +5,6 @@ description: >
   Bitwarden is a self-hosted password manager.
 ---
 
+{{% pageinfo %}}
+This article is a stub. More information will be added soon.
+{{% /pageinfo %}}

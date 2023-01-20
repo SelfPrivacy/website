@@ -5,6 +5,9 @@ description: >
   Pleroma is a self-hosted microblogging platform.
 ---
 
+{{% pageinfo %}}
+This article is a stub. More information will be added soon.
+{{% /pageinfo %}}
 
 _Substitute to: Twitter_
 

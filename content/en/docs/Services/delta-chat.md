@@ -5,6 +5,9 @@ description: >
   Delta Chat is an encrypted messaging app that uses email as transport.
 ---
 
+{{% pageinfo %}}
+This article is a stub. More information will be added soon.
+{{% /pageinfo %}}
 
 Messengers like Telegram, Signal, Whatsapp can't be private due to the peculiarities of architecture - centralization. And peer-to-peer (p2p) services like tox consume too many resources and are inconvenient to use on a mobile device. The best solution is to use **our own** server.
 - **Delta.Chat** - uses your personal email server
