@@ -48,7 +48,7 @@ It may seem undeveloped or outdated to some. But it has the advantage of simplic
 - Mozilla Thunderbird
 - FairEmail (Android)
 - ? (iOS)
-- ? (PinePhone)
+- ? (PinePhoe)
 
 ## Tips
 - Email [over 50 years old](https://habr.com/ru/company/timeweb/blog/580830/). In IT, it's a sign of technology maturity and reliability.

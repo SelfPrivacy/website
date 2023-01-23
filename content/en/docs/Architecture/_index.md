@@ -9,7 +9,7 @@ description: >
 
 Yes, you could use kubernetes. But why when immutability is ensured by NixOS?
 
-**Stack**: [NixOS](https://nixos.org/), python, flutter
+**Stack**: [NixOS](https://nixos.org/), Python (backend, server part), Flutter (user application).
 
 ## Mobile app ##
 Flutter/Dart was chosen because of the speed and smoothness of the UI and cross-platform.
