@@ -1,0 +1,9 @@
+{{ $illustration := .Get 0 }}
+{{ $title := .Get 1 }}
+<div class="card sp-service-card h-100">
+    <img class="card-img-top rounded-img sp-service-icon" src="{{ $illustration }}" alt="{{ $title }}">
+    <div class="card-body">
+        <h4 class="card-title">{{ $title }}</h4>
+        {{ .Inner }}
+    </div>
+</div>

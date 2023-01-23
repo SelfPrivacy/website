@@ -1,0 +1,86 @@
+.td-navbar {
+  background: $dark;
+  min-height: 5rem;
+  .navbar-brand__name {
+    display: none;
+  }
+  .nav-link {
+    font-weight: 600;
+  }
+}
+
+
+
+
+@media (min-width: 768px)  {
+  .td-sidebar {
+    padding-top: 5rem;
+  }
+  .td-404 main, .td-main main {
+    padding-top: 6.5rem;
+  }
+  .td-sidebar-toc {
+    padding-top: 2.75rem;
+  }
+}
+
+.rounded-img {
+  border-radius: 1rem;
+}
+
+.sp-button-shadow {
+  box-shadow: 0px -0.5rem 0px 0px rgba(0, 0, 0, 0.1) inset;
+}
+
+.sp-button-big-padding {
+  padding-bottom: 1rem;
+  padding-top: 0.8rem;
+  font-weight: 600;
+}
+
+.sp-feature-title {
+  font-weight: 600;
+}
+
+.sp-footer {
+  .nav-link {
+    font-weight: 600;
+    padding: 0.3rem 0;
+    color: $navbar-dark-color;
+
+    &:hover {
+      color: $navbar-dark-hover-color;
+    }
+
+    &:active {
+      color: $navbar-dark-active-color;
+    }
+
+    &:disabled {
+      color: $navbar-dark-disabled-color;
+    }
+  }
+}
+
+.sp-service-icon {
+  margin-top: -4rem;
+  max-width: 12rem;
+  max-height: 8rem;
+  margin-left: 2rem;
+  width: max-content;
+}
+
+.sp-service-card {
+  background: #FFFFFF;
+  box-shadow: 0 8px 8px rgba(0, 0, 0, 0.25);
+  border-radius: 10px;
+  border: none;
+}
+
+.sp-services-row {
+  margin-top: 6rem;
+}
+
+.tab-content .tab-pane {
+  max-width: 100% !important;
+}
