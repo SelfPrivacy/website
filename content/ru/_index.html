@@ -71,19 +71,19 @@ linkTitle = "SelfPrivacy"
 
 			<div class="row justify-content-md-center">
 				<div class="col-md-4 col-xs-12 sp-services-row">
-					{{< landing-service "/images/services/email.svg" "Электронная почта">}}
+					{{< landing-service "/images/services/email.svg" "Электронная почта" >}}
 						<p class="card-text">Для семьи или компании с неограниченным количеством почтовых ящиков.</p>
 						{{< /landing-service>}}
 				</div>
 
 				<div class="col-md-4 col-xs-12 sp-services-row">
-					{{< landing-service "/images/services/nextcloud.svg" "Файловое облако">}}
+					{{< landing-service "/images/services/nextcloud.svg" "Файловое облако" >}}
 						<p class="card-text">Nextcloud — приватная и функциональная замена Dropbox и G-drive.</p>
 						{{< /landing-service>}}
 				</div>
 
 				<div class="col-md-4 col-xs-12 sp-services-row">
-					{{< landing-service "/images/services/gitea.svg" "Git-репозиторий ">}}
+					{{< landing-service "/images/services/gitea.svg" "Git-репозиторий" >}}
 						<p class="card-text">Gitea — отличный аналог Github, который принадлежит вам, а не Microsoft.
 						</p>
 						{{< /landing-service>}}
@@ -96,7 +96,7 @@ linkTitle = "SelfPrivacy"
 
 			<div class="row justify-content-md-center">
 				<div class="col-md-4 col-xs-12 sp-services-row">
-					{{< landing-service "/images/services/deltachat.svg" "Мессенджер">}}
+					{{< landing-service "/images/services/deltachat.svg" "Мессенджер" >}}
 						<p class="card-text">Самый приватный мессенджер — это тот, у которого серверная часть находится
 							под вашим контролем. Это делает DeltaChat
 							приватнее Telegram и Signal.</p>
@@ -104,7 +104,7 @@ linkTitle = "SelfPrivacy"
 				</div>
 
 				<div class="col-md-4 col-xs-12 sp-services-row">
-					{{< landing-service "/images/services/pleroma.svg" "Децентрализованная социальная сеть ">}}
+					{{< landing-service "/images/services/pleroma.svg" "Децентрализованная социальная сеть" >}}
 						<p class="card-text">Pleroma — социальная сеть в которой вы решаете, кого заблокировать и что
 							публиковать. Никакой больше рекламы и слежки.</p>
 						{{< /landing-service>}}
@@ -125,7 +125,7 @@ linkTitle = "SelfPrivacy"
 
 			<div class="row justify-content-md-center">
 				<div class="col-md-4 col-xs-12 sp-services-row">
-					{{< landing-service "/images/services/openconnect.svg" "VPN для друзей и близких>}}
+					{{< landing-service "/images/services/openconnect.svg" "VPN для друзей и близких" >}}
 				<p class=" card-text">Ни один публичный VPN не может быть приватным, если только он не расположен на вашем сервере.
 						OpenConnect — подключайте
 						неограниченное количество устройств.</p>
@@ -133,96 +133,57 @@ linkTitle = "SelfPrivacy"
 				</div>
 
 				<div class="col-md-4 col-xs-12 sp-services-row">
-					{{< landing-service "/images/services/bitwarden.svg" "Менеджер паролей">}}
+					{{< landing-service "/images/services/bitwarden.svg" "Менеджер паролей" >}}
 						<p class="card-text">Пароли больше не нужно запоминать, копировать между устройствами,
 							придумывать или вводить вручную.</p>
 						<p class="card-text">Bitwarden — надежный менеджер паролей для всех устройств.</p>
 						{{< /landing-service>}}
 				</div>
 			</div>
-			{{< /blocks/section>}}
+{{< /blocks/section>}}
 
-				{{< blocks/section color="white" type="section">}}
-					<div class="row w-100">
-						<h2 class="mx-auto text-center">Преимущества</h2>
-					</div>
+{{< blocks/section color="white" type="section">}}
+	<div class="row w-100">
+		<h2 class="mx-auto text-center">Преимущества</h2>
+	</div>
 
-					{{< landing-feature privacy "Приватность">}}
-						<p class="card-text">Без регистрации, куков, телеметрии, логов, гугл аналитики и облаков.</p>
-						{{< /landing-feature>}}
+	{{< landing-feature privacy "Приватность">}}
+		<p class="card-text">Без регистрации, куков, телеметрии, логов, гугл аналитики и облаков.</p>
+	{{< /landing-feature>}}
 
-							{{< landing-feature zerotrust "Нулевое доверие" "right">}}
-								<p class="card-text">SelfPrivacy разработан по принципу "нулевого доверия", даже к самим
-									разработчикам SelfPrivacy. Это значит, что вы —
-									единственный владелец своих данных.
+	{{< landing-feature zerotrust "Нулевое доверие" "right">}}
+		<p class="card-text">SelfPrivacy разработан по принципу "нулевого доверия", даже к самим разработчикам SelfPrivacy. Это значит, что вы — единственный владелец своих данных.</p>
+	{{< /landing-feature>}}
 
-									Простота</p>
-								{{< /landing-feature>}}
+	{{< landing-feature security "Безопасность">}}
+		<p class="card-text">Открытый код. Вознаграждение $2000 за RCE-уязвимость значительно повышает безопасность в сравнении с обычными self-hosted решениями.</p>
+	{{< /landing-feature>}}
 
-									{{< landing-feature security "Безопасность">}}
-										<p class="card-text">Открытый код. Вознаграждение $2000 за RCE-уязвимость
-											значительно повышает безопасность в сравнении с обычными
-											self-hosted решениями.</p>
-										{{< /landing-feature>}}
+	{{< landing-feature simplicity "Простота" "right">}}
+		<p class="card-text">Это работает просто. Без консоли, сложных инструкций, мониторинга и привлечения специалистов.</p>
+	{{< /landing-feature>}}
 
-											{{< landing-feature simplicity "Простота " "right">}}
-												<p class="card-text">Это работает просто. Без консоли, сложных
-													инструкций, мониторинга и привлечения специалистов.</p>
-												{{< /landing-feature>}}
+	{{< landing-feature arrow "Без лицензионных соглашений">}}
+		<p class="card-text">Что написано в лицензионных соглашениях, которые вы принимаете, не читая? Там написано, что с вашими данными можно делать что угодно. В SelfPrivacy нет лицензионных соглашений.</p>
+	{{< /landing-feature>}}
 
-													{{< landing-feature arrow "Без лицензионных соглашений">}}
-														<p class="card-text">Что написано в лицензионных соглашениях,
-															которые вы принимаете, не читая? Там написано, что с вашими
-															данными можно
-															делать что угодно. В SelfPrivacy нет лицензионных
-															соглашений.</p>
-														{{< /landing-feature>}}
+	{{< landing-feature coolhack3r "Экономия времени, денег и сил" "right">}}
+		<p class="card-text">Как сэкономить $500 или две недели жизни? Столько понадобится времени и денег специалисту, чтобы настроить все самому с нуля?</p>
+		<p class="card-text">Команда SelfPrivacy непрерывно работает, чтобы ускорить и упростить этот процесс до нескольких кликов.</p>
+		<p class="card-text">Теперь создание личного дата-центра под силу любому желающему.</p>
+	{{< /landing-feature>}}
 
-															{{< landing-feature
-																coolhack3r "Save your time and money" "right">}}
-																<p class="card-text">Как сэкономить $500 или две недели
-																	жизни? Столько понадобится времени и денег
-																	специалисту, чтобы настроить все самому с
-																	нуля?</p>
-																<p class="card-text">Команда SelfPrivacy непрерывно
-																	работает, чтобы ускорить и упростить этот процесс до
-																	нескольких кликов.</p>
-																<p class="card-text">Теперь создание личного дата-центра
-																	под силу любому желающему.</p>
-																{{< /landing-feature>}}
+	{{< landing-feature thisisfine "Функционал">}}
+		<p class="card-text">Ваши данные никуда не пропадут благодаря регулярному автоматическому резервному копированию в отдельный дата-центр.</p>
+	{{< /landing-feature>}}
 
-																	{{< landing-feature thisisfine "Функционал">}}
-																		<p class="card-text">аши данные никуда не
-																			пропадут благодаря регулярному
-																			автоматическому резервному копированию в
-																			отдельный дата-центр.</p>
-																		{{< /landing-feature>}}
+	{{< landing-feature smartphonecomparison "Независимость" "right" >}}
+		<p class="card-text">Ваши коммуникации в интернете не зависят от Google, Facebook, Amazon и прочих мегакорпораций.</p>
+		<p class="card-text">Ваши сервисы — ваши правила! Вас не заблокируют, не отключат, случайно или по какой-либо другой причине. Ваша инфраструктура и данные всегда останутся с вами.</p>
+	{{< /landing-feature>}}
 
-																			{{< landing-feature
-																				smartphonecomparison "Независимость" "right">
-																				}}
-																				<p class="card-text">Ваши коммуникации в
-																					интернете не зависят от Google,
-																					Facebook, Amazon и прочих
-																					мегакорпораций.</p>
-																				<p class="card-text">Ваши сервисы — ваши
-																					правила! Вас не заблокируют, не
-																					отключат, случайно или по какой-либо
-																					другой причине. Ваша
-																					инфраструктура и данные всегда
-																					останутся с вами.</p>
-																				{{< /landing-feature>}}
+	{{< landing-feature datactrl "Контроль данных">}}
+		<p class="card-text">Почему корпорациям так нужны ваши данные? Чтобы больше покупали, чтобы Вы голосовали, как им нужно. В SelfPrivacy ваши данные остаются только у вас.</p>
+	{{< /landing-feature>}}
 
-																					{{< landing-feature
-																						datactrl "Контроль данных">}}
-																						<p class="card-text">Почему
-																							корпорациям так нужны ваши
-																							данные? Чтобы больше
-																							покупали, чтобы Вы
-																							голосовали, как им нужно. В
-																							SelfPrivacy ваши
-																							данные остаются только у
-																							вас.</p>
-																						{{< /landing-feature>}}
-
-																							{{< /blocks/section>}}
+{{< /blocks/section>}}
