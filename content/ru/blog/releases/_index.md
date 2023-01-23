@@ -1,7 +1,7 @@
 
 ---
-title: "New Releases"
-linkTitle: "Releases"
+title: "Новые версии"
+linkTitle: "Релизы"
 weight: 20
 ---
 
