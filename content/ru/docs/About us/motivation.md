@@ -6,15 +6,15 @@ description: >
   Why we do it and what we want to achieve.
 ---
 
-Every internet user is forced to use centralized services sacrificing privacy and personal freedoms:
-- Accepts incomprehensible licenses
-- Endures ads
-- Gives his data to unknown person
-- End up in a "recommendation bubble".
-- Subject to censorship, blocking
+Каждый пользователь Интернета вынужден пользоваться централизованными услугами, жертвуя конфиденциальностью и личными свободами:
+- Принимает непонятные лицензии
+- терпит рекламу
+- Отдает свои данные неизвестному лицу
+- Попадает в "рекомендательный пузырь".
+- Подвергается цензуре, блокировке
 
-We don't want it that way. We want digital independence and privacy of our data.
+Мы не хотим этого. Мы хотим цифровой независимости и конфиденциальности наших данных.
 
-**Our mission is to offer an alternative. Your services - your rules**:
-- No license agreements, advertising, surveillance, telemetry, bans and censorship
-- Your data is stored on your server and belongs only to you
+**Наша миссия - предложить альтернативу. Ваши услуги - ваши правила**:
+- Никаких лицензионных соглашений, рекламы, слежки, телеметрии, запретов и цензуры
+- Ваши данные хранятся на вашем сервере и принадлежат только вам

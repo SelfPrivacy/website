@@ -1,39 +1,39 @@
 ---
-title: "Team"
+title: "Команда"
 date: 2017-01-05T
 weight: 3
 draft: true
 description: >
-  Our team, contributors and like-minded people.
+  Наша команда, вкладчики и единомышленники.
 ---
 
-# 🧑💻 About us
+# 🧑💻 О нас
 
-International team of independent professionals:
-- [Zholnay Kirill](https://s.zholnay.name/@kirill) - Founder/CEO/CISO. For more than 15 years builds and protects corporate infrastructure in medium and large companies
-- **Inex Code** - core-team full-stack developer
-- **NaiJi** - core-team Flutter developer
-- **Dettlaff** - core-team backend developer
-- **ilchub** - DevOps, Backend developer
-- **kherel** - Flutter developer
-- **nikolai** - QA Engeneer
-- and a lot of cool cotributors and [volonteers]
+Международная команда независимых профессионалов:
+- [Zholnay Kirill](https://s.zholnay.name/@kirill) - Основатель/CEO/CISO. Более 15 лет создает и защищает корпоративную инфраструктуру в средних и крупных компаниях
+- **Inex Code** - основной full-stack разработчик
+- **NaiJi** - основной Flutter разработчик
+- **Dettlaff** - основной backend разработчик
+- **ilchub** - DevOps, Backend разработчик
+- **kherel** - Flutter разработчик
+- **nikolai** - QA инженер
+- и много крутых соавторов и [добровольцев].
 
-## 🌠 We get help
-- [Roscomsvoboda](https://roskomsvoboda.org/). Speech in Russian [youtube](https://www.youtube.com/watch?v=mdeUTUPeJjA).
-- [Privacy Accelerator](https://privacyaccelerator.org/)
-- Open Source World Community
-- NixOS Community
+## 🌠 Нам помогли
+- [Роскомсвобода](https://roskomsvoboda.org/). Выступление на русском языке [youtube](https://www.youtube.com/watch?v=mdeUTUPeJjA).
+- [Privacy Accelerator](https://privacyaccelerator.org/).
+- Сообщество мира открытых исходных кодов
+- Сообщество NixOS
 
-## 🫂 Like-minded people
-- [Cloudron](https://www.cloudron.io/) - commercial project, code closed, from $15 per month for email and multiple services. You have to install the application yourself on the server, keep an eye on the server resources.
-- [IndieWeb](https://indieweb.org/) - it is open-source project, complicated in configuration.
-- [Kubenav](https://kubenav.io/) - manages docker containers from mobile. Promising but for highly skilled users.
-- [Yunohsot](https://yunohost.org/) - open-source project, but not very stable.
-- [FreedomBox](https://freedombox.org) - open source project on ARM
-- [Tunrkeylinux](https://turnkeylinux.org) - ready to use software for advanced users
+## 🫂 Единомышленники
+- [Cloudron](https://www.cloudron.io/) - коммерческий проект, код закрыт, от $15 в месяц за электронную почту и несколько сервисов. Вы должны сами установить приложение на сервер, следить за ресурсами сервера.
+- [IndieWeb](https://indieweb.org/) - проект с открытым исходным кодом, сложен в настройке.
+- [Kubenav](https://kubenav.io/) - управляет контейнерами docker с мобильного. Перспективный, но для высококвалифицированных пользователей.
+- [Yunohsot](https://yunohost.org/) - проект с открытым исходным кодом, но не очень стабильный.
+- [FreedomBox](https://freedombox.org) - проект с открытым исходным кодом на ARM.
+- [Tunrkeylinux](https://turnkeylinux.org) - готовое к использованию программное обеспечение для опытных пользователей
 
-### Useful
+### Может быть полезно
 - https://ssd.eff.org
 - https://datadetoxkit.org
 - https://securityplanner.consumerreports.org/tool

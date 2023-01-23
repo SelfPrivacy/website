@@ -16,7 +16,7 @@ International team of independent professionals:
 - **Dettlaff** - core-team backend developer
 - **ilchub** - DevOps, Backend developer
 - **kherel** - Flutter developer
-- **nikolai** - QA Engeneer
+- **nikolai** - QA Engineer
 - and a lot of cool cotributors and [volonteers]
 
 ## 🌠 We get help

@@ -6,21 +6,21 @@ description: >
   Our policies and politics.
 ---
 
- Our mission is humanitarian - to realize the right to privacy and confidentiality of anyone who wants it.
+ Наша миссия гуманитарная - реализовать право на частную жизнь и конфиденциальность каждого, кто этого хочет.
 
- We are not involved in politics, we do not support or belong to political parties, we do not condemn anyone, and we do not participate in conflicts.
+ Мы не занимаемся политикой, не поддерживаем и не принадлежим к политическим партиям, никого не осуждаем и не участвуем в конфликтах.
 
-## Privacy Policy
+## Политика конфиденциальности
 
-The mobile app is completely autonomous, it does not download any data from websites, does not contain any trackers, and interacts only with your server.
+Мобильное приложение полностью автономно, оно не загружает никаких данных с веб-сайтов, не содержит никаких трекеров и взаимодействует только с вашим сервером.
 
-The server communicates with your NixOS infrastructure
+Сервер взаимодействует с вашей инфраструктурой NixOS.
 
-The recommended client applications interact only with your server. Exceptions:
-- Delta.Chat when using geolocation publishing [forced](https://support.delta.chat/t/tracker-on-android-app/1814) use mapbox
-- There are questions about Bitwarden mobile app. It seems there are tracker libs, but the traffic has not analyzed yet, maybe not active.
+Рекомендуемые клиентские приложения взаимодействуют только с вашим сервером. Исключения:
+- Delta.Chat при использовании публикации геолокации [принудительно](https://support.delta.chat/t/tracker-on-android-app/1814) используйте mapbox
+- Есть вопросы о мобильном приложении Bitwarden. Вроде бы есть либы трекера, но трафик пока не анализировал, может быть не активен.
 
-## Our web-resources
-You leave a lot of your data when you visit any site. At a minimum, IP, at a maximum, all kinds of tracking data.
-We **do not use tracking** in any form, on any of our public services.
-But **we aggregate access-logging** to understand how many users we have and from what country. All visitor IPs are stored as subnets (x.x.x.0) and may not uniquely identify you. But we recommend to use means of traffic anonymization, as we do not guarantee that our server provider does not collect meta-information.
+## Наши веб-ресурсы
+При посещении любого сайта вы оставляете много своих данных. Как минимум, IP, как максимум, всевозможные данные отслеживания.
+Мы **не используем отслеживание** в любой форме, ни на одном из наших публичных сервисов.
+Но **мы агрегируем данные о доступе**, чтобы понять, сколько у нас пользователей и из какой страны. Все IP-адреса посетителей хранятся в виде подсетей (x.x.x.0) и не могут однозначно идентифицировать вас. Но мы рекомендуем использовать средства анонимизации трафика, так как мы не гарантируем, что наш серверный провайдер не собирает мета-информацию.
