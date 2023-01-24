@@ -34,6 +34,12 @@ other = "Wiki разработчиков"
 [footer_test_nightly]
 other = "Тестировать ночные сборки"
 
+[footer_matrix_contributor_chat]
+other = "Чат контрибьюторов в Matrix"
+
+[footer_telegram_contributor_chat]
+other = "Чат контрибьюторов в Telegram"
+
 [footer_download]
 other = "Скачать приложение"
 
