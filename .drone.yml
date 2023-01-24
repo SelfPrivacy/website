@@ -7,6 +7,7 @@ steps:
     commands:
       - eval $(ssh-agent -s)
       - ssh-add - <<< "$SSH_PRIVATE_KEY"
+      - npm install postcss-cli
     environment:
       SSH_PRIVATE_KEY:
         from_secret: SSH_PRIVATE_KEY

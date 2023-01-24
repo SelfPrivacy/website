@@ -1,5 +1,5 @@
 ---
-title: "Docsy Blog"
+title: "SelfPrivacy Blog"
 linkTitle: "Blog"
 menu:
   main:

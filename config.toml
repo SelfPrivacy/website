@@ -61,13 +61,13 @@ anchor = "smart"
 [languages]
 [languages.en]
 title = "SelfPrivacy"
-description = "A Docsy example site"
+description = "SelfPrivacy app allows you to set up self-hosted services and manage them."
 languageName ="English"
 # Weight used for sorting.
 weight = 1
 [languages.ru]
 title = "SelfPrivacy"
-description = "Docsy er operativsystem for skyen"
+description = "Приложение SelfPrivacy поможет настроить селфхост-сервисы и управлять ими"
 languageName ="Русский"
 contentDir = "content/ru"
 time_format_default = "02.01.2006"
