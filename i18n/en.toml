@@ -34,6 +34,12 @@ other = "Developer wiki"
 [footer_test_nightly]
 other = "Test nightly builds"
 
+[footer_matrix_contributor_chat]
+other = "Matrix contributor chat"
+
+[footer_telegram_contributor_chat]
+other = "Telegram contributor chat"
+
 [footer_download]
 other = "Download the app"
 
