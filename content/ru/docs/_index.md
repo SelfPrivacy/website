@@ -1,7 +1,7 @@
 
 ---
-title: "Documentation"
-linkTitle: "Documentation"
+title: "Документация"
+linkTitle: "Документация"
 weight: 20
 menu:
   main:
@@ -9,6 +9,7 @@ menu:
 ---
 
 {{% pageinfo %}}
-Welcome to the SelfPrivacy documentation!
+Добро пожаловать в документацию SelfPrivacy!
 {{% /pageinfo %}}
+
 
