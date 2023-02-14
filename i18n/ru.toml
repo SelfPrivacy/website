@@ -53,7 +53,7 @@ other = "F-Droid"
 other = "Google Play"
 
 [footer_download_apk]
-other = "APK file"
+other = "APK файл"
 
 [footer_download_desktop]
 other = "Для компьютера"
