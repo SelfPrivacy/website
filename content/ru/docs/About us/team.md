@@ -2,7 +2,6 @@
 title: "Команда"
 date: 2017-01-05T
 weight: 3
-draft: true
 description: >
   Наша команда, вкладчики и единомышленники.
 ---
@@ -11,13 +10,14 @@ description: >
 
 Международная команда независимых профессионалов:
 - [Zholnay Kirill](https://s.zholnay.name/@kirill) - Основатель/CEO/CISO. Более 15 лет создает и защищает корпоративную инфраструктуру в средних и крупных компаниях
+- **Dettlaff** - основной backend разработчик
+- **Houkime** - основной backend разработчик
 - **Inex Code** - основной full-stack разработчик
 - **NaiJi** - основной Flutter разработчик
-- **Dettlaff** - основной backend разработчик
 - **ilchub** - DevOps, Backend разработчик
 - **kherel** - Flutter разработчик
 - **nikolai** - QA инженер
-- и много крутых соавторов и [добровольцев].
+- и много крутых соавторов и добровольцев.
 
 ## 🌠 Нам помогли
 - [Роскомсвобода](https://roskomsvoboda.org/). Выступление на русском языке [youtube](https://www.youtube.com/watch?v=mdeUTUPeJjA).
