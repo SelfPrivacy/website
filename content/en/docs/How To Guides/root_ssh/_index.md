@@ -1,6 +1,7 @@
 ---
 title: "How to get root access via SSH"
-weight: 2
+linkTitle: "Root access via SSH"
+weight: 1
 date: 2023-03-14
 description: >
     If you need to manually perform some tasks, you can get root access via SSH.
