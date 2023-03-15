@@ -10,8 +10,8 @@ categories: ["How-To Guides"]
 
 
 {{% pageinfo color="warning" %}}
-All commands in this guide are run as root via SSH.
-If you do not have root access, refer to [this guide](/docs/how-to-guides/root_ssh/) for more information.
+All commands in this guide are executed as root over SSH.
+If you do not have root access, see [this guide](/docs/how-to-guides/root_ssh/) for more information.
 
 If you have no space left, you will only be able to use the SSH keys you previously added.
 If you run out of disk space and have not added any SSH keys, contact SelfPrivacy support for further assistance.
