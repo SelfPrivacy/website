@@ -6,21 +6,17 @@ description: >
   Our policies and politics.
 ---
 
- Our mission is humanitarian - to realize the right to privacy and confidentiality of anyone who wants it.
+Our mission is humanitarian - to realize the right to privacy.
 
- We are not involved in politics, we do not support or belong to political parties, we do not condemn anyone, and we do not participate in conflicts.
+We are not involved in politics, we do not support or belong to political parties, we do not condemn anyone, and we do not participate in conflicts.
 
 ## Privacy Policy
 
 When you install the SelfPrivacy server part, it accesses our server, but only the git repository to retrieve the necessary files. Once the server is installed, the mobile application is completely self-contained, it does not download any data from websites, does not contain any trackers, and communicates only with your server.
 
-The SelfPrivacy server communicates with your NixOS infrastructure.
+The SelfPrivacy server communicates with our NixOS infrastructure.
 
-The recommended client applications interact only with your server. Excluded
-
-Translated with www.DeepL.com/Translator (free version)
-
-The recommended client applications interact only with your server. Exceptions:
+The recommended client applications will only interact with your server. Exceptions:
 - Delta.Chat when using geolocation publishing [forced](https://support.delta.chat/t/tracker-on-android-app/1814) use mapbox.
 
 ## Our web-resources
