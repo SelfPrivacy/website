@@ -35,6 +35,9 @@ The SelfPrivacy infrastructure currently relies on Hetzner's hosting capabilitie
 
 Providing photos or photocopies of documents to anyone online is a bad practice that we condemn. But thousands of users and even we vouch for Hetzner's reliability. They have been around for many years and have a good reputation. Think of it as registering with a phone number that is also linked to passport details in most countries. For our part, we are looking for alternative solutions.
 
+# Will this protect me from the FBI, FSB, Mi6, ...?
+We do our best to keep your data technically intact. But your hosting has to comply with the laws of its jurisdiction. We choose to host in as legal a jurisdiction as possible. So unless you are involved in criminal activities such as drug dealing, illegal porn, terrorism, and the like, your data is unlikely to be threatened.
+
 ## Can I put SelfPrivacy on my hardware?
 
 Unfortunately, no. But it is one of the features we plan to introduce in future updates.
