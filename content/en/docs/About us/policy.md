@@ -12,7 +12,10 @@ We are not involved in politics, we do not support or belong to political partie
 
 ## Privacy Policy
 
-When you install the SelfPrivacy server part, it accesses our server, but only the git repository to retrieve the necessary files. Once the server is installed, the mobile application is completely self-contained, it does not download any data from websites, does not contain any trackers, and communicates only with your server.
+The mobile application is completely self-contained, it does not download any data from websites, does not contain any trackers and communicates only with your server.
+
+When you install the SelfPrivacy server part, it accesses our server, but only the git repository to retrieve the necessary files. This connection is established between the servers - the administrator's smartphone, i.e. your smartphone, is not involved.
+
 
 The SelfPrivacy server communicates with our NixOS infrastructure.
 
