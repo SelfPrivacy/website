@@ -1,6 +1,6 @@
 ---
 title: "Policy"
-date: 2017-01-05T
+date: 2023-04-23
 weight: 4
 description: >
   Our policies and politics.
@@ -12,15 +12,18 @@ description: >
 
 ## Privacy Policy
 
-The mobile app is completely autonomous, it does not download any data from websites, does not contain any trackers, and interacts only with your server.
+When you install the SelfPrivacy server part, it accesses our server, but only the git repository to retrieve the necessary files. Once the server is installed, the mobile application is completely self-contained, it does not download any data from websites, does not contain any trackers, and communicates only with your server.
 
-The server communicates with your NixOS infrastructure
+The SelfPrivacy server communicates with your NixOS infrastructure.
+
+The recommended client applications interact only with your server. Excluded
+
+Translated with www.DeepL.com/Translator (free version)
 
 The recommended client applications interact only with your server. Exceptions:
-- Delta.Chat when using geolocation publishing [forced](https://support.delta.chat/t/tracker-on-android-app/1814) use mapbox
-- There are questions about Bitwarden mobile app. It seems there are tracker libs, but the traffic has not analyzed yet, maybe not active.
+- Delta.Chat when using geolocation publishing [forced](https://support.delta.chat/t/tracker-on-android-app/1814) use mapbox.
 
 ## Our web-resources
-You leave a lot of your data when you visit any site. At a minimum, IP, at a maximum, all kinds of tracking data.
+When you visit any site, you leave a lot of data behind. At a minimum, your IP address; at a maximum, all sorts of tracking data.
 We **do not use tracking** in any form, on any of our public services.
 But **we aggregate access-logging** to understand how many users we have and from what country. All visitor IPs are stored as subnets (x.x.x.0) and may not uniquely identify you. But we recommend to use means of traffic anonymization, as we do not guarantee that our server provider does not collect meta-information.
