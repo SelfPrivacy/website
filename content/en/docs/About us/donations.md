@@ -16,6 +16,8 @@ The best option is **regular** user funding. At least $1 a month.
 
 > As of 2019, I'm investing a noticeable chunk of my family budget and time into the project. Because I am confident in the necessity of SelfPrivacy. Kirill Zholnay (founder).
 
+All donations will go to the development of the project and decent pay for the team. We, like any other opensource project, live off donations.
+
 # For regular money Librepay
 
 https://liberapay.com/SelfPrivacy.org
