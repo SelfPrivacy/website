@@ -77,7 +77,7 @@ Cloudlare is reliable and free. They probably collect data, otherwise it's hard 
 
 We are currently testing yggdrasil + alfis, which will eliminate the need for a domain registrar and cloudflare. However, the testing, bug reporting to developers and sleepless nights will continue as we try to provide users with only the most reliable solutions we can find.
 
-# How to get help?
+## How to get help?
 If you encounter a problem, feel free to write ti the groups with SelfPrivacy developers ;)
 
 - [Telegram chat: @selfprivacy_chat](https://t.me/selfprivacy_chat)
