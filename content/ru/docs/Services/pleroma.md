@@ -2,29 +2,17 @@
 title: "Pleroma"
 date: 2023-01-11T17:17:40+03:00
 description: >
-  Pleroma is a self-hosted microblogging platform.
+  Сервер децентрализованной социальной сети
 ---
 
-{{% pageinfo %}}
-This article is a stub. More information will be added soon.
-{{% /pageinfo %}}
+Любая централизованная социальная сеть должна будет заботиться о модерации, цензуре, 
+внедрении правил, чтении вашей переписки по мере ее роста. 
+Другое дело - ваша собственная социальная сеть, которая может принадлежать только вам, 
+вашей семье или вашей команде. Только децентрализованная сеть может обеспечить максимальную приватность. 
+Именно поэтому мы предлагаем вам стать частью децентрализованной сети Fediverse. 
+В SelfPrivacy мы используем [Pleroma](https://pleroma.social/).
 
-_Substitute to: Twitter_
+## Особенности Pleroma
+- Социальная сеть любого масштаба: от персонального сервера с одним аккаунтом до массовой тематической площадки;
+- Ваша социальная сеть, ваши правила. Вы - цензор, модератор и администратор.
 
-_Alternative to: Mastodon, Frendica_
-
-Any centralized social network will have to take care of moderation, censorship, 
-implementation of rules, reading your correspondence as it grows. 
-Another thing is your own social network, which can only belong to you, 
-your family or your team. Only a decentralized network can provide maximum privacy. 
-That's why we offer you to become part of the decentralized network Fediverse. 
-At SelfPrivacy we use Pleroma.
-
-## Typical data leaks when using other people's servers
-1. IP once per minute. Helps determine your location: at home, away from home, at work.
-2. The content of your messages.
-3. Meta-information: with whom and when communicated.
-
-## Features of Pleroma.
-- Social network of any scale: from personal server with only one account to thematic.
-- Your social network, your rules. You are censor, moderator and administrator.
