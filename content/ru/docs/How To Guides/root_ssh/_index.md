@@ -1,6 +1,6 @@
 ---
 title: "Как получить root-доступ через SSH"
-linkTitle: "Root access via SSH"
+linkTitle: "Доступ с правами root через SSH"
 weight: 1
 date: 2023-04-22
 description: >

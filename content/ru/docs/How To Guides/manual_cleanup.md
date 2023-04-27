@@ -1,6 +1,6 @@
 ---
 title: "Как вручную освободить место на сервере"
-linkTitle: "Manual space cleanup"
+linkTitle: "Ручное освобождение места на диске"
 weight: 2
 date: 2023-04-21
 description: >
