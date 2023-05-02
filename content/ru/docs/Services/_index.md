@@ -1,8 +1,8 @@
 ---
-title: "Available services"
-linkTitle: "Services"
+title: "Доступные сервисы"
+linkTitle: "Сервисы"
 weight: 3
 date: 2022-01-09
 description: >
-    What services are available and how to use them.
+    О сервисах, которые мы используем
 ---

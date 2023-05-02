@@ -2,14 +2,14 @@
 title: "Nextcloud"
 date: 2023-01-11T17:08:23+03:00
 description: >
-  Nextcloud is a self-hosted file sharing and collaboration platform.
+  Швейцарский нож в деле совместной работы
 ---
 
-{{% pageinfo %}}
-This article is a stub. More information will be added soon.
-{{% /pageinfo %}}
+Совместная работа - это хранение файлов, документооборот, видеоконференции, календарь общих мероприятий и прочее в этом духе. Как правило, люди склонны доверять личную жизнь и бизнес сторонним сервисам. Однако, есть возможность держать все это на своем сервере. Мы выбираем [NextCloud](https://nextcloud.com/) - свободное программное обеспечение для удобного планирования и хранения файлов. 
 
-# Authentication
+Использовать NextCloud можно через веб-браузер, а также приложения на большинстве популярных ОС.
 
-When creating a server, `admin` Nextcloud user is created with the password you've used for
-your primary user.
+# Аутентификация
+
+При создании сервера создается пользователь `admin` Nextcloud с паролем, который вы использовали для
+вашего основного пользователя.

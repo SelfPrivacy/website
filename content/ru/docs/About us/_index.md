@@ -1,8 +1,8 @@
 ---
-title: "About us"
-linkTitle: "About us"
+title: "О нас"
+linkTitle: "О нас"
 weight: 4
 date: 2022-01-09
 description: >
-  Who we are, our motivation and policies.
+  Кто мы такие, в чем наша мотивая и какова наша политика
 ---
