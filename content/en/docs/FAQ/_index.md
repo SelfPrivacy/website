@@ -76,3 +76,13 @@ On the deployed server, the following components are responsible for sending, re
 Cloudlare is reliable and free. They probably collect data, otherwise it's hard to explain why you should proxy other people's traffic for free. In our case we only use it as a DNS server and don't proxy anything. In the future we will replace it with our own DNS once we have solved the reliability problem.
 
 We are currently testing yggdrasil + alfis, which will eliminate the need for a domain registrar and cloudflare. However, the testing, bug reporting to developers and sleepless nights will continue as we try to provide users with only the most reliable solutions we can find.
+
+## How to get help?
+If you encounter a problem, feel free to write to the groups with SelfPrivacy developers ;)
+
+- [Telegram chat: @selfprivacy_chat](https://t.me/selfprivacy_chat)
+- [Matrix chat: #chat:selfprivacy.org](https://matrix.to/#/#chat:selfprivacy.org)
+
+Or you can create an issue in our project repository: 
+- Main app - https://git.selfprivacy.org/kherel/selfprivacy.org.app
+- Other stuff - https://git.selfprivacy.org/SelfPrivacy
