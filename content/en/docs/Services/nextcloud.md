@@ -2,12 +2,12 @@
 title: "Nextcloud"
 date: 2023-01-11T17:08:23+03:00
 description: >
-  Nextcloud is a self-hosted file sharing and collaboration platform.
+  Swiss knife in the business of working together
 ---
 
-{{% pageinfo %}}
-This article is a stub. More information will be added soon.
-{{% /pageinfo %}}
+Collaboration means file storage, document management, video conferencing, shared event calendars, and things like that. As a rule, people tend to trust personal life and business to third-party services. However, there is an option to keep it all on your own server. We choose [NextCloud](https://nextcloud.com/), a free software for convenient scheduling and file storage.
+
+You can use Nextсloud through a web browser, as well as apps on most popular operating systems.
 
 # Authentication
 
