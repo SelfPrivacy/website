@@ -2,12 +2,12 @@
 title: "E-mail"
 date: 2023-01-11T17:10:29+03:00
 description: >
-  Self-hosted e-mail service.
+  Self-hosted e-mail service
 ---
 
 E-mail is a time-tested protocol that needs no introduction. A personal mail server will provide special privacy for all correspondence and is useful for registering in online services and personal correspondence, especially for [Delta Chat]({{< ref "delta-chat.md" >}}).
 
-## Authentication
+## 🔑 Authentication
 
 Users from the "users" tab of your app are used.
 
