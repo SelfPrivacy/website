@@ -77,7 +77,7 @@ jackson.live or carson.health, or it can be something creative, like: unicorn-la
 
 ### Advice:
 -   **Be sure to look at the annual renewal price,** it can be many times the purchase price.
--   **Normal domain price is $8-10 per year.** The cheapest are Chinese .icu and .cyou - $4-6.
+-   **Normal domain price is $8-10 per year.**
 *   **When registering a domain, make sure you enter your real email address, otherwise your registration may be 
 cancelled.** And if you can't renew the domain, the system won't work as intended.
 -   A good name comes in handy, both on the phone to dictate, and on your business card.
