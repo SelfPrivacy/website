@@ -20,7 +20,7 @@ description: >
 
 Все донаты пойдут на развитие проекта и достойную оплату для команды. Мы как и любой другой открытый (open source) проект, живем за счет пожертвований.
 
-# Librepay
+## 💸 Librepay
 
 https://liberapay.com/SelfPrivacy.org
 
