@@ -11,6 +11,6 @@ description: >
 
 - [Официальный сайт проекта](https://bitwarden.com/open-source/)
 
-## ⭐ Рекомендуемые клиенты
+## Рекомендуемые клиенты
 - WEB-интерфейс: доступен после настройки сервера SelfPrivacy, по адресу `https://password.ваш домен.example`
 - [Официальный клиент](https://bitwarden.com/download/) (GNU/Linux, Windows, macOS, Android, iOS)

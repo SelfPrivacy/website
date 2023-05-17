@@ -12,7 +12,7 @@ description: >
 - [Официальный сайт проекта](https://gitea.io/)
 
 
-## ⭐ Рекомендуемые клиенты
+## Рекомендуемые клиенты
 - WEB-интерфейс: доступен после настройки сервера SelfPrivacy, по адресу `https://git.ваш домен.example`
 - [Официальный консольный git клиент](https://git-scm.com/downloads) (GNU/Linux, Windows, macOS, *unix)
 

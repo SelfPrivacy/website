@@ -7,7 +7,7 @@ description: >
 
 E-mail is a time-tested protocol that needs no introduction. A personal mail server will provide special privacy for all correspondence and is useful for registering in online services and personal correspondence, especially for [Delta Chat]({{< ref "delta-chat.md" >}}).
 
-## 🔑 Authentication
+## Authentication
 
 Users from the "users" tab of your app are used.
 

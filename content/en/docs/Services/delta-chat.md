@@ -5,7 +5,7 @@ description: >
   E-mail-based messenger with end-to-end encryption
 ---
 
-Messengers like Telegram, Signal and Whatsapp cannot be private because of peculiarity their architecture - centralization. And peer-to-peer (p2p) services like tox consume too many resources and are inconvenient to use on a mobile device. The best solution is to use **your own** mail server for [Delta Chat](https://delta.chat). The application is available for all popular desktop and mobile systems.
+Messengers like Telegram, Signal, Whatsapp cannot be private due to the peculiarity of their architecture - centralization. And peer-to-peer (p2p) services like [Tox](https://tox.chat/) consume too many resources and are inconvenient to use on a mobile device. The best solution is to use **your own** mail server for [Delta Chat](https://delta.chat). The application is available for all popular desktop and mobile systems.
 
 If your conversation partner doesn't use Delta Chat, it will be just an ordinary email correspondence for him.
 
