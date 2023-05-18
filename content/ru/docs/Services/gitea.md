@@ -13,7 +13,7 @@ description: >
 
 
 ## Рекомендуемые клиенты
-- WEB-интерфейс: доступен после настройки сервера SelfPrivacy, по адресу `https://git.ваш домен.example`
+- WEB-интерфейс: доступен после настройки сервера SelfPrivacy, по адресу `https://git.ВАШ.ДОМЕН`
 - [Официальный консольный git клиент](https://git-scm.com/downloads) (GNU/Linux, Windows, macOS, *unix)
 
 Если вам нужен клиент с графическим интерфейсом, вы можете выбрать его из [списка рекомендаций на официальном сайте.](https://git-scm.com/download/gui/linux)
