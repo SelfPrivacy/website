@@ -64,7 +64,7 @@ Examples:
   - `user-pay` - payment systems
   - `user-forum` - forum notifications
 
-## Features.
+## Features
 - Email is over 50 years old. In IT, this is a sign of maturity and reliability of the technology.
 - Email is the most popular way to get infected with viruses (after hacked software and cracks).
 - Beware of phishing (fraudulent emails), it can rob you of your savings and control over your digital life.
