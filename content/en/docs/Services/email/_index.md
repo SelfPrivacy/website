@@ -7,6 +7,7 @@ description: >
 
 E-mail is a time-tested protocol that needs no introduction. A personal mail server will provide special privacy for all correspondence and is useful for registering in online services and personal correspondence, especially for [Delta Chat]({{< ref "delta-chat.md" >}}).
 
+
 ## Authentication
 
 Users from the "users" tab of your app are used.
@@ -18,41 +19,52 @@ Login must the username with the domain. For example, `user@domain.tld`.
 #### SMTP
 SMTP Server: `your domain`
 
-SMTP Port: 587
+SMTP Port: `587`
 
-Authentication: STARTLS
+Authentication: `STARTLS`
+
+Username: `your username @ your domain` (your full email address)
 
 #### IMAP
 
 IMAP Server: `your domain`
 
-IMAP Port: 143
+IMAP Port: `143`
 
-Authentication: STARTLS
+Authentication: `STARTLS`
+
+Username: `your username @ your domain` (your full email address)
 
 
-## Alias to addresses.
-Messages for `user+alias@domain.com` will come to `user@domain.com`.
+## Recommended E-mail Clients
 
-## Filter directories
-The message for `user-dir@domain.com` will create a `dir` directory in the `user@domain.com` mailbox. All mail for `user-dir@domain.com` will arrive in the `dir` directory.
-
-## Web interface
-
-It may seem undeveloped or outdated to some. But it has the advantage of simplicity and small amount of code and bugs, which increases security. But it is better to use email clients and disable the web interface in SelfPrivacy App. This will reduce the attack surface and the risks of hacking.
-
-## Recommended email clients
-
-- [Mozilla Thunderbird](https://www.thunderbird.net) (GNU/Linux, Windows, MacOS, Android)
+- [Mozilla Thunderbird](https://www.thunderbird.net) (GNU/Linux, Windows, MacOS)
 - [FairEmail](https://f-droid.org/packages/eu.faircode.email/) (Android)
 
+Configuration example for [Mozilla Thunderbird](https://www.thunderbird.net)
+{{< imgproc thunderbird Fill "1000x950">}}
+{{< /imgproc >}}
+
+
 ## Tips
-- Email over 50 years old. In IT, it's a sign of technology maturity and reliability.
-- Email, the most popular way to get infected with viruses, after installing them yourself with unlicensed software and cracks.
-- Beware of phishing (fraudulent letters), it can rob you of your savings and control over your digital life.
-- Create filter directories for different purposes. This will help protect against phishing and clogging your inbox. Examples:
-    - `user-w@domain.com` - for registering with web services
-    - `user-shops` - for web-stores
-    - `user-pay` - payment systems
-    - `user-forum` - forum notifications
-- Use aliases for questionable services or one-time needs, such as `user+tmp@domain.com`. By aliases convenient to filter and mass delete mails. It is also convenient to find out exactly where your mail was leaked from.
+
+#### Alias for addresses
+Use aliases for questionable services or one-time needs.
+
+Messages for `user+alias@domain.com` will go to `user@domain.com`. It can be useful for spam origin analysis if a unique alias is used for each online service when registering. 
+For example, `bank+user@domain.com`, `cryptoexchenge+user@domain.com`, and so on.
+
+#### Directory Filter
+Create directories of filters for different purposes. This will help protect against phishing and clogging your inbox. 
+The message for `user-dir@domain.com` will create a `dir` directory in the `user@domain.com` mailbox and all mail will arrive in the `dir` directory.
+
+Examples:
+  - `user-w@domain.com` - for registering with web services
+  - `user-shops` - for web-stores
+  - `user-pay` - payment systems
+  - `user-forum` - forum notifications
+
+## Features
+- Email is over 50 years old. In IT, this is a sign of maturity and reliability of the technology.
+- Email is the most popular way to get infected with viruses (after hacked software and cracks).
+- Beware of phishing (fraudulent emails), it can rob you of your savings and control over your digital life.

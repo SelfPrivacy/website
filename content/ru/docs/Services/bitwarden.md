@@ -12,5 +12,46 @@ description: >
 - [Официальный сайт проекта](https://bitwarden.com/open-source/)
 
 ## Рекомендуемые клиенты
-- WEB-интерфейс: доступен после настройки сервера SelfPrivacy, по адресу `https://password.ваш домен.example`
+- WEB-интерфейс: доступен после настройки сервера SelfPrivacy, по адресу `https://password.ВАШ.ДОМЕН`
 - [Официальный клиент](https://bitwarden.com/download/) (GNU/Linux, Windows, macOS, Android, iOS)
+
+## Настройка админ токена вручную
+
+Во-первых, убедитесь, что конфигурация вашей системы обновлена. Вы можете нажать кнопку "обновить сервер" в приложении и подождать пару минут, или выполнить следующую команду в терминале:
+
+```bash
+cd /etc/nixos
+git pull
+```
+
+Затем нужно сгенерировать токен администратора. Выполните следующее:
+
+```bash
+nix-shell -p openssl --run 'openssl rand -base64 48'
+```
+
+Будет выведена строка следующего вида:
+
+```
+47pFSgYBbS0G0vCG63nX1yyblzgNaqZ40bNuJnwq2hvOy8ABfe+iHRfBeXlfrRdJ
+```
+
+Это будет пароль к вашей учетной записи администратора. Скопируйте его и вставьте в безопасное место. Чтобы установить его, выполним следующее, заменив `PASSWORD` на только что созданный пароль:
+
+```bash
+jq '.bitwarden.adminToken = "PASSWORD"'' /etc/nixos/userdata/userdata.json > /etc/nixos/userdata/userdata.json.new && mv /etc/nixos/userdata/userdata.json.new /etc/nixos/userdata/userdata.json
+```
+
+Теперь нам нужно применить изменения:
+
+```bash
+nixos-rebuild switch
+```
+
+После восстановления системы перезапустите Bitwarden:
+
+```bash
+systemctl restart vaultwarden
+```
+
+Теперь ваш админ интерфейс доступен на `https://password.YOUR.DOMAIN/admin`.
