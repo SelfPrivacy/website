@@ -104,10 +104,37 @@ After a few minutes or, in the worst case, up to 2 days, the settings will be ap
 **_API tokens_ are almost the same as login and password, only for a program, not a person.** 
 SelfPrivacy application uses them to manage services in all accounts instead of you. Convenient!
 
-We do not need a token for your domain registrar. But we will need one for the CloudFlare to use it for domain management.
+We do not need a token for your domain registrar. But we need a DNS provider token to manage the domain.
 
 
-### How to get Cloudflare API Token
+SelfPrivacy supports two providers to choose from: the popular [Cloudflare] (https://www.cloudflare.com/) and the privacy-focused [deSEC] (https://desec.io/).
+
+### If you chose deSEC: How to get a token
+
+1. Log in at: https://desec.io/login
+  
+2. Go to **Domains** page at: https://desec.io/domains
+
+3. Go to **Token management** tab.
+
+4. Click on the round "plus" button in the upper right corner.
+
+{{< imgproc desec-tokenmanagment Fill "626x287">}}
+{{< /imgproc >}}
+
+5. "**Generate New Token**" dialogue must be displayed. Enter any **Token name** you wish. Advanced settings are not required, so do not touch anything there.
+
+6. Click on **Save**.
+
+7. Make sure you save the token's "**secret value**" as it will only be displayed once.
+
+{{< imgproc dncsec-copy Fill "626x287">}}
+{{< /imgproc >}}
+
+8. Now you can safely **close** the dialogue.
+
+
+### If you chose Cloudflare: How to get a token
 
 {{< video src="Cloudflare" muted="true" autoplay="true" autoplay="true" loop="true" >}}
 
