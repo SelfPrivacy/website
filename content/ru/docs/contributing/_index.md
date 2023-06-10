@@ -19,7 +19,7 @@
 
 Про то, как работает SelfPrivacy, вы можете прочитать в [документации](https://selfprivacy.org/docs/theory/).
 
-Вы можете помочь нам закрыть мелкие задачи в Issues, которые помечаны тегом "Contributions welcome". К примеру, по [ссылке](https://git.selfprivacy.org/kherel/selfprivacy.org.app/issues?q=&type=all&state=open&labels=118&milestone=0&assignee=0&poster=0) вы увидите задачи с тегом "Contributions welcome" для основного приложения.
+Вы можете помочь нам закрыть мелкие задачи в Issues, которые помечаны тегом "Contributions welcome". К примеру, по [ссылке](https://git.selfprivacy.org/kherel/selfprivacy.org.app/issues?q=&type=all&state=open&labels=118) вы увидите задачи с тегом "Contributions welcome" для основного приложения.
 
 Мы не можем одобрить значительные изменения без согласования с основными разработчиками. Вы можете создать форк проекта, но если вы хотите получить одобрение, пожалуйста, обсудите предлагаемые изменения в одном из чатов проекта:
 
@@ -40,7 +40,7 @@
 
 - [Репозиторий](https://git.selfprivacy.org/kherel/selfprivacy.org.app)
 
-### HTML + [hugo](https://gohugo.io/) / [docsy](https://docsy.dev/)
+### [Hugo](https://gohugo.io/) / [docsy](https://docsy.dev/)
 Если вы знаете как улучшить [наш сайт](https://selfprivacy.org):
 
 - [Главный сайт + Документация](https://git.selfprivacy.org/SelfPrivacy/selfprivacy.org)
