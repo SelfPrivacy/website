@@ -109,6 +109,8 @@ We do not need a token for your domain registrar. But we need a DNS provider tok
 
 SelfPrivacy supports two providers to choose from: the popular [Cloudflare] (https://www.cloudflare.com/) and the privacy-focused [deSEC] (https://desec.io/).
 
+{{< tabpane text=true >}}
+  {{% tab "deSEC" %}}
 ### If you chose deSEC: How to get a token
 
 1. Log in at: https://desec.io/login
@@ -133,6 +135,9 @@ SelfPrivacy supports two providers to choose from: the popular [Cloudflare] (htt
 
 8. Now you can safely **close** the dialogue.
 
+{{% /tab %}}
+
+  {{% tab "Cloudflare" %}}
 
 ### If you chose Cloudflare: How to get a token
 
@@ -181,6 +186,8 @@ your.domain - **DNS:Edit, Zone:Read**.
 
 13. Copy the created token.
 
+{{% /tab %}}
+{{< /tabpane >}}
 
 ### How to get server provider token
 {{< alert title="Don't keep your eggs in one basket" color="warning" >}}
