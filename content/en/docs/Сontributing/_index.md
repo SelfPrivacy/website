@@ -1,11 +1,11 @@
-    ---
-    title: "How to contributing"
-    linkTitle: "Contributing"
-    date: 2023-03-13T
-    weight: 2
-    description: >
-        You can help with translations and programming 
-    ---
+---
+title: "How to contributing"
+linkTitle: "Contributing"
+date: 2023-03-13T
+weight: 2
+description: >
+    You can help with translations and programming 
+---
 
 # How can you help the project?
 	
