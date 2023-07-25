@@ -51,7 +51,7 @@ However, you'll need to remember at least one — password from the password man
 Whichever one you choose, your data and SelfPrivacy services will live on it.
 *   [NameCheap](https://www.namecheap.com/), [Porkbun](https://porkbun.com) or any other registrar, 
 to purchase your personal address on the Internet — the domain that will point to the server.
-*   [CloudFlare](https://cloudflare.com) is a DNS server, where your personal address (domain) works.
+*   [deSEC](https://desec.io/) or [CloudFlare](https://cloudflare.com) (not recommended) is a DNS server, where your personal address (domain) works.
 *   [Backblaze](https://www.backblaze.com/) is an IaaS, that provides free storage for your encrypted backups.
 
 Registration is trivial, but sometimes account activation can take up to several days or require additional documents.
