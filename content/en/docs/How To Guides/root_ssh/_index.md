@@ -81,7 +81,7 @@ To access your server's root shell you will have to generate your SSH key and ad
 ## How to access your server's root shell via SSH
 
 1. Open the terminal or Command Prompt.
-2. Run the following command, replacing `server_ip` with your server's domain:
+2. Run the following command, replacing `server_domain` with your server's domain:
     ```bash
     ssh root@server_domain
     ```
