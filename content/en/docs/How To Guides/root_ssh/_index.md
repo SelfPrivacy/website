@@ -12,7 +12,10 @@ To access your server's root shell you will have to generate your SSH key and ad
 
 ## How to generate SSH key
 
-### Unix-like systems (PC)
+
+{{< tabpane text=true >}}
+  {{% tab "Unix-like systems (PC)" %}}
+### If you are Unix-like system user
 
 1. Open the terminal.
 2. Run the following command:
@@ -27,7 +30,10 @@ To access your server's root shell you will have to generate your SSH key and ad
     ```
 4. Refer to the next section to add the key to your server.
 
-### Windows
+{{% /tab %}}
+
+  {{% tab "Windows" %}}
+### If you are Windows user
 
 1. Open settings and under "Applications" click on "Manage additional components".
 2. Press "Add Component".
@@ -46,7 +52,11 @@ To access your server's root shell you will have to generate your SSH key and ad
    Once again, replace `user_name` with your Windows username.
 7. Refer to the next section to add the key to your server.
 
-### Android (Termux)
+
+{{% /tab %}}
+
+  {{% tab "Android (Termux)" %}}
+### If you are Android (Termux) user
 
 0. Install [Termux](https://termux.dev/en/). We recommend installing it from F-Droid.
 1. Open Termux.
@@ -63,6 +73,10 @@ To access your server's root shell you will have to generate your SSH key and ad
     ```
 4. Refer to the next section to add the key to your server.
 
+{{% /tab %}}
+{{< /tabpane >}}
+
+
 ## How to add the key to your server
 
 0. Open the SelfPrivacy app.
@@ -76,6 +90,7 @@ To access your server's root shell you will have to generate your SSH key and ad
 8. In a few minutes, you will be able to access your server's root shell via SSH.
 
 {{< imgproc more-superuser Fill "1001x808" />}}
+
 
 
 ## How to access your server's root shell via SSH
