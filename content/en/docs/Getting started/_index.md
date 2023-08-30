@@ -115,9 +115,9 @@ SelfPrivacy supports two providers to choose from: the popular [Cloudflare](http
 
 1. Log in [here](https://desec.io/login).
   
-2. Go to [Domains page](https://desec.io/domains).
+2. Go to the [Domains page](https://desec.io/domains).
 
-3. Go to **Token management** tab.
+3. Go to the **Token management** tab.
 
 4. Click on the round "plus" button in the upper right corner.
 
