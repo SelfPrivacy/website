@@ -1,5 +1,5 @@
 ---
-title: "How to contributing"
+title: "How to contribute"
 linkTitle: "Contributing"
 date: 2023-03-13T
 weight: 2
