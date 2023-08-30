@@ -104,11 +104,13 @@ description: >
 
 SelfPrivacy поддерживает двух провайдеров на выбор: популярный [Cloudflare](https://www.cloudflare.com/) и нацеленный на приватность [deSEC](https://desec.io/).
 
+{{< tabpane text=true >}}
+  {{% tab "deSEC" %}}
 ### Если вы выбрали deSEC: Как получить токен
 
-1. Авторизуемся в deSEC: https://desec.io/login
+1. Авторизуемся в [deSEC](https://desec.io/login)
   
-2. Переходим на страницу **Domains** по ссылке: https://desec.io/domains
+2. Переходим на страницу [Domains](https://desec.io/domains)
 
 3. Переходим на вкладку **Token management**.
 
@@ -129,7 +131,9 @@ SelfPrivacy поддерживает двух провайдеров на выб
 
 8. Теперь спокойно закрываем диалог, нажав **close**.
 
+{{% /tab %}}
 
+  {{% tab "Cloudflare" %}}
 
 ### Если вы выбрали Cloudflare: Как получить токен
 
@@ -178,6 +182,9 @@ SelfPrivacy поддерживает двух провайдеров на выб
 11. Нажимаем **Create Token**.
 
 12. Копируем созданный токен.
+
+{{% /tab %}}
+{{< /tabpane >}}
 
 ### Как получить токен для провайдера сервера
 {{< alert title="Не держите яйца в одной корзине" color="warning" >}}

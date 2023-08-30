@@ -107,15 +107,15 @@ SelfPrivacy application uses them to manage services in all accounts instead of 
 We do not need a token for your domain registrar. But we need a DNS provider token to manage the domain.
 
 
-SelfPrivacy supports two providers to choose from: the popular [Cloudflare] (https://www.cloudflare.com/) and the privacy-focused [deSEC] (https://desec.io/).
+SelfPrivacy supports two providers to choose from: the popular [Cloudflare](https://www.cloudflare.com/) and the privacy-focused [deSEC](https://desec.io/).
 
 {{< tabpane text=true >}}
   {{% tab "deSEC" %}}
 ### If you chose deSEC: How to get a token
 
-1. Log in at: https://desec.io/login
+1. Log in [here](https://desec.io/login).
   
-2. Go to **Domains** page at: https://desec.io/domains
+2. Go to [Domains page](https://desec.io/domains).
 
 3. Go to **Token management** tab.
 
