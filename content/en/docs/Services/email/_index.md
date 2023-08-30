@@ -44,6 +44,13 @@ Username: `your username @ your domain` (your full email address)
 Configuration example for [Mozilla Thunderbird](https://www.thunderbird.net)
 {{< imgproc thunderbird Fill "1000x950" />}}
 
+## What we use as an email server?
+
+On the deployed server, the following components are responsible for sending, receiving, filtering emails:
+
+- Postfix - SMTP server;
+- Dovecot 2 - IMAP server;
+- Rspamd - SPAM filter;
 
 
 ## Tips
