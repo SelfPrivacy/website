@@ -42,8 +42,8 @@ Username: `your username @ your domain` (your full email address)
 - [FairEmail](https://f-droid.org/packages/eu.faircode.email/) (Android)
 
 Configuration example for [Mozilla Thunderbird](https://www.thunderbird.net)
-{{< imgproc thunderbird Fill "1000x950">}}
-{{< /imgproc >}}
+{{< imgproc thunderbird Fill "1000x950" />}}
+
 
 
 ## Tips

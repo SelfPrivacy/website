@@ -42,8 +42,8 @@ IMAP порт: `143`
 - [FairEmail](https://f-droid.org/packages/eu.faircode.email/) (Android)
 
 Пример конфигурации для [Mozilla Thunderbird](https://www.thunderbird.net)
-{{< imgproc thunderbird Fill "1000x950">}}
-{{< /imgproc >}}
+{{< imgproc thunderbird Fill "1000x950" />}}
+
 
 
 ## Советы

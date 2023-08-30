@@ -75,8 +75,8 @@ To access your server's root shell you will have to generate your SSH key and ad
 7. Tap on the "Start" button.
 8. In a few minutes, you will be able to access your server's root shell via SSH.
 
-{{< imgproc more-superuser Fill "1001x808">}}
-{{< /imgproc >}}
+{{< imgproc more-superuser Fill "1001x808" />}}
+
 
 ## How to access your server's root shell via SSH
 
