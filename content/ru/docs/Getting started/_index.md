@@ -49,7 +49,7 @@ description: >
 Какой выберете, в том и будут жить ваши данные и сервисы SelfPrivacy.
 *   [NameCheap](https://www.namecheap.com/), [Porkbun](https://porkbun.com) или любой другой регистратор,
 * для покупки личного адреса в интернете — домена, который будет указывать на сервер.
-*   [CloudFlare](https://cloudflare.com) — DNS сервер, где работает ваш домен.
+*   [deSEC](https://desec.io/) или [CloudFlare](https://cloudflare.com) (не рекомендуем) — DNS сервер, где работает ваш домен.
 *   [Backblaze](https://www.backblaze.com/) — IaaS провайдер, для хранения резервных копий ваших данных
 в зашифрованном виде.
 
