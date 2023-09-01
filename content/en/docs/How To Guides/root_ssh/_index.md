@@ -15,7 +15,7 @@ To access your server's root shell you will have to generate your SSH key and ad
 
 {{< tabpane text=true >}}
   {{% tab "Unix-like systems (PC)" %}}
-### If you are Unix-like system user
+### If you are a Unix-like system user
 
 1. Open the terminal.
 2. Run the following command:
@@ -33,7 +33,7 @@ To access your server's root shell you will have to generate your SSH key and ad
 {{% /tab %}}
 
   {{% tab "Windows" %}}
-### If you are Windows user
+### If you are a Windows user
 
 1. Open settings and under "Applications" click on "Manage additional components".
 2. Press "Add Component".
@@ -56,7 +56,7 @@ To access your server's root shell you will have to generate your SSH key and ad
 {{% /tab %}}
 
   {{% tab "Android (Termux)" %}}
-### If you are Android (Termux) user
+### If you are a Android (Termux) user
 
 0. Install [Termux](https://termux.dev/en/). We recommend installing it from F-Droid.
 1. Open Termux.

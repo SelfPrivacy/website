@@ -111,7 +111,7 @@ SelfPrivacy supports two providers to choose from: the popular [Cloudflare](http
 
 {{< tabpane text=true >}}
   {{% tab "deSEC" %}}
-### If you chose deSEC: How to get a token
+### If you have chosen deSEC: How to get a token
 
 1. Log in [here](https://desec.io/login).
   
@@ -139,7 +139,7 @@ SelfPrivacy supports two providers to choose from: the popular [Cloudflare](http
 
   {{% tab "Cloudflare" %}}
 
-### If you chose Cloudflare: How to get a token
+### If you have chosen Cloudflare: How to get a token
 
 {{< video src="Cloudflare" muted="true" autoplay="true" autoplay="true" loop="true" >}}
 

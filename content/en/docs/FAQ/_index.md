@@ -66,10 +66,11 @@ Those who don't ask for a passport or other substantial proof of identity tend t
 
 On the deployed server, the following components are responsible for sending, receiving, filtering emails:
 
-- Postfix - SMTP server;
-- Dovecot 2 - IMAP server;
-- Rspamd - SPAM filter;
+- Postfix — SMTP server;
+- Dovecot 2 — IMAP server;
+- Rspamd — SPAM filter;
 
+You can read more about using email on the [service page](https://selfprivacy.org/docs/services/email/).
 
 ## Why use CloudFlare?
 
