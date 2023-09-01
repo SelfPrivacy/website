@@ -62,7 +62,7 @@ We would like to add support for new hosting providers, but at the moment all th
 
 Those who don't ask for a passport or other substantial proof of identity tend to create problems for email traffic - they send spam from them. For example, scaleway's emails are blocked and you have to write to support to get them unblocked. This severely disrupts the end-to-end process of using the email service in SelfPrivacy.
 
-## What we use as an email server
+## What do we use as our email server?
 
 On the deployed server, the following components are responsible for sending, receiving, filtering emails:
 
