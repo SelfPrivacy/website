@@ -51,7 +51,7 @@ However, you'll need to remember at least one — password from the password man
 Whichever one you choose, your data and SelfPrivacy services will live on it.
 *   [NameCheap](https://www.namecheap.com/), [Porkbun](https://porkbun.com) or any other registrar, 
 to purchase your personal address on the Internet — the domain that will point to the server.
-*   [CloudFlare](https://cloudflare.com) is a DNS server, where your personal address (domain) works.
+*   [deSEC](https://desec.io/) or [CloudFlare](https://cloudflare.com) (not recommended) is a DNS server, where your personal address (domain) works.
 *   [Backblaze](https://www.backblaze.com/) is an IaaS, that provides free storage for your encrypted backups.
 
 Registration is trivial, but sometimes account activation can take up to several days or require additional documents.
@@ -111,18 +111,18 @@ SelfPrivacy supports two providers to choose from: the popular [Cloudflare](http
 
 {{< tabpane text=true >}}
   {{% tab "deSEC" %}}
-### If you chose deSEC: How to get a token
+### If you have chosen deSEC: How to get a token
 
 1. Log in [here](https://desec.io/login).
   
-2. Go to [Domains page](https://desec.io/domains).
+2. Go to the [Domains page](https://desec.io/domains).
 
-3. Go to **Token management** tab.
+3. Go to the **Token management** tab.
 
 4. Click on the round "plus" button in the upper right corner.
 
-{{< imgproc desec-tokenmanagment Fill "626x287">}}
-{{< /imgproc >}}
+{{< imgproc desec-tokenmanagment Fill "626x287" />}}
+
 
 5. "**Generate New Token**" dialogue must be displayed. Enter any **Token name** you wish. Advanced settings are not required, so do not touch anything there.
 
@@ -130,8 +130,8 @@ SelfPrivacy supports two providers to choose from: the popular [Cloudflare](http
 
 7. Make sure you save the token's "**secret value**" as it will only be displayed once.
 
-{{< imgproc dncsec-copy Fill "626x287">}}
-{{< /imgproc >}}
+{{< imgproc dncsec-copy Fill "626x287" />}}
+
 
 8. Now you can safely **close** the dialogue.
 
@@ -139,7 +139,7 @@ SelfPrivacy supports two providers to choose from: the popular [Cloudflare](http
 
   {{% tab "Cloudflare" %}}
 
-### If you chose Cloudflare: How to get a token
+### If you have chosen Cloudflare: How to get a token
 
 {{< video src="Cloudflare" muted="true" autoplay="true" autoplay="true" loop="true" >}}
 
@@ -149,8 +149,8 @@ SelfPrivacy supports two providers to choose from: the popular [Cloudflare](http
 click on the **menu** button with three horizontal bars in the upper left corner).
 From the menu that appears, click **My Profile**.
 
-{{< imgproc cloudflare-my-profile Fill "626x287">}}
-{{< /imgproc >}}
+{{< imgproc cloudflare-my-profile Fill "626x287" />}}
+
 
 3.  We have four configuration categories to choose from: **Preferences**, **Authentication**,
 **API Tokens** and **Sessions**. Select **API Tokens**.
@@ -169,9 +169,9 @@ In the second field, in the middle, select **DNS**. In the last field, select **
 Voila, we have new fields. Let's fill them in the same way as in the previous section, in the first field
 we choose **Zone**, in the second one also **Zone**. And in the third one we press **Read**. Let's check what we have:
 
-{{< imgproc cloudflare-permissions Fill "628x203">}}
+{{< imgproc cloudflare-permissions Fill "628x203" />}}
 Your selection must look like this.
-{{< /imgproc >}}
+
 
 9. Next, look at **Zone Resources**. Below this heading there is a line with two fields.
 The first should be **Include**, and the second should be **Specific Zone**.

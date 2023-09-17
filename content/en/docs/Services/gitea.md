@@ -11,6 +11,10 @@ Owning your own git hosting allows you to store personal files on a private serv
 
 - [Official project website](https://gitea.io/)
 
+{{% alert title="Admin account" colour="warning" %}}
+Be careful, the first account registered on your instance, gets admin rights.
+{{% /alert %}}
+
 ## Recommended clients
 - WEB-interface: available after SelfPrivacy server configuration, at `https://git.YOUR.DOMAIN`
 - [Official console git client](https://git-scm.com/downloads) (GNU/Linux, Windows, macOS, *unix)

@@ -49,7 +49,7 @@ description: >
 Какой выберете, в том и будут жить ваши данные и сервисы SelfPrivacy.
 *   [NameCheap](https://www.namecheap.com/), [Porkbun](https://porkbun.com) или любой другой регистратор,
 * для покупки личного адреса в интернете — домена, который будет указывать на сервер.
-*   [CloudFlare](https://cloudflare.com) — DNS сервер, где работает ваш домен.
+*   [deSEC](https://desec.io/) или [CloudFlare](https://cloudflare.com) (не рекомендуем) — DNS сервер, где работает ваш домен.
 *   [Backblaze](https://www.backblaze.com/) — IaaS провайдер, для хранения резервных копий ваших данных
 в зашифрованном виде.
 
@@ -116,8 +116,8 @@ SelfPrivacy поддерживает двух провайдеров на выб
 
 4. Нажимаем на большую кнопку с "плюсом" в правом верхнем углу страницы.
 
-{{< imgproc desec-tokenmanagment Fill "626x287">}}
-{{< /imgproc >}}
+{{< imgproc desec-tokenmanagment Fill "626x287" />}}
+
 
 5. Должен был появиться "**Generate New Token**" диалог. Вводим любое имя токена в **Token name**. 
 *Advanced settings* необязательны, так что ничего там не трогаем.
@@ -126,8 +126,8 @@ SelfPrivacy поддерживает двух провайдеров на выб
 
 7. Обязательно сохраняем "**secret value**" ключ токена, потому что он отображается исключительно один раз.
 
-{{< imgproc dncsec-copy Fill "626x287">}}
-{{< /imgproc >}}
+{{< imgproc dncsec-copy Fill "626x287" />}}
+
 
 8. Теперь спокойно закрываем диалог, нажав **close**.
 
@@ -145,8 +145,8 @@ SelfPrivacy поддерживает двух провайдеров на выб
 2. В правом верхнем углу кликаем на иконку профиля (для мобильной версии сайта: в верхнем левом углу нажимаем
 кнопку **Меню** с тремя горизонтальными полосками). В выпавшем меню кликаем на пункт **My Profile**.
 
-{{< imgproc cloudflare-my-profile Fill "626x287">}}
-{{< /imgproc >}}
+{{< imgproc cloudflare-my-profile Fill "626x287" />}}
+
 
 3. Нам предлагается на выбор, четыре категории настройки: **Preferences**, **Authentication**, **API Tokens**,
 **Sessions**. Выбираем **API Tokens**.
@@ -167,9 +167,9 @@ SelfPrivacy поддерживает двух провайдеров на выб
 в первом поле выбираем **Zone**, во-втором тоже **Zone**. А уже в третьем нажимаем на **Read**.
 Давайте сверим с тем, что у вас получилось:
 
-{{< imgproc cloudflare-permissions Fill "628x203">}}
+{{< imgproc cloudflare-permissions Fill "628x203" />}}
 Ваш выбор должен выглядеть так.
-{{< /imgproc >}}
+
 
 8. Далее смотрим на **Zone Resources**. Под этой надписью есть строка с двумя полями.
 В первом должно быть **Include**, а во втором — **Specific Zone**. Как только Вы выберите **Specific Zone**,
