@@ -80,7 +80,7 @@ You can read more about using email on the [service page](https://selfprivacy.or
 
 ## Why have we added CloudFlare to the list of available providers?
 
-After the [0.8.0](https://selfprivacy.org/ru/blog/2023/02/09/version-0.8.0-release/) update, all users can choose between [deSEC](https://desec.io/) and [CloudFlare](https://www.cloudflare.com/). We recommend to choose [deSEC](https://desec.io/), it is a privacy-oriented service.
+After the [0.8.0](https://selfprivacy.org/blog/2023/02/09/version-0.8.0-release/) update, all users can choose between [deSEC](https://desec.io/) and [CloudFlare](https://www.cloudflare.com/). We recommend to choose [deSEC](https://desec.io/), it is a privacy-oriented service.
 
 Cloudlare is reliable and free. They probably collect data, otherwise it's hard to explain why you should proxy other people's traffic for free. In our case we only use it as a DNS server and don't proxy anything. In the future we will replace it with our own DNS once we have solved the reliability problem.
 
@@ -92,6 +92,6 @@ If you encounter a problem, feel free to write to the groups with SelfPrivacy de
 - [Telegram chat: @selfprivacy_chat](https://t.me/selfprivacy_chat)
 - [Matrix chat: #chat:selfprivacy.org](https://matrix.to/#/#chat:selfprivacy.org)
 
-Or you can create an issue in our project repository: 
-- Main app - https://git.selfprivacy.org/kherel/selfprivacy.org.app
-- Other stuff - https://git.selfprivacy.org/SelfPrivacy
+Or you can create an issue in our project repositories: 
+- [Main app](https://git.selfprivacy.org/SelfPrivacy/selfprivacy.org.app)
+- [Other repositories](https://git.selfprivacy.org/SelfPrivacy)
