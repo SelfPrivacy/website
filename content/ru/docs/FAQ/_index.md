@@ -72,11 +72,9 @@ Self-hosted - это термин, означающий, что онлайн-с�
 - Postfix — SMTP-сервер;
 - Dovecot 2 — IMAP сервер;
 - Rspamd — SPAM-фильтр.
-<<<<<<< HEAD
-=======
 
 Подробнее про использование электронной почты, вы можете прочитать на [странице сервиса](https://selfprivacy.org/ru/docs/services/email/). 
->>>>>>> master
+
 
 
 ## Почему мы включили CloudFlare в список доступных провайдеров?
@@ -86,3 +84,13 @@ Self-hosted - это термин, означающий, что онлайн-с�
 Теперь про CloudFlare. Сервис надежен и бесплатен. Вероятно, собирает данные, иначе трудно объяснить, зачем бесплатно проксировать чужой трафик. В нашем случае мы используем его только как DNS-сервер и ничего не проксируем. В будущем мы заменим его собственным DNS, как только решим проблему надежности.
 
 В настоящее время мы тестируем [Yggdrasil](https://yggdrasil-network.github.io/) + [Alfis](https://github.com/Revertron/Alfis).
+
+
+## Как получить помощь?
+Если у вас возникнут проблемы, не стесняйтесь писать в группы разработчиков SelfPrivacy ;)
+- [Telegram чат: @selfprivacy_chat](https://t.me/selfprivacy_chat)
+- [Matrix чат: #chat:selfprivacy.org](https://matrix.to/#/#chat:selfprivacy.org)
+
+Или вы можете создать issue в репозиториях проекта: 
+- [Главное приложение](https://git.selfprivacy.org/SelfPrivacy/selfprivacy.org.app)
+- [Остальные репозитории](https://git.selfprivacy.org/SelfPrivacy)
