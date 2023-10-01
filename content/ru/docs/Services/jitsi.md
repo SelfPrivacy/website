@@ -17,7 +17,7 @@ Zoom и Google Meet — это проприетарные программы, к
 - WEB-интерфейс: доступен после настройки сервера SelfPrivacy, по адресу `https://meet.ВАШ.ДОМЕН`
 - [Android](https://f-droid.org/en/packages/org.jitsi.meet/)
 - [iOS](https://apps.apple.com/us/app/jitsi-meet/id1165103905)
-- [Flatpack](https://flathub.org/apps/org.jitsi.jitsi-meet)
+- [Flatpak](https://flathub.org/apps/org.jitsi.jitsi-meet)
 
 - Также смотрите сборки в репозиториях своего дистрибутива.
 

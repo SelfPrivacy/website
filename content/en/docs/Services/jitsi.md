@@ -17,7 +17,7 @@ But there is an alternative — [Jitsi](https://jitsi.org/), which is an open so
 - WEB interface: available after setting up the SelfPrivacy server, at `https://meet.YOUR.DOMAIN`.
 - [Android](https://f-droid.org/en/packages/org.jitsi.meet/)
 - [iOS](https://apps.apple.com/us/app/jitsi-meet/id1165103905)
-- [Flatpack](https://flathub.org/apps/org.jitsi.jitsi-meet)
+- [Flatpak](https://flathub.org/apps/org.jitsi.jitsi-meet)
 
 - Also see the builds in your distribution's repositories.
 
