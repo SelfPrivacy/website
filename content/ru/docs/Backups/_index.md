@@ -1,10 +1,10 @@
 ---
-title: "Backups"
-linkTitle: "Backups"
+title: "Резервное копирование"
+linkTitle: "Резервное копирование"
 date: 2023-07-31T
 weight: 2
 description: >
-    Backing up your services so that they are not lost
+    Резервное копирование сервисов, чтобы они не были потеряны
 ---
 
 ## Зачем нужно резервное копирование (backups)
