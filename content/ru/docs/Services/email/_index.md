@@ -42,9 +42,15 @@ IMAP порт: `143`
 - [FairEmail](https://f-droid.org/packages/eu.faircode.email/) (Android)
 
 Пример конфигурации для [Mozilla Thunderbird](https://www.thunderbird.net)
-{{< imgproc thunderbird Fill "1000x950">}}
-{{< /imgproc >}}
+{{< imgproc thunderbird Fill "1000x950" />}}
 
+## Что используем для электронной почты?
+
+На развернутом сервере следующие компоненты отвечают за отправку, получение и фильтрацию электронной почты:
+
+- Postfix — SMTP-сервер;
+- Dovecot 2 — IMAP сервер;
+- Rspamd — SPAM-фильтр;
 
 ## Советы
 
