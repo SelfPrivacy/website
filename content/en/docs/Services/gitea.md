@@ -11,7 +11,7 @@ Owning your own git hosting allows you to store personal files on a private serv
 
 - [Official project website](https://gitea.io/)
 
-{{% alert title="Admin account" colour="warning" %}}
+{{% alert title="Admin account" color="warning" %}}
 Be careful, the first account registered on your instance, gets admin rights.
 {{% /alert %}}
 
