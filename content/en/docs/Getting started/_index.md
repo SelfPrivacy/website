@@ -6,6 +6,8 @@ linkTitle: "Getting Started"
 weight: 1
 description: >
   How do you deploy and set up SelfPrivacy server?
+aliases:
+- /en/second
 ---
 
 The SelfPrivacy server is created step by step within an hour. Sounds scary, but believe me,
