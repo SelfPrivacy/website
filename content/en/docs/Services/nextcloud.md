@@ -25,7 +25,7 @@ To add new users, go to the user administration panel, on the web interface of y
 - [Official application](https://nextcloud.com/install/#install-clients) (GNU/Linux, Windows, macOS, Android, iOS)
 
 
-### FAQ
+## FAQ
 
 ### Nextcloud Updater does not work
 It's fine, it should be. Nextcloud is updated via NixOS, and depends on our NixOS repository. Everything happens without your intervention.
