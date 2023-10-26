@@ -25,6 +25,20 @@ To add new users, go to the user administration panel, on the web interface of y
 - [Official application](https://nextcloud.com/install/#install-clients) (GNU/Linux, Windows, macOS, Android, iOS)
 
 
+## How to reset the admin password
+
+To follow the steps below, you'll need to connect to the server via SSH with administrative rights. A basic understanding of the command line is beneficial ;)
+
+For detailed connection instructions, [click here](https://selfprivacy.org/docs/how-to-guides/root_ssh/). 
+
+
+After connecting, enter the following command:
+
+```nextcloud-occ user:resetpassword admin```
+
+You will prompted for a new password, the characters will be hidden.
+
+
 ## FAQ
 
 ### Nextcloud Updater does not work
