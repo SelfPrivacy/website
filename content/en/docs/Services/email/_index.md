@@ -75,3 +75,9 @@ Examples:
 - Email is over 50 years old. In IT, this is a sign of maturity and reliability of the technology.
 - Email is the most popular way to get infected with viruses (after hacked software and cracks).
 - Beware of phishing (fraudulent emails), it can rob you of your savings and control over your digital life.
+
+
+## Sending email does not work
+Sending email may be blocked by your ISP, this is often the case with new accounts on Hetzner for example.
+
+To solve this problem, we suggest you send an email to your hosting provider's support with an example [similar to ours](THERE SHOULD BE AN EMAIL EXAMPLE).
