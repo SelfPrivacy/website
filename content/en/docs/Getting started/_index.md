@@ -50,7 +50,7 @@ However, you'll need to remember at least one — password from the password man
 
 ### Accounts to create:
 *   [Hetzner](https://www.hetzner.com) or [DigitalOcean](https://www.digitalocean.com) — virtual hosting servers. 
-Whichever one you choose, your data and SelfPrivacy services will live on it.
+Whichever one you choose, your data and SelfPrivacy services will live on it. Be warned that Hetzner has been caught [spoofing certificates before](https://notes.valdikss.org.ru/jabber.ru-mitm/).
 *   [NameCheap](https://www.namecheap.com/), [Porkbun](https://porkbun.com) or any other registrar, 
 to purchase your personal address on the Internet — the domain that will point to the server.
 *   [deSEC](https://desec.io/) or [CloudFlare](https://cloudflare.com) (not recommended) is a DNS server, where your personal address (domain) works.
