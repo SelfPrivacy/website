@@ -46,7 +46,7 @@ description: >
 
 ### Регистрируемся:
 *   [Hetzner](https://www.hetzner.com) или [DigitalOcean](https://www.digitalocean.com) — хостинги виртуальных серверов.
-Какой выберете, в том и будут жить ваши данные и сервисы SelfPrivacy. Предупреждаем что Hetzner ранее, был [замечен за подменом сертификатов](https://notes.valdikss.org.ru/jabber.ru-mitm/).
+Какой выберете, в том и будут жить ваши данные и сервисы SelfPrivacy. Предупреждаем, что Hetzner ранее был [замечен за подменой сертификатов](https://notes.valdikss.org.ru/jabber.ru-mitm/).
 *   [NameCheap](https://www.namecheap.com/), [Porkbun](https://porkbun.com) или любой другой регистратор,
 * для покупки личного адреса в интернете — домена, который будет указывать на сервер.
 *   [deSEC](https://desec.io/) или [CloudFlare](https://cloudflare.com) (не рекомендуем) — DNS сервер, где работает ваш домен.
