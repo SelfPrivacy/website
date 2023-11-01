@@ -49,4 +49,3 @@ This can happen if the third-party service has a restriction to only connect to 
 
 ### Should I use an extension to encrypt my Nextcloud?
 We do not recommend it. The encryption keys are stored on the server, which makes such encryption practically useless. 
-Also, during our tests, the extension was not stable and the authors had unfixed bugs in the code.
