@@ -148,9 +148,12 @@ nixos-rebuild switch
 
 ## Перенос записей
 
+
 Войдите сразу в [CloudFlare](https://cloudflare.com/) и в [deSEC](https://desec.io/).
 
-В интерфейсе [deSEC](https://desec.io/) в панели "Domain Managment" нажмите на ваш домен.
+
+#### В интерфейсе deSEC
+По [ссылке](https://desec.io/), в панели "Domain Managment" нажмите на ваш домен.
 
 {{< imgproc howtodesec1 Fill "600x350" />}}
 
@@ -158,12 +161,18 @@ nixos-rebuild switch
 
 {{< imgproc howtodesec2 Fill "600x350" />}}
 
-Перейти в интерфейсе CloudFlare в настройки вашего домена, потом в "DNS", далее "Records".
+
+##### В интерфейсе CloudFlare
+По [ссылке](https://cloudflare.com/), перейдите в настройки вашего домена, это находится в разделе "Websites".
+
+Выберите ваш домен.
+
+{{< imgproc howcloudflare2 Fill "363x442" />}}
+
+Теперь в "DNS", далее "Records".
 
 {{< imgproc howcloudflare Fill "363x442" />}}
 
-
-В интерфейсе deSEC нажмите на плюсик.
 
 #### Первая запись: api
 Орентируясь по примеру с скриншота переносите ваши параметры "api" (смотрите на столбик "Name") записи в соответвии с их цветами.
