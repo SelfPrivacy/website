@@ -83,12 +83,12 @@ If it disable, automatic backups will not be performed.
   * Go to your Backblaze/other cloud interface directly;
   * Rewind the bucket to its previous state before the deletion event occurred;
   * Open SelfPrivacy app;
-  * Invalidate snapshot cache;
+  * Update the snapshot list;
   * List the snapshots;
   * Restore from snapshots as usual.
 
 ## Troubleshooting backups
 
-  * If you suspect that the list of snapshots is incorrect, try clearing the cache;
+  * If you suspect that the list of snapshots is incorrect, try to update snapshot list;
   * If an inplace restore has failed, make sure that your cloud is accessible and your contract is active. Then try to either restore a snapshot you tried to restore, or a pre-restore snapshot that was automatically generated;
   * If you do not have enough space on the disk for a safe restore, try restoring inplace.
