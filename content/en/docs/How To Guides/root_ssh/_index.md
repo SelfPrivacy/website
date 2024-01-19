@@ -41,7 +41,7 @@ To access your server's root shell you will have to generate your SSH key and ad
 4. Open the Command Prompt. You can do this by pressing **Win+R**, typing `cmd` and pressing **Enter**.
 5. Run the following command, replacing `user_name` with your Windows username:
     ```ps1
-    ssh-keygen -t ed25519 -f C:\Users\user_name\.ssh\id_ed25519.pub
+    ssh-keygen -t ed25519 -f C:\Users\user_name\.ssh\id_ed25519
     ```
     You will be asked to enter a passphrase. You can leave it empty, but it is recommended to use a passphrase.
     If you do not want to use a passphrase, press **Enter**.
