@@ -3,7 +3,7 @@
 {{ $side := .Get 2 }}
 {{ if eq $side "right" }}
 <div class="d-flex flex-column flex-lg-row flex-xl-row justify-content-md-center mt-5 align-items-center">
-        <div class="col-md-8 col-xs-12 my-auto px-5">
+        <div class="col-xl-4 col-lg-6 col-md-8 col-xs-12 my-auto px-5">
             {{ if $title }}
                 <h2 class="sp-feature-title">{{ $title }}</h2>
             {{ end }}
@@ -21,7 +21,7 @@
             <img class="card-img-top rounded-img" src="{{ $illustration.RelPermalink }}">
         </div>
         {{ end }}
-        <div class="col-md-8 col-xs-12 my-auto px-5">
+        <div class="col-xl-4 col-lg-6 col-md-8 col-xs-12 my-auto px-5">
             {{ if $title }}
                 <h2 class="sp-feature-title">{{ $title }}</h2>
             {{ end }}
