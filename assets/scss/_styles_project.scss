@@ -9,9 +9,6 @@
   }
 }
 
-
-
-
 @media (min-width: 768px)  {
   .td-sidebar {
     padding-top: 5rem;
@@ -26,6 +23,10 @@
 
 .rounded-img {
   border-radius: 1rem;
+}
+
+.card-title {
+  font-weight: 600;
 }
 
 .sp-button-shadow {
@@ -60,6 +61,10 @@
       color: $navbar-dark-disabled-color;
     }
   }
+}
+
+.text-secondary {
+  font-weight: 600;
 }
 
 .sp-service-icon {
