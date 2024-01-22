@@ -116,3 +116,25 @@
 .sp-advantages {
   row-gap: 20vh;
 }
+
+.sp-feature {
+  position: sticky;
+  top: 20vh;
+  height: 60vh;
+  align-items: center;
+}
+
+.sp-feature-green {
+  background-color: #e9f1da !important;
+}
+.sp-feature-blue {
+  background-color: #e1eaea !important;
+}
+.sp-feature-purple {
+  background-color: #ebe0e8 !important;
+}
+
+.sp-advantages-header {
+  position: sticky;
+  top: 14vh;
+}
