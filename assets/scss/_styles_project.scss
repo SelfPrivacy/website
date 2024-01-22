@@ -9,9 +9,6 @@
   }
 }
 
-
-
-
 @media (min-width: 768px)  {
   .td-sidebar {
     padding-top: 5rem;
@@ -22,6 +19,17 @@
   .td-sidebar-toc {
     padding-top: 2.75rem;
   }
+}
+.carousel-control-next, .carousel-control-prev {
+  background-image: none;
+}
+
+.carousel-control-next {
+  right: -15%
+}
+
+.carousel-control-prev {
+  left: -15%
 }
 
 .rounded-img {
