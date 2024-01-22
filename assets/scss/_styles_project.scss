@@ -109,7 +109,8 @@
 .sp-supported-by-list {
   display: flex;
   align-items: center;
-  justify-content: space-around;
+  justify-content: center;
+  column-gap: 10vw;
   flex-wrap: wrap;
 }
 
