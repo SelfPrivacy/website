@@ -5,7 +5,13 @@
     display: none;
   }
   .nav-link {
+    color: $secondary !important;
     font-weight: 600;
+  }
+  .nav-link:hover, .nav-link.active{
+    background-color: #616161;
+    color: white;
+    border-radius: 5px;
   }
 }
 
