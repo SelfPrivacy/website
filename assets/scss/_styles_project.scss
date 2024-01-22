@@ -36,6 +36,10 @@
   border-radius: 1rem;
 }
 
+.card-title {
+  font-weight: 600;
+}
+
 .sp-button-shadow {
   box-shadow: 0px -0.5rem 0px 0px rgba(0, 0, 0, 0.1) inset;
 }
@@ -68,6 +72,10 @@
       color: $navbar-dark-disabled-color;
     }
   }
+}
+
+.text-secondary {
+  font-weight: 600;
 }
 
 .sp-service-icon {
@@ -103,4 +111,8 @@
   align-items: center;
   justify-content: space-around;
   flex-wrap: wrap;
+}
+
+.sp-advantages {
+  row-gap: 20vh;
 }
