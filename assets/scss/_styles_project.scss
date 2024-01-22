@@ -91,6 +91,7 @@
   box-shadow: 0 8px 8px rgba(0, 0, 0, 0.25);
   border-radius: 10px;
   border: none;
+  max-width: 30vw;
 }
 
 .sp-services-row {
@@ -120,7 +121,7 @@
 .sp-feature {
   position: sticky;
   top: 20vh;
-  height: 60vh;
+  min-height: 70vh;
   align-items: center;
 }
 
