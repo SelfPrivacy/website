@@ -139,3 +139,16 @@
   position: sticky;
   top: 14vh;
 }
+
+body {
+  overflow-x: hidden;
+}
+
+.container-fluid {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+.section.bg-dark {
+  height: 70vh;
+}
