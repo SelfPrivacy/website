@@ -15,6 +15,23 @@
   }
 }
 
+.td-navbar .td-navbar-nav-scroll {
+  height: unset !important;
+  margin-top: unset !important;
+}
+
+.td-navbar .td-navbar-nav-scroll .nav-link {
+  padding: 1vh 2vw;
+}
+
+.td-navbar .td-navbar-nav-scroll .navbar-nav {
+  padding-bottom: 0 !important;
+}
+
+.nav-item {
+  margin-right: .5vw !important;
+}
+
 @media (min-width: 768px)  {
   .td-sidebar {
     padding-top: 5rem;
