@@ -9,8 +9,18 @@
   }
 }
 
+.td-toc ul {
+  margin-top: 1rem;
+}
 
+.td-toc li {
+  display: block;
+  padding-bottom: .5rem;
+}
 
+.td-toc a{
+  display: inline !important;
+}
 
 @media (min-width: 768px)  {
   .td-sidebar {
