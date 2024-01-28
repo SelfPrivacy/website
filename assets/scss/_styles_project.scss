@@ -9,8 +9,10 @@
   }
 }
 
-
-
+.dropdown-menu {
+  right: 0;
+  left: unset;
+}
 
 @media (min-width: 768px)  {
   .td-sidebar {
