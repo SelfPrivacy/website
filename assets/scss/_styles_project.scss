@@ -54,7 +54,11 @@ ul.ul-2>.td-sidebar-nav__section-title a:hover {
   color: $blue !important;
 }
 
-.td-toc ul {
+li:has(input[type="checkbox"]) {
+  list-style-type: none;
+}
+
+  .td-toc ul {
   margin-top: 1rem;
 }
 
