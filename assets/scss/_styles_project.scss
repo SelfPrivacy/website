@@ -24,6 +24,18 @@
   padding: .5rem 1.5rem;
 }
 
+.sp-footer a.nav-link span {
+  width: 2rem;
+  display: inline-flex;
+  align-items: center;
+  border-radius: .1rem;
+  padding: .5rem;
+}
+
+.sp-footer span i {
+  margin: auto;
+}
+
 .td-navbar .td-navbar-nav-scroll .navbar-nav {
   padding-bottom: 0 !important;
 }
