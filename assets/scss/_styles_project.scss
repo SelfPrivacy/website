@@ -21,7 +21,17 @@
   border-radius: 0.25rem;
 }
 
-  .td-toc ul {
+.td-sidebar-nav .td-sidebar-link__page,
+ul.ul-2>.td-sidebar-nav__section-title a {
+  color: #616161 !important;
+  font-weight: 400;
+}
+
+ul.ul-2>.td-sidebar-nav__section-title a:hover {
+  color: $blue !important;
+}
+
+.td-toc ul {
   margin-top: 1rem;
 }
 
