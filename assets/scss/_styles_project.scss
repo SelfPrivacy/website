@@ -117,3 +117,18 @@
   border: none;
   margin-top: 1rem;
 }
+
+a.nav-link.sp-coming-soon {
+  pointer-events: none;
+  cursor: default;
+  color: #616161;
+}
+
+a.nav-link.sp-coming-soon::after {
+  content: "Coming soon!";
+  background-color: #616161;
+  color: $dark;
+  margin-left: .5rem;
+  padding: .1rem;
+  border-radius: .1rem;
+}
