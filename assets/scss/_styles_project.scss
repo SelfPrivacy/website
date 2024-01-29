@@ -13,6 +13,19 @@ li:has(input[type="checkbox"]) {
   list-style-type: none;
 }
 
+  .td-toc ul {
+  margin-top: 1rem;
+}
+
+.td-toc li {
+  display: block;
+  padding-bottom: .5rem;
+}
+
+.td-toc a{
+  display: inline !important;
+}
+
 @media (min-width: 768px)  {
   .td-sidebar {
     padding-top: 5rem;
@@ -107,4 +120,19 @@ li:has(input[type="checkbox"]) {
   border-radius: 10px;
   border: none;
   margin-top: 1rem;
+}
+
+a.nav-link.sp-coming-soon {
+  pointer-events: none;
+  cursor: default;
+  color: #616161;
+}
+
+a.nav-link.sp-coming-soon::after {
+  content: "Coming soon!";
+  background-color: #616161;
+  color: $dark;
+  margin-left: .5rem;
+  padding: .1rem;
+  border-radius: .1rem;
 }

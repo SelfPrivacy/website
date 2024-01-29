@@ -55,6 +55,9 @@ other = "Google Play"
 [footer_download_apk]
 other = "APK файл"
 
+[footer_download_ios]
+other = "App Store"
+
 [footer_download_desktop]
 other = "Для компьютера"
 
