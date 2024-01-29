@@ -5,8 +5,31 @@
     display: none;
   }
   .nav-link {
+    color: $secondary !important;
     font-weight: 600;
   }
+  .nav-link:hover, .nav-link.active{
+    background-color: #616161;
+    color: white;
+    border-radius: 5px;
+  }
+}
+
+.td-navbar .td-navbar-nav-scroll {
+  height: unset !important;
+  margin-top: unset !important;
+}
+
+.td-navbar .td-navbar-nav-scroll .nav-link {
+  padding: .5rem 1.5rem;
+}
+
+.td-navbar .td-navbar-nav-scroll .navbar-nav {
+  padding-bottom: 0 !important;
+}
+
+.nav-item {
+  margin-right: .5rem !important;
 }
 
 .dropdown-menu {
@@ -60,6 +83,10 @@ ul.ul-2>.td-sidebar-nav__section-title a:hover {
   border-radius: 1rem;
 }
 
+.card-title {
+  font-weight: 600;
+}
+
 .sp-button-shadow {
   box-shadow: 0px -0.5rem 0px 0px rgba(0, 0, 0, 0.1) inset;
 }
@@ -95,6 +122,10 @@ ul.ul-2>.td-sidebar-nav__section-title a:hover {
       color: $navbar-dark-disabled-color;
     }
   }
+}
+
+.text-secondary {
+  font-weight: 600;
 }
 
 .sp-service-icon {
@@ -138,6 +169,10 @@ ul.ul-2>.td-sidebar-nav__section-title a:hover {
   border-radius: 10px;
   border: none;
   margin-top: 1rem;
+}
+
+body {
+  background-color: whitesmoke;
 }
 
 a.nav-link.sp-coming-soon {
