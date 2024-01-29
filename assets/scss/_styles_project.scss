@@ -9,6 +9,18 @@
   }
 }
 
+.dropdown-menu {
+  right: 0;
+  left: unset;
+  padding: 0px;
+  box-shadow: 0 8px 8px rgba(0, 0, 0, 0.25);
+}
+
+.dropdown-item {
+  padding: 0.5rem 1.5rem;
+  border-radius: 0.25rem;
+}
+
 .td-sidebar-nav .td-sidebar-link__page,
 ul.ul-2>.td-sidebar-nav__section-title a {
   color: #616161 !important;
