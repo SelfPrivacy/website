@@ -15,6 +15,10 @@
   }
 }
 
+.td-breadcrumbs__single {
+  visibility: hidden;
+}
+
 .td-navbar .td-navbar-nav-scroll {
   height: unset !important;
   margin-top: unset !important;
