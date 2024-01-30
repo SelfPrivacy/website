@@ -236,11 +236,7 @@ a.nav-link.sp-coming-soon::after {
   color: $white
 }
 
-.sp-docs-logoblock-card ul {
-  margin-bottom: 1rem;
-}
-
-.sp-docs-logoblock-card h4 {
+.sp-docs-logoblock-card h3 {
   margin-top: 1rem;
 }
 
@@ -251,5 +247,9 @@ a.nav-link.sp-coming-soon::after {
 }
 
 .sp-docs-logoblock img {
-  width: 24rem;
+  width: 16rem;
+}
+
+.sp-docs-logoblock-card {
+  margin: 2rem 0 3rem 0;
 }

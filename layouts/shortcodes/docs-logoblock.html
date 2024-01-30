@@ -2,7 +2,7 @@
 {{ $bg := .Get 1 }}
 {{ $usecase := .Get 2 }}
 <div class="sp-docs-logoblock-card d-flex flex-column">
-    <h3>{{$usecase}}</h3>
     <div class="sp-docs-logoblock" style="background-color: {{ $bg }}"><img src="{{ $logo }}" alt=""></div>
+    <h3>{{$usecase}}</h3>
     {{ .Inner }}
 </div>

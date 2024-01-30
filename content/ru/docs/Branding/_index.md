@@ -14,14 +14,24 @@ date: 2024-01-26
 * [Figma](https://www.figma.com/community/file/1035203688168086460)
 
 ## Логотип
-{{% docs-logoblock "logo.svg" "#30312C" Основной %}}
-#### Где использовать
+{{% docs-logoblock "logo.svg" "#30312C" Основной цветной%}}
 * Шапка сайта
 {{% /docs-logoblock %}}
 
-{{% docs-logoblock "logo_hor_bw.svg" "#d3d3d3" Чёрно-белый %}}{{% /docs-logoblock %}}
+{{% docs-logoblock "logo_hor_bw.svg" "#d3d3d3" "Основной чёрно-белый" %}}{{% /docs-logoblock %}}
 
-* Лого компактный
+{{% docs-logoblock "logo_compact.svg" "#30312C" "Компактный цветной" %}}{{% /docs-logoblock %}}
+
+{{% docs-logoblock "logo_compact_bw.svg" "#d3d3d3" "Компактный чёрно-белый" %}}{{% /docs-logoblock %}}
+
+{{% docs-logoblock "logo_round.svg" "#d3d3d3" "Цветной в круге" %}}
+* Аватарки в социальных сетях
+{{% /docs-logoblock %}}
+
+{{% docs-logoblock "logo_squared.svg" "#d3d3d3" "Цветной в квадрате" %}}
+* Аватарки в социальных сетях
+{{% /docs-logoblock %}}
+
 * Лого маленький
 
 ## Основные цвета
