@@ -235,3 +235,13 @@ a.nav-link.sp-coming-soon::after {
   margin-left: .5rem;
   color: $white
 }
+
+.sp-docs-logoblock-card ul {
+  margin-bottom: 1rem;
+}
+
+.sp-docs-logoblock {
+  padding: 5rem;
+  display: flex;
+  justify-content: center;
+}
