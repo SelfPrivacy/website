@@ -42,8 +42,31 @@ date: 2024-01-26
 {{< docs-colorblock Серый "#616161" "97, 97, 97" "100, 100, 100, 100">}}
 {{< /docs-colorblock >}}
 
+
+## Дополнительные цвета
+
+{{< docs-colorblock Тёмно-серый "#30312C" "48, 49, 44" "100, 100, 100, 100">}}
+{{< /docs-colorblock >}}
+
 {{< docs-colorblock Зелёный "#7EB07F" "126, 176, 127" "100, 100, 100, 100">}}
 {{< /docs-colorblock >}}
+
+{{< docs-colorblock Тёмно-зелёный "#6b7a49" "48, 49, 44" "100, 100, 100, 100">}}
+{{< /docs-colorblock >}}
+
+{{< docs-colorblock Фиолетовый "#c7abc0" "48, 49, 44" "100, 100, 100, 100">}}
+{{< /docs-colorblock >}}
+
+{{< docs-colorblock Тёмно-фиолетовый "#876e81" "48, 49, 44" "100, 100, 100, 100">}}
+{{< /docs-colorblock >}}
+
+{{< docs-colorblock Голубой "#a3c1c0" "48, 49, 44" "100, 100, 100, 100">}}
+{{< /docs-colorblock >}}
+
+{{< docs-colorblock Тёмно-голубой "#5a7a77" "48, 49, 44" "100, 100, 100, 100">}}
+{{< /docs-colorblock >}}
+
+
 
 ## Шрифты
 * Montserrat для заголовков
