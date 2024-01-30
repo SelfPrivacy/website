@@ -132,3 +132,7 @@ a.nav-link.sp-coming-soon::after {
   padding: .1rem;
   border-radius: .1rem;
 }
+
+main ul li::marker {
+  color: $secondary
+}
