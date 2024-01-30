@@ -1,0 +1,17 @@
+{{ $name := .Get 0 }}
+{{ $hex := .Get 1 }}
+{{ $rgb := .Get 2 }}
+{{ $cmyk := .Get 3 }}
+<div class="sp-docs-colorblock-card d-flex flex-column">
+    <div class="sp-colorblock d-flex align-items-end" style="background-color: {{ $hex }}">
+        <h3 class="sp-colorblock-hex">{{ $hex }}</h3>
+    </div>
+    <div class="sp-colorblock-text">
+        <h4>{{ $name }}</h4>
+        <h5>RGB: </h5>
+        <p>{{ $rgb }}<p></p>
+        <h5>CMYK: </h5>
+        <p>{{ $cmyk }}<p>
+        {{ .Inner }}
+    </div>
+</div>

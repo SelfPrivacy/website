@@ -205,3 +205,35 @@ a.nav-link.sp-coming-soon::after {
   padding: .1rem;
   border-radius: .1rem;
 }
+
+.sp-docs-colorblock-card {
+  background: #FFFFFF;
+  box-shadow: 0 8px 8px rgba(0, 0, 0, 0.25);
+  border: none;
+}
+
+.sp-colorblock {
+  display: block;
+  height: 6rem;
+  width: auto;
+}
+
+.sp-colorblock-text {
+  margin: 1rem;
+}
+
+.sp-colorblock-text h4 {
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.sp-colorblock-text p {
+  margin-bottom: .5rem;
+}
+
+.sp-colorblock-hex {
+  font-weight: 600;
+  font-size: x-large;
+  margin-left: .5rem;
+  color: $white
+}
