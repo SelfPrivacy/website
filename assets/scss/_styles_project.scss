@@ -240,8 +240,16 @@ a.nav-link.sp-coming-soon::after {
   margin-bottom: 1rem;
 }
 
+.sp-docs-logoblock-card h4 {
+  margin-top: 1rem;
+}
+
 .sp-docs-logoblock {
   padding: 5rem;
   display: flex;
   justify-content: center;
+}
+
+.sp-docs-logoblock img {
+  width: 24rem;
 }

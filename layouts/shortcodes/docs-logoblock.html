@@ -3,7 +3,6 @@
 {{ $usecase := .Get 2 }}
 <div class="sp-docs-logoblock-card d-flex flex-column">
     <h3>{{$usecase}}</h3>
-    <div class="sp-docs-logoblock" style="background-color: {{ $bg }}"><img class="" src="{{ $logo }}" alt=""></div>
-    <h4 class="mt-3">Где использовать</h4>
+    <div class="sp-docs-logoblock" style="background-color: {{ $bg }}"><img src="{{ $logo }}" alt=""></div>
     {{ .Inner }}
 </div>
