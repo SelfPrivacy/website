@@ -33,6 +33,7 @@ date: 2024-01-26
 {{% /docs-logoblock %}}
 
 {{% docs-logoblock "app_icon_gp.png" "#d3d3d3" "Иконка приложения" %}}
+* [Google Play icon design specifications](https://developer.android.com/distribute/google-play/resources/icon-design-specifications)
 {{% /docs-logoblock %}}
 
 {{% docs-logoblock "favicon-32x32.png" "#d3d3d3" "Фавикон" %}}
@@ -55,22 +56,22 @@ date: 2024-01-26
 {{< docs-colorblock Зелёный "#7EB07F" "126, 176, 127" "100, 100, 100, 100">}}
 {{< /docs-colorblock >}}
 
-{{< docs-colorblock Фиолетовый "#c7abc0" "48, 49, 44" "100, 100, 100, 100">}}
+{{< docs-colorblock Фиолетовый "#c7abc0" "199, 171, 192" "100, 100, 100, 100">}}
 {{< /docs-colorblock >}}
 
-{{< docs-colorblock Тёмно-фиолетовый "#876e81" "48, 49, 44" "100, 100, 100, 100">}}
+{{< docs-colorblock Тёмно-фиолетовый "#876e81" "135, 110, 129" "100, 100, 100, 100">}}
 {{< /docs-colorblock >}}
 
-{{< docs-colorblock Голубой "#a3c1c0" "48, 49, 44" "100, 100, 100, 100">}}
+{{< docs-colorblock Голубой "#a3c1c0" "163, 193, 192" "100, 100, 100, 100">}}
 {{< /docs-colorblock >}}
 
-{{< docs-colorblock Тёмно-голубой "#5a7a77" "48, 49, 44" "100, 100, 100, 100">}}
+{{< docs-colorblock Тёмно-голубой "#5a7a77" "90, 122, 119" "100, 100, 100, 100">}}
 {{< /docs-colorblock >}}
 
-{{< docs-colorblock Красный "#daa799" "48, 49, 44" "100, 100, 100, 100">}}
+{{< docs-colorblock Красный "#daa799" "218, 167, 153" "100, 100, 100, 100">}}
 {{< /docs-colorblock >}}
 
-{{< docs-colorblock Тёмно-красный "#a9543c" "48, 49, 44" "100, 100, 100, 100">}}
+{{< docs-colorblock Тёмно-красный "#a9543c" "169, 84, 60" "100, 100, 100, 100">}}
 {{< /docs-colorblock >}}
 
 ## Текст
