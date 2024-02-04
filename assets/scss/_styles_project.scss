@@ -77,6 +77,11 @@
   border-radius: 0.25rem;
 }
 
+.td-sidebar-nav-active-item {
+  color: $primary !important;
+  font-weight: 600;
+}
+
 .td-sidebar-nav .td-sidebar-link__page,
 ul.ul-2>.td-sidebar-nav__section-title a {
   color: #616161 !important;
