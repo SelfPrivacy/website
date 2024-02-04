@@ -1,32 +1,4 @@
-.td-navbar {
-  background: $dark;
-  min-height: 5rem;
-  .navbar-brand__name {
-    display: none;
-  }
-  .nav-link {
-    color: $secondary !important;
-    font-weight: 600;
-  }
-  .nav-link:hover, .nav-link.active{
-    background-color: #616161;
-    color: white;
-    border-radius: 5px;
-  }
-}
-
-.td-breadcrumbs__single {
-  visibility: hidden;
-}
-
-.td-navbar .td-navbar-nav-scroll {
-  height: unset !important;
-  margin-top: unset !important;
-}
-
-.td-navbar .td-navbar-nav-scroll .nav-link {
-  padding: .5rem 1.5rem;
-}
+@import "docsy_overrides";
 
 .sp-footer a.nav-link span {
   width: 2rem;
@@ -38,10 +10,6 @@
 
 .sp-footer span i {
   margin: auto;
-}
-
-.td-navbar .td-navbar-nav-scroll .navbar-nav {
-  padding-bottom: 0 !important;
 }
 
 .nav-item {
