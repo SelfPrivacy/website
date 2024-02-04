@@ -210,3 +210,16 @@ a.nav-link.sp-coming-soon::after {
   padding: .1rem .5rem;
   border-radius: .1rem;
 }
+
+.tab-content .tab-pane {
+  border: 1px solid rgba(0, 0, 0, 0.125) !important;
+  border-radius: 0px .25rem .25rem .25rem;
+}
+
+.nav-tabs {
+  border: none !important;
+}
+
+.td-content ul li, .td-content ol li {
+  margin-bottom: unset !important;
+}
