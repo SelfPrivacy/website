@@ -7,10 +7,10 @@
     .nav-link {
         color: $secondary !important;
         font-weight: 600;
-    }
-    .nav-link:hover, .nav-link.active{
-        background-color: $gray;
-        border-radius: 5px;
+        &:hover, &.nav-link.active{
+            background-color: $gray;
+            border-radius: 5px;
+        }
     }
     .td-navbar-nav-scroll {
         height: unset !important;
@@ -32,10 +32,9 @@
 ul.ul-2>.td-sidebar-nav__section-title a {
     color: $gray !important;
     font-weight: 400;
-}
-
-ul.ul-2>.td-sidebar-nav__section-title a:hover {
-    color: $blue !important;
+    &:hover {
+        color: $blue !important;
+    }
 }
 
 .td-toc {
@@ -55,15 +54,13 @@ ul.ul-2>.td-sidebar-nav__section-title a:hover {
     .tab-pane {
         border: 1px solid rgba(0, 0, 0, 0.125) !important;
         border-radius: 0px .25rem .25rem .25rem;
+        max-width: 100% !important;
     }
     ul li, ol li {
         margin-bottom: unset !important;
     }
     div {
         transition: none;
-    }
-    .tab-pane {
-        max-width: 100% !important;
     }
 }
 
