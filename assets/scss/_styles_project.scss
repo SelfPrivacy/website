@@ -10,7 +10,8 @@
     border-radius: 5px;
   }
   .nav-link:hover {
-    background-color: #61616177;
+    background-color: #61616144;
+    transition: background-color 0.2s ease-in-out;
   }
   
   .nav-link.active{
@@ -30,6 +31,18 @@
 
 .td-navbar .td-navbar-nav-scroll .nav-link {
   padding: .5rem 1.5rem;
+}
+
+.sp-footer h2,
+.sp-footer h3,
+.sp-footer a.nav-link {
+  padding: 0.3rem 1rem !important;
+}
+
+.sp-footer a.nav-link:hover {
+  background-color: #61616144;
+  transition: background-color 0.2s ease-in-out;
+  border-radius: .3rem;
 }
 
 .sp-footer a.nav-link span {
