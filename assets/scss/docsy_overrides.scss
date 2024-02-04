@@ -9,7 +9,7 @@
         font-weight: 600;
     }
     .nav-link:hover, .nav-link.active{
-        background-color: #616161;
+        background-color: $gray;
         border-radius: 5px;
     }
     .td-navbar-nav-scroll {
@@ -30,7 +30,7 @@
 
 .td-sidebar-nav .td-sidebar-link__page,
 ul.ul-2>.td-sidebar-nav__section-title a {
-    color: #616161 !important;
+    color: $gray !important;
     font-weight: 400;
 }
 
@@ -82,7 +82,7 @@ ul.ul-2>.td-sidebar-nav__section-title a:hover {
     right: 0;
     left: unset;
     padding: 0px;
-    box-shadow: 0 8px 8px rgba(0, 0, 0, 0.25);
+    box-shadow: $shadow;
 }
   
 .dropdown-item {
