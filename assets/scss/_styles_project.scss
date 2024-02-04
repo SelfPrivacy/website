@@ -220,6 +220,14 @@ a.nav-link.sp-coming-soon::after {
   border: none !important;
 }
 
+.nav-tabs a:not(.active).nav-link:hover {
+  background-color:  #0d6efd11;
+}
+
 .td-content ul li, .td-content ol li {
   margin-bottom: unset !important;
+}
+
+.tab-content div {
+  transition: none;
 }
