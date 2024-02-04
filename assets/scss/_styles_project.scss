@@ -7,11 +7,15 @@
   .nav-link {
     color: $secondary !important;
     font-weight: 600;
+    border-radius: 5px;
   }
-  .nav-link:hover, .nav-link.active{
+  .nav-link:hover {
+    background-color: #61616177;
+  }
+  
+  .nav-link.active{
     background-color: #616161;
     color: white;
-    border-radius: 5px;
   }
 }
 
