@@ -39,36 +39,78 @@ ul.ul-2>.td-sidebar-nav__section-title a:hover {
   color: $blue !important;
 }
 
-.td-toc ul {
-    margin-top: 1rem;
-  }
-  
-  .td-toc li {
-    display: block;
-    padding-bottom: .5rem;
-  }
-  
-  .td-toc a{
-    display: inline !important;
-  }
+.td-toc {
+    ul {
+        margin-top: 1rem;
+    }
+    li {
+        display: block;
+        padding-bottom: .5rem;
+    }
+    a {
+        display: inline !important;
+    }
+}
 
-  .tab-content .tab-pane {
-    border: 1px solid rgba(0, 0, 0, 0.125) !important;
-    border-radius: 0px .25rem .25rem .25rem;
-  }
-  
-  .nav-tabs {
+.tab-content {
+    .tab-pane {
+        border: 1px solid rgba(0, 0, 0, 0.125) !important;
+        border-radius: 0px .25rem .25rem .25rem;
+    }
+    ul li, ol li {
+        margin-bottom: unset !important;
+    }
+    div {
+        transition: none;
+    }
+    .tab-pane {
+        max-width: 100% !important;
+    }
+}
+
+.nav-tabs {
     border: none !important;
-  }
+    a:not(.active).nav-link:hover {
+        background-color:  #0d6efd11;
+    }
+}
+
+.nav-item {
+    margin-right: .5rem !important;
+}
   
-  .nav-tabs a:not(.active).nav-link:hover {
-    background-color:  #0d6efd11;
-  }
+.dropdown-menu {
+    right: 0;
+    left: unset;
+    padding: 0px;
+    box-shadow: 0 8px 8px rgba(0, 0, 0, 0.25);
+}
   
-  .td-content ul li, .td-content ol li {
-    margin-bottom: unset !important;
-  }
+.dropdown-item {
+    padding: 0.5rem 1.5rem;
+    border-radius: 0.25rem;
+}
   
-  .tab-content div {
-    transition: none;
-  }
+li:has(input[type="checkbox"]) {
+    list-style-type: none;
+}
+
+.btn {
+    font-weight: 600;
+}
+
+.text-secondary {
+    font-weight: 600;
+}
+
+@media (min-width: 768px)  {
+    .td-sidebar {
+      padding-top: 5rem;
+    }
+    .td-404 main, .td-main main {
+      padding-top: 6.5rem;
+    }
+    .td-sidebar-toc {
+      padding-top: 2.75rem;
+    }
+}
