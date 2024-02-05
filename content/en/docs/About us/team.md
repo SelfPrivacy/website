@@ -17,7 +17,7 @@ International team of independent professionals:
 - **ilchub** - DevOps, Backend developer
 - **kherel** - Flutter developer
 - **nikolai** - QA Engineer
-- and a lot of cool cotributors and volonteers
+- and a lot of cool contributors and volunteers
 
 ## We get help
 - [Roscomsvoboda](https://roskomsvoboda.org/). Speech in Russian [youtube](https://www.youtube.com/watch?v=mdeUTUPeJjA).

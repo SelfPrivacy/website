@@ -5,12 +5,87 @@
     display: none;
   }
   .nav-link {
+    color: $secondary !important;
     font-weight: 600;
+  }
+  .nav-link:hover, .nav-link.active{
+    background-color: #616161;
+    color: white;
+    border-radius: 5px;
   }
 }
 
+.td-breadcrumbs__single {
+  visibility: hidden;
+}
 
+.td-navbar .td-navbar-nav-scroll {
+  height: unset !important;
+  margin-top: unset !important;
+}
 
+.td-navbar .td-navbar-nav-scroll .nav-link {
+  padding: .5rem 1.5rem;
+}
+
+.sp-footer a.nav-link span {
+  width: 2rem;
+  display: inline-flex;
+  align-items: center;
+  border-radius: .1rem;
+  padding: .5rem;
+}
+
+.sp-footer span i {
+  margin: auto;
+}
+
+.td-navbar .td-navbar-nav-scroll .navbar-nav {
+  padding-bottom: 0 !important;
+}
+
+.nav-item {
+  margin-right: .5rem !important;
+}
+
+.dropdown-menu {
+  right: 0;
+  left: unset;
+  padding: 0px;
+  box-shadow: 0 8px 8px rgba(0, 0, 0, 0.25);
+}
+
+.dropdown-item {
+  padding: 0.5rem 1.5rem;
+  border-radius: 0.25rem;
+}
+
+.td-sidebar-nav .td-sidebar-link__page,
+ul.ul-2>.td-sidebar-nav__section-title a {
+  color: #616161 !important;
+  font-weight: 400;
+}
+
+ul.ul-2>.td-sidebar-nav__section-title a:hover {
+  color: $blue !important;
+}
+
+li:has(input[type="checkbox"]) {
+  list-style-type: none;
+}
+
+  .td-toc ul {
+  margin-top: 1rem;
+}
+
+.td-toc li {
+  display: block;
+  padding-bottom: .5rem;
+}
+
+.td-toc a{
+  display: inline !important;
+}
 
 @media (min-width: 768px)  {
   .td-sidebar {
@@ -28,6 +103,10 @@
   border-radius: 1rem;
 }
 
+.card-title {
+  font-weight: 600;
+}
+
 .sp-button-shadow {
   box-shadow: 0px -0.5rem 0px 0px rgba(0, 0, 0, 0.1) inset;
 }
@@ -35,7 +114,10 @@
 .sp-button-big-padding {
   padding-bottom: 1rem;
   padding-top: 0.8rem;
-  font-weight: 600;
+}
+
+.btn {
+    font-weight: 600;
 }
 
 .sp-feature-title {
@@ -60,6 +142,10 @@
       color: $navbar-dark-disabled-color;
     }
   }
+}
+
+.text-secondary {
+  font-weight: 600;
 }
 
 .sp-service-icon {
@@ -103,4 +189,24 @@
   border-radius: 10px;
   border: none;
   margin-top: 1rem;
+}
+
+body {
+  background-color: whitesmoke;
+}
+
+a.nav-link.sp-coming-soon {
+  pointer-events: none;
+  cursor: default;
+  color: #616161;
+}
+
+a.nav-link.sp-coming-soon::after {
+  content: "Coming soon!";
+  display: inline-block;
+  background-color: #616161;
+  color: $dark;
+  margin-left: .5rem;
+  padding: .1rem .5rem;
+  border-radius: .1rem;
 }
