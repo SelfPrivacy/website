@@ -1,5 +1,29 @@
 @import "docsy_overrides";
 
+.sp-footer h2,
+.sp-footer h3,
+.sp-footer a.nav-link {
+  padding: 0.3rem 1rem !important;
+}
+
+.sp-footer a.nav-link:hover {
+  background-color: #61616144;
+  transition: background-color 0.2s ease-in-out;
+  border-radius: .3rem;
+}
+
+.sp-footer a.nav-link span {
+  width: 2rem;
+  display: inline-flex;
+  align-items: center;
+  border-radius: .1rem;
+  padding: .5rem;
+}
+
+.sp-footer span i {
+  margin: auto;
+}
+
 .rounded-img {
   border-radius: 1rem;
 }
@@ -57,7 +81,7 @@
 }
 
 .sp-service-card {
-  background: #FFFFFF;
+  background: white;
   box-shadow: 0 8px 8px rgba(0, 0, 0, 0.25);
   border-radius: 10px;
   border: none;
@@ -80,7 +104,7 @@
 }
 
 .sp-supported-by-card {
-  background: #FFFFFF;
+  background: white;
   box-shadow: $shadow;
   border-radius: 10px;
   border: none;
@@ -94,11 +118,11 @@ body {
 a.nav-link.sp-coming-soon {
   pointer-events: none;
   cursor: default;
-  color: #616161;
+  color: $gray;
   &::after {
     content: "Coming soon!";
     display: inline-block;
-    background-color: #616161;
+    background-color: $gray;
     color: $dark;
     margin-left: .5rem;
     padding: .1rem .5rem;

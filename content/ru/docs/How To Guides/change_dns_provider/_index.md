@@ -5,7 +5,6 @@ weight: 2
 date: 2023-10-21
 description: >
     Для тех кто хочет сменить своего dns провайдера уже после установки сервера.
-categories: ["How-To Guides"]
 ---
 
 

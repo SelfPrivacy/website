@@ -1,6 +1,4 @@
 ---
-categories: ["Tutorials"]
-tags: [] 
 title: "Начало работы"
 linkTitle: "Начало работы"
 weight: 1
