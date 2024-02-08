@@ -33,11 +33,11 @@ SelfPrivacy поддерживает два хостинг провайдера:
 
 ### DNS
 
-На выбор [Cloudlare](https://cloudflare.com) или [deSEC](https://desec.io/).
+На выбор [Cloudlare](https://cloudflare.com), [deSEC](https://desec.io/) или [DigitalOcean DNS](https://www.digitalocean.com/).
 
 [deSEC](https://desec.io/) — более приватный вариант, рекомендуется по умолчанию.
 
-[Cloudlare](https://cloudflare.com) — вероятно, собирает данные, иначе сложно объяснить зачем бесплатно проксировать чужой трафик. **В нашем случае мы используем его только как DNS-сервер и ничего не проксируем.** 
+[Cloudlare](https://cloudflare.com) и [DigitalOcean DNS](https://www.digitalocean.com) вероятно, собирают данные в режиме проксирования трафика, иначе сложно объяснить, зачем предоставлять подобное бесплатно. **В нашем случае мы ничего не проксируем, а используем его только как DNS-сервер.** 
 
 В будущем сделаем self-hosted DNS, как только решим проблему надежности.
 
