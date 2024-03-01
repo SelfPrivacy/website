@@ -180,7 +180,7 @@ Find the following:
 Remove your old token from CloudFlare and paste the copied token from deSEC.
 (If CTRL+V doesn't work, try SHIFT+CTRL+V)
 
-```"apiKey": "Сюда ваш токен",```
+```"apiKey": "Your deSEC token",```
 
 It should now look like this:
 
