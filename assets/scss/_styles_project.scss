@@ -91,7 +91,7 @@
 }
 
 .sp-supported-by-img {
-  max-height: 5rem;
+  max-width: 15rem;
   margin: 1rem;
 }
 
@@ -102,9 +102,6 @@
   column-gap: 5vw;
   flex-wrap: wrap;
   margin-top: 2rem;
-  & > a > img {
-    max-width: 15vw;
-  }
 }
 
 a.nav-link.sp-coming-soon {
@@ -135,11 +132,16 @@ body {
   row-gap: 0px;
 }
 
+.sp-advantages-header {
+  position: sticky;
+  top: 10vh;
+  margin-bottom: 5rem;
+}
+
 .sp-feature {
   position: sticky;
-  top: 20vh;
-  min-height: 80vh;
-  align-items: center;
+  top: 0;
+  min-height: 100vh;
 }
 
 .sp-feature-green {
@@ -150,11 +152,6 @@ body {
 }
 .sp-feature-purple {
   background-color: #ebe0e8 !important;
-}
-
-.sp-advantages-header {
-  position: sticky;
-  top: 14vh;
 }
 
 .container-fluid {
