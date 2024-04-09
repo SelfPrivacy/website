@@ -5,7 +5,6 @@ weight: 2
 date: 2023-03-14
 description: >
     Manual cleanup might be required if you need more space on system volume.
-categories: ["How-To Guides"]
 ---
 
 

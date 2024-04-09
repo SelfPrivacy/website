@@ -1,31 +1,15 @@
-.td-navbar {
-  background: $dark;
-  min-height: 5rem;
-  .navbar-brand__name {
-    display: none;
-  }
-  .nav-link {
-    color: $secondary !important;
-    font-weight: 600;
-  }
-  .nav-link:hover, .nav-link.active{
-    background-color: #616161;
-    color: white;
-    border-radius: 5px;
-  }
+@import "docsy_overrides";
+
+.sp-footer h2,
+.sp-footer h3,
+.sp-footer a.nav-link {
+  padding: 0.3rem 1rem !important;
 }
 
-.td-breadcrumbs__single {
-  visibility: hidden;
-}
-
-.td-navbar .td-navbar-nav-scroll {
-  height: unset !important;
-  margin-top: unset !important;
-}
-
-.td-navbar .td-navbar-nav-scroll .nav-link {
-  padding: .5rem 1.5rem;
+.sp-footer a.nav-link:hover {
+  background-color: #61616144;
+  transition: background-color 0.2s ease-in-out;
+  border-radius: .3rem;
 }
 
 .sp-footer a.nav-link span {
@@ -39,77 +23,6 @@
 .sp-footer span i {
   margin: auto;
 }
-
-.td-navbar .td-navbar-nav-scroll .navbar-nav {
-  padding-bottom: 0 !important;
-}
-
-.nav-item {
-  margin-right: .5rem !important;
-}
-
-.dropdown-menu {
-  right: 0;
-  left: unset;
-  padding: 0px;
-  box-shadow: 0 8px 8px rgba(0, 0, 0, 0.25);
-}
-
-.dropdown-item {
-  padding: 0.5rem 1.5rem;
-  border-radius: 0.25rem;
-}
-
-.td-sidebar-nav .td-sidebar-link__page,
-ul.ul-2>.td-sidebar-nav__section-title a {
-  color: #616161 !important;
-  font-weight: 400;
-}
-
-ul.ul-2>.td-sidebar-nav__section-title a:hover {
-  color: $blue !important;
-}
-
-li:has(input[type="checkbox"]) {
-  list-style-type: none;
-}
-
-  .td-toc ul {
-  margin-top: 1rem;
-}
-
-.td-toc li {
-  display: block;
-  padding-bottom: .5rem;
-}
-
-.td-toc a{
-  display: inline !important;
-}
-
-@media (min-width: 768px)  {
-  .td-sidebar {
-    padding-top: 5rem;
-  }
-  .td-404 main, .td-main main {
-    padding-top: 6.5rem;
-  }
-  .td-sidebar-toc {
-    padding-top: 2.75rem;
-  }
-}
-.carousel-control-next, .carousel-control-prev {
-  background-image: none;
-}
-
-.carousel-control-next {
-  right: -15%
-}
-
-.carousel-control-prev {
-  left: -15%
-}
-
 .rounded-img {
   border-radius: 1rem;
 }
@@ -127,10 +40,6 @@ li:has(input[type="checkbox"]) {
   padding-top: 0.8rem;
 }
 
-.btn {
-    font-weight: 600;
-}
-
 .sp-feature-title {
   font-weight: 600;
 }
@@ -140,23 +49,26 @@ li:has(input[type="checkbox"]) {
     font-weight: 600;
     padding: 0.3rem 0;
     color: $navbar-dark-color;
-
     &:hover {
       color: $navbar-dark-hover-color;
     }
-
     &:active {
       color: $navbar-dark-active-color;
     }
-
     &:disabled {
       color: $navbar-dark-disabled-color;
     }
+    span {
+      width: 2rem;
+      display: inline-flex;
+      align-items: center;
+      border-radius: .1rem;
+      padding: .5rem;
+    }
   }
-}
-
-.text-secondary {
-  font-weight: 600;
+  span i {
+    margin: auto;
+  }
 }
 
 .sp-service-icon {
@@ -168,7 +80,7 @@ li:has(input[type="checkbox"]) {
 }
 
 .sp-service-card {
-  background: #FFFFFF;
+  background: white;
   box-shadow: 0 8px 8px rgba(0, 0, 0, 0.25);
   border-radius: 10px;
   border: none;
@@ -176,10 +88,6 @@ li:has(input[type="checkbox"]) {
 
 .sp-services-row {
   margin-top: 6rem;
-}
-
-.tab-content .tab-pane {
-  max-width: 100% !important;
 }
 
 .sp-supported-by-img {
@@ -191,12 +99,40 @@ li:has(input[type="checkbox"]) {
   display: flex;
   align-items: center;
   justify-content: center;
-  column-gap: 10vw;
+  column-gap: 5vw;
   flex-wrap: wrap;
+  margin-top: 2rem;
+  & > a > img {
+    max-width: 15vw;
+  }
+}
+
+a.nav-link.sp-coming-soon {
+  pointer-events: none;
+  cursor: default;
+  color: $gray;
+  &::after {
+    content: "Coming soon!";
+    display: inline-block;
+    background-color: $gray;
+    color: $dark;
+    margin-left: .5rem;
+    padding: .1rem .5rem;
+    border-radius: .1rem;
+  }
+}
+
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  background-color: $bg-color;
 }
 
 .sp-advantages {
-  row-gap: 20vh;
+  row-gap: 0px;
 }
 
 .sp-feature {
@@ -221,31 +157,7 @@ li:has(input[type="checkbox"]) {
   top: 14vh;
 }
 
-body {
-  overflow-x: hidden;
-}
-
 .container-fluid {
   padding-left: 0 !important;
   padding-right: 0 !important;
-}
-
-body {
-  background-color: whitesmoke;
-}
-
-a.nav-link.sp-coming-soon {
-  pointer-events: none;
-  cursor: default;
-  color: #616161;
-}
-
-a.nav-link.sp-coming-soon::after {
-  content: "Coming soon!";
-  display: inline-block;
-  background-color: #616161;
-  color: $dark;
-  margin-left: .5rem;
-  padding: .1rem .5rem;
-  border-radius: .1rem;
 }
