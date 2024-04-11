@@ -1,7 +1,7 @@
 ---
 title: "Roadmap"
 linkTitle: "Roadmap"
-weight: 5
+weight: 3
 date: 2023-10-05
 description: >
   What we are going to do next
