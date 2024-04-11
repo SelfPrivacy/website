@@ -12,7 +12,9 @@
         {{ if $illustration }}
         <div class="col-md-4 col-xs-12 my-auto">
             <object role="img" class="d-flex justify-content-center align-items-center card-img-top" type="image/svg+xml" data="{{ $illustration.RelPermalink }}">
-                <div class="error sp-feature-img"></div>
+                <div class="error sp-feature-img">
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                </div>
             </object>
         </div>
         {{ end }}
@@ -20,7 +22,9 @@
         {{ if $illustration }}
         <div class="col-md-4 col-xs-12 my-auto">
             <object role="img" class="d-flex justify-content-center align-items-center card-img-top" type="image/svg+xml" data="{{ $illustration.RelPermalink }}">
-                <div class="error sp-feature-img"></div>
+                <div class="error sp-feature-img">
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                </div>
             </object>
         </div>
         {{ end }}
