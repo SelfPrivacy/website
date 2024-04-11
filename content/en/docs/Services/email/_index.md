@@ -1,6 +1,7 @@
 ---
 title: "E-mail"
 date: 2023-01-11T17:10:29+03:00
+weight: 1
 description: >
   Self-hosted e-mail service
 ---
