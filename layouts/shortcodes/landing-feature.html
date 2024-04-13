@@ -10,23 +10,19 @@
             {{ .Inner }}
         </div>
         {{ if $illustration }}
-        <div class="col-md-4 col-xs-12 my-auto">
-            <object role="img" class="d-flex justify-content-center align-items-center card-img-top" type="image/svg+xml" data="{{ $illustration.RelPermalink }}">
+            <object role="img" class="col-md-4 col-xs-12 my-auto d-flex justify-content-center align-items-center card-img-top" type="image/svg+xml" data="{{ $illustration.RelPermalink }}">
                 <div class="error sp-feature-img">
                     <i class="fa-solid fa-triangle-exclamation"></i>
                 </div>
             </object>
-        </div>
         {{ end }}
     {{ else }}
         {{ if $illustration }}
-        <div class="col-md-4 col-xs-12 my-auto">
-            <object role="img" class="d-flex justify-content-center align-items-center card-img-top" type="image/svg+xml" data="{{ $illustration.RelPermalink }}">
+            <object role="img" class="col-md-4 col-xs-12 my-auto d-flex justify-content-center align-items-center card-img-top" type="image/svg+xml" data="{{ $illustration.RelPermalink }}">
                 <div class="error sp-feature-img">
                     <i class="fa-solid fa-triangle-exclamation"></i>
                 </div>
             </object>
-        </div>
         {{ end }}
         <div class="col-md-8 col-xs-12 my-auto px-5">
             {{ if $title }}
