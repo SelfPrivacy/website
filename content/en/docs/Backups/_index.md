@@ -2,7 +2,7 @@
 title: "Backups"
 linkTitle: "Backups"
 date: 2023-07-31T
-weight: 2
+weight: 4
 description: >
     Backing up your services so that they are not lost
 ---

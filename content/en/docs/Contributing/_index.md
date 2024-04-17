@@ -2,7 +2,7 @@
 title: "How to contribute"
 linkTitle: "Contributing"
 date: 2023-03-13T
-weight: 2
+weight: 7
 description: >
     You can help with translations and programming 
 ---
