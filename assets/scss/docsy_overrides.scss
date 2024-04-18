@@ -1,6 +1,7 @@
 .td-navbar {
     background: $dark;
     min-height: 5rem;
+    z-index: 15;
     .navbar-brand__name {
         display: none;
     }
@@ -192,4 +193,8 @@ li:has(input[type="checkbox"]) {
     .td-sidebar-toc {
         padding-top: 2.75rem;
     }
+}
+
+.carousel-control-next, .carousel-control-prev {
+    background-image: none;
 }
