@@ -1,6 +1,7 @@
 ---
 title: "Bitwarden"
 date: 2023-01-11T18:09:37+03:00
+weigth: 7
 description: >
   Ваш менеджер паролей 
 ---
