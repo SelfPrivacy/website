@@ -19,11 +19,11 @@ description: >
 
 1. Перейдите в админ панель управления пользователями, на веб-интерфейсе вашего Nextcloud.
 
-{{< imgproc nextcloud1 Fill "626x287" />}}
+{{< imgproc nextcloud1 Fill "1275x853" />}}
 
 2. Нажмите кнопку "New user"
 
-{{< imgproc nextcloud2 Fill "626x287" />}}
+{{< imgproc nextcloud2 Fill "1278x415" />}}
 
 ## Рекомендуемые клиенты
 
@@ -60,17 +60,17 @@ description: >
 
 ### Дополнение контактов
 
-1. Откройте ваш Nextcloud, справа вверху нажмите на иконку контактов. Далее нажмите на надпись "Install the Contacts app."
+1. Откройте ваш Nextcloud, справа вверху нажмите на иконку контактов. Далее нажмите на надпись "Install the Contacts app".
 
-{{< imgproc nextcloud_add_contact Fill "2000x2000" />}}
+{{< imgproc nextcloud_add_contact Fill "1276x610" />}}
 
 2. Нажмите "Download and enable".
 
-{{< imgproc nextcloud_add_contact2 Fill "626x287" />}}
+{{< imgproc nextcloud_add_contact2 Fill "1280x704" />}}
 
 3. Теперь у вас появился новый пункт в меню.
 
-{{< imgproc nextcloud_add_contact3 Fill "626x287" />}}
+{{< imgproc nextcloud_add_contact3 Fill "1278x726" />}}
 
 ### Дополнение календаря
 
@@ -82,11 +82,11 @@ description: >
 
 4. Нажмите "Download and enable".
   
-{{< imgproc nextcloud_add_contact4 Fill "626x287" />}}
+{{< imgproc nextcloud_add_contact4 Fill "1275x1169" />}}
 
 5. У вас снова появился новый пункт в меню.
 
-{{< imgproc nextcloud_add_contact5 Fill "626x287" />}}
+{{< imgproc nextcloud_add_contact5 Fill "1281x465" />}}
 
 ## Синхронизация Nextcloud на разных устройствах
 
@@ -115,12 +115,12 @@ description: >
 
 5. Откроется браузер. Вам нужно войти в свой Nextcloud аккаунт, и разрешить доступ.
 
-{{< imgproc nextcloud3 Fill "626x287" />}}
+{{< imgproc nextcloud3 Fill "1134x466" />}}
 
 6. Возвращаемся назад в приложение DAVx⁵. В качестве имени, введите свою почту которая зарегистрирована в настройках аккаунта Nextcloud.
 
 7. В пункте "Метод контактной группы" выберите вариант "Группы являются категориями контактов".
 
-{{< imgproc nextcloud4 Fill "626x287" />}}
+{{< imgproc nextcloud4 Fill "1200x573" />}}
 
 8. Выберите данные, которые вы хотите синхронизировать.
