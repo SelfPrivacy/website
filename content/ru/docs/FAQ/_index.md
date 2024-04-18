@@ -2,7 +2,7 @@
 title: "Часто задаваемые вопросы"
 linkTitle: "ЧаВо"
 date: 2023-03-13T
-weight: 2
+weight: 7
 description: >
     Частые вопросы о проекте
 ---
