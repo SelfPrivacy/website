@@ -90,7 +90,7 @@ description: >
 
 1. Переходим по [ссылке](https://desec.io/domains), входим в аккаунт.
 2. Нажимаем на **плюс**.
-  
+
 {{< imgproc dns_add_domain Fill "626x287" />}}
 
 3. Вводим ваш домен. Нажимаем **Save**.
@@ -186,7 +186,7 @@ DigitalOcean имеет [хорошую инструкцию](https://docs.digit
 ### Если вы выбрали deSEC: Как получить токен
 
 1. Авторизуемся в [deSEC](https://desec.io/login)
-  
+
 2. Переходим на страницу [Domains](https://desec.io/domains)
 
 3. Переходим на вкладку **Token management**.
