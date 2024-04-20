@@ -2,7 +2,7 @@
 {{ $langPage := cond (gt (len .Translations) 0) . .Site.Home }}
 <div class="dropdown">
 	<a role="button" class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-		<i class="fas fa-globe ml-2"></i>
+		<i class="fas fa-globe ms-2"></i>
 	</a>
 	<ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
 		{{ range $langPage.AllTranslations }}
