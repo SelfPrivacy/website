@@ -1,10 +1,12 @@
 {{/* Link directly to documentation etc., if possible. */}}
 {{ $langPage := cond (gt (len .Translations) 0) . .Site.Home }}
-<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-	<i class="fas fa-globe ml-2"></i>
-</a>
-<div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
-	{{ range $langPage.AllTranslations }}
-	<a class="dropdown-item" href="{{ .RelPermalink }}">{{ .Language.LanguageName }}</a>
-	{{ end }}
+<div class="dropdown">
+	<a role="button" class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+		<i class="fas fa-globe ml-2"></i>
+	</a>
+	<ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+		{{ range $langPage.AllTranslations }}
+		<li><a class="dropdown-item" href="{{ .RelPermalink }}">{{ .Language.LanguageName }}</a></li>
+		{{ end }}
+	</ul>
 </div>
