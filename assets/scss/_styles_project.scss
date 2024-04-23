@@ -119,13 +119,17 @@ a.nav-link.sp-coming-soon {
   }
 }
 
-html, body {
+html {
   max-width: 100%;
   overflow-x: hidden;
 }
 
 body {
   background-color: $bg-color;
+}
+
+a, a.btn-link {
+  text-decoration: none;
 }
 
 .sp-advantages {
