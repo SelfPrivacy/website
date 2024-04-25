@@ -1,4 +1,4 @@
-# github.com/google/docsy v0.5.1
+# github.com/google/docsy v0.9.1
+# github.com/twbs/bootstrap v5.2.3+incompatible
+# github.com/FortAwesome/Font-Awesome v0.0.0-20240108205627-a1232e345536
 # github.com/google/docsy/dependencies v0.5.1
-# github.com/twbs/bootstrap v4.6.2+incompatible
-# github.com/FortAwesome/Font-Awesome v0.0.0-20220831210243-d3a7818c253f
