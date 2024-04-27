@@ -2,7 +2,7 @@
 title: "Frequency Asked Questions"
 linkTitle: "FAQ"
 date: 2023-03-13T
-weight: 2
+weight: 8
 description: >
     Frequently asked questions about our project.
 ---
