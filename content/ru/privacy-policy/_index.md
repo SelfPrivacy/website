@@ -1,7 +1,7 @@
 ---
 title: "Политика"
 date: 2023-04-23
-weight: 5
+type: "docs"
 description: >
   Наши принципы и политика
 ---
