@@ -4,7 +4,7 @@
 {{ $side := .Get 3 }}
 {{ if eq $side "right" }}
 <div class="d-flex flex-column flex-lg-row flex-xl-row justify-content-center align-items-center sp-feature sp-feature{{ $bg }} my-auto">
-        <div class="col-xl-4 col-lg-6 col-md-8 col-xs-12 px-5">
+        <div class="flex-none col-xl-4 col-lg-6 col-md-8 col-xs-12 px-5">
             {{ if $title }}
                 <h2 class="sp-feature-title">{{ $title }}</h2>
             {{ end }}
@@ -12,22 +12,14 @@
         </div>
         {{ if $illustration }}
         <div class="col-lg-4 col-md-6 col-sm-8 col-xs-12">
-            <object role="img" class="my-auto d-flex justify-content-center align-items-center card-img-top" type="image/svg+xml" data="{{ $illustration.RelPermalink }}">
-                <div class="error sp-feature-img">
-                    <i class="fa-solid fa-triangle-exclamation"></i>
-                </div>
-            </object>
+            <img class="card-img-top rounded-img" src="{{ $illustration.RelPermalink }}">
         </div>
         {{ end }}
     {{ else }}
 <div class="d-flex flex-column-reverse flex-lg-row flex-xl-row justify-content-center align-items-center sp-feature sp-feature{{ $bg }}">
         {{ if $illustration }}
         <div class="col-lg-4 col-md-6 col-sm-8 col-xs-12">
-            <object role="img" class="col-lg-4 col-md-6 col-sm-8 col-xs-12 my-auto d-flex justify-content-center align-items-center card-img-top" type="image/svg+xml" data="{{ $illustration.RelPermalink }}">
-                <div class="error sp-feature-img">
-                    <i class="fa-solid fa-triangle-exclamation"></i>
-                </div>
-            </object>
+            <img class="card-img-top rounded-img" src="{{ $illustration.RelPermalink }}">
         </div>
         {{ end }}
         <div class="col-xl-4 col-lg-6 col-md-8 col-xs-12 px-5">

@@ -10,7 +10,7 @@ linkTitle = "SelfPrivacy"
 			<div class="container rounded">
 				<div id="screenshotsCarouselControls" class="carousel slide" data-bs-ride="carousel">
 				  <div class="carousel-inner rounded">
-					<div class="carousel-item active">
+					<div class="carousel-item">
 					  <img class="d-block w-100" src="/images/screenshots/1-en.png" alt="First slide">
 					</div>
 					<div class="carousel-item">
@@ -32,15 +32,15 @@ linkTitle = "SelfPrivacy"
 						<img class="d-block w-100" src="/images/screenshots/7-en.png" alt="Seventh slide">
 					</div>
 				  </div>
-				  <div class="carousel-indicators">
-					<button type="button" data-bs-target="#screenshotsCarouselControls" data-bs-slide-to="0" class="active" aria-current="true"></button>
-					<button type="button" data-bs-target="#screenshotsCarouselControls" data-bs-slide-to="1"></button>
-					<button type="button" data-bs-target="#screenshotsCarouselControls" data-bs-slide-to="2"></button>
-					<button type="button" data-bs-target="#screenshotsCarouselControls" data-bs-slide-to="3"></button>
-					<button type="button" data-bs-target="#screenshotsCarouselControls" data-bs-slide-to="4"></button>
-					<button type="button" data-bs-target="#screenshotsCarouselControls" data-bs-slide-to="5"></button>
-					<button type="button" data-bs-target="#screenshotsCarouselControls" data-bs-slide-to="6"></button>
-				  </div>
+				  <ol class="carousel-indicators">
+					<li data-bs-target="#screenshotsCarouselControls" data-slide-to="0" class="active"></li>
+					<li data-bs-target="#screenshotsCarouselControls" data-bs-slide-to="1"></li>
+					<li data-bs-target="#screenshotsCarouselControls" data-bs-slide-to="2"></li>
+					<li data-bs-target="#screenshotsCarouselControls" data-bs-slide-to="3"></li>
+					<li data-bs-target="#screenshotsCarouselControls" data-bs-slide-to="4"></li>
+					<li data-bs-target="#screenshotsCarouselControls" data-bs-slide-to="5"></li>
+					<li data-bs-target="#screenshotsCarouselControls" data-bs-slide-to="6"></li>
+				  </ol>
 				  <button class="carousel-control-prev" type="button" data-bs-target="#screenshotsCarouselControls" data-bs-slide="prev">
 					<span class="carousel-control-prev-icon" aria-hidden="true"></span>
 					<span class="visually-hidden">Previous</span>
@@ -192,20 +192,10 @@ linkTitle = "SelfPrivacy"
 <div class="container-fluid">
 	<div class="sp-supported-by-list">
 		<a href="https://nlnet.nl/project/SelfPrivacy/" target="_blank" rel="noopener noreferrer">
-			<object role="img" aria-label="NLnet foundation" class="d-flex justify-content-center align-items-center sp-supported-by-img" type="image/svg+xml" data="/images/logos/nlnet.svg">
-                <div class="error">
-					<i class="fa-solid fa-triangle-exclamation"></i>
-					NLnet foundation
-				</div>
-            </object>
+			<img class="sp-supported-by-img" src="/images/logos/nlnet.svg" alt="NLnet foundation">
 		</a>
 		<a href="https://privacyaccelerator.org" target="_blank" rel="noopener noreferrer">
-			<object role="img" aria-label="Privacy Accelerator" class="d-flex justify-content-center align-items-center sp-supported-by-img" type="image/svg+xml" data="/images/logos/PrivacyAcceleratorLogo.svg">
-                <div class="error">
-					<i class="fa-solid fa-triangle-exclamation"></i>
-					Privacy Accelerator
-				</div>
-            </object>
+			<img class="sp-supported-by-img" src="/images/logos/PrivacyAcceleratorLogo.svg" alt="Privacy Accelerator">
 		</a>
     </div>
 </div>
