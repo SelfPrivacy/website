@@ -39,6 +39,7 @@ Username: `your username @ your domain` (your full email address)
 
 ## Recommended E-mail Clients
 
+- WEB-interface: available after SelfPrivacy server configuration, at `https://password.YOUR.DOMAIN` *(Use **full** email address as login: ```your username @ your domain```)
 - [Mozilla Thunderbird](https://www.thunderbird.net) (GNU/Linux, Windows, MacOS)
 - [FairEmail](https://f-droid.org/packages/eu.faircode.email/) (Android)
 
