@@ -1,13 +1,7 @@
 ---
 title: "Privacy Policy"
 date: 2023-05-15
-weight: 4
----
-
-{{< blocks/section color="white" type="section" >}}
-
-# Privacy policy
-
+type: "docs"
 ---
 
 **Last updated: May 15, 2023**
@@ -61,5 +55,3 @@ If you have any questions or concerns about our Privacy Policy or the collection
 *We are pleased to offer this Privacy Policy under Creative Commons Zero license as a template that can be used by anyone in the open-source community. We hope that this contribution will help to support the development of privacy policies that promote transparency, accountability, and respect for the privacy of individuals. As part of our commitment to open-source values, we believe in sharing knowledge and resources to foster innovation and collaboration. Therefore, we encourage others to adapt and modify our privacy policy to meet their specific needs, while ensuring that they comply with applicable laws and regulations.*
 
 ![Licensed under CC0](/images/icons/cc-zero.svg)
-
-{{< /blocks/section >}}
