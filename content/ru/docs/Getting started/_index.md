@@ -1,7 +1,7 @@
 ---
 title: "Начало работы"
 linkTitle: "Начало работы"
-weight: 2
+weight: 1
 description: >
   Как установить и настроить сервер SelfPrivacy?
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Getting Started"
 linkTitle: "Getting Started"
-weight: 2
+weight: 1
 description: >
   How do you deploy and set up SelfPrivacy server?
 aliases:
