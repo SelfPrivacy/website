@@ -22,7 +22,7 @@ To add new users, go to the user administration panel, on the web interface of y
 
 ## Recommended clients
 
-- WEB interface: available after SelfPrivacy server configuration, at `https://cloud.YOUR.DOMAIN`
+- WEB interface: available after [setting up the SelfPrivacy server]({{< ref "docs/Getting started/_index.md" >}}), at `https://cloud.YOUR.DOMAIN`
 - [Official application](https://nextcloud.com/install/#install-clients) (GNU/Linux, Windows, macOS, Android, iOS)
 
 

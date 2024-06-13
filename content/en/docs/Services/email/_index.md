@@ -38,9 +38,10 @@ Username: `your_username@your.domain` (your full email address)
 
 ## Recommended E-mail Clients
 
-- WEB-interface "Roundcube": can be enabled after setting up the SelfPrivacy server. It will be accessible at `https://webmail.YOUR.DOMAIN` *(Use **full** email address as login: ```your_username@your.domain```)
-- [Mozilla Thunderbird](https://www.thunderbird.net) (GNU/Linux, Windows, MacOS)
+- WEB-interface "Roundcube": can be enabled after [setting up the SelfPrivacy server]({{< ref "docs/Getting started/_index.md" >}}). It will be accessible at `https://webmail.YOUR.DOMAIN`
+(Use **full** email address as login: ```your_username@your.domain```)
 - [FairEmail](https://f-droid.org/packages/eu.faircode.email/) (Android)
+- [Mozilla Thunderbird](https://www.thunderbird.net) (GNU/Linux, Windows, MacOS)
 
 Configuration example for [Mozilla Thunderbird](https://www.thunderbird.net)
 {{< imgproc thunderbird Fill "1000x950" />}}

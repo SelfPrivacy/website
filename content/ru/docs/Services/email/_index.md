@@ -38,9 +38,10 @@ IMAP порт: `143`
 
 ## Рекомендуемые E-mail клиенты
 
-- WEB-интерфейс "Roundcube": можно включить после настройки сервера SelfPrivacy, он будет доступен по адресу `https://webmail.ВАШ.ДОМЕН` (В качестве логина используйте **полный** адрес электронной почты: ```ваш_юзернейм@ваш.домен```)
-- [Mozilla Thunderbird](https://www.thunderbird.net) (GNU/Linux, Windows, MacOS)
+- WEB-интерфейс "Roundcube": можно включить после [настройки сервера SelfPrivacy]({{< ref "docs/Getting started/_index.md" >}}). Он будет доступен по адресу `https://webmail.ВАШ.ДОМЕН`
+(В качестве логина используйте **полный** адрес электронной почты: ```ваш_юзернейм@ваш.домен```)
 - [FairEmail](https://f-droid.org/packages/eu.faircode.email/) (Android)
+- [Mozilla Thunderbird](https://www.thunderbird.net) (GNU/Linux, Windows, MacOS)
 
 Пример конфигурации для [Mozilla Thunderbird](https://www.thunderbird.net)
 {{< imgproc thunderbird Fill "1000x950" />}}
