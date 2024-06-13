@@ -18,27 +18,27 @@ Login must the username with the domain. For example, `user@domain.tld`.
 
 #### SMTP
 
-SMTP Server: `your domain`
+SMTP Server: `your.domain`
 
 SMTP Port: `587`
 
 Authentication: `STARTLS`
 
-Username: `your username @ your domain` (your full email address)
+Username: `your_username@your.domain` (your full email address)
 
 #### IMAP
 
-IMAP Server: `your domain`
+IMAP Server: `your.domain`
 
 IMAP Port: `143`
 
 Authentication: `STARTLS`
 
-Username: `your username @ your domain` (your full email address)
+Username: `your_username@your.domain` (your full email address)
 
 ## Recommended E-mail Clients
 
-- WEB-interface: can be enabled after setting up the SelfPrivacy server. It will be accessible at `https://roundcube.YOUR.DOMAIN` *(Use **full** email address as login: ```your_username@your.domain```)
+- WEB-interface "Roundcube": can be enabled after setting up the SelfPrivacy server. It will be accessible at `https://webmail.YOUR.DOMAIN` *(Use **full** email address as login: ```your_username@your.domain```)
 - [Mozilla Thunderbird](https://www.thunderbird.net) (GNU/Linux, Windows, MacOS)
 - [FairEmail](https://f-droid.org/packages/eu.faircode.email/) (Android)
 
