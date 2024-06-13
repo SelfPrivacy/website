@@ -36,10 +36,9 @@ Authentication: `STARTLS`
 
 Username: `your username @ your domain` (your full email address)
 
-
 ## Recommended E-mail Clients
 
-- WEB-interface: available after SelfPrivacy server configuration, at `https://password.YOUR.DOMAIN` *(Use **full** email address as login: ```your username @ your domain```)
+- WEB-interface: can be enabled after setting up the SelfPrivacy server. It will be accessible at `https://roundcube.YOUR.DOMAIN` *(Use **full** email address as login: ```your_username@your.domain```)
 - [Mozilla Thunderbird](https://www.thunderbird.net) (GNU/Linux, Windows, MacOS)
 - [FairEmail](https://f-droid.org/packages/eu.faircode.email/) (Android)
 
@@ -80,7 +79,6 @@ Examples:
 - Email is over 50 years old. In IT, this is a sign of maturity and reliability of the technology.
 - Email is the most popular way to get infected with viruses (after hacked software and cracks).
 - Beware of phishing (fraudulent emails), it can rob you of your savings and control over your digital life.
-
 
 ## Sending email does not work
 

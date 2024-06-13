@@ -38,7 +38,7 @@ IMAP порт: `143`
 
 ## Рекомендуемые E-mail клиенты
 
-- WEB-интерфейс: доступен после настройки сервера SelfPrivacy, по адресу `https://webmail.ВАШ.ДОМЕН` (В качестве логина используйте **полный** адрес электронной почты: ```ваш юзернейм @ ваш домен```)
+- WEB-интерфейс "Roundcube": можно включить после настройки сервера SelfPrivacy, он будет доступен по адресу `https://roundcube.ВАШ.ДОМЕН` (В качестве логина используйте **полный** адрес электронной почты: ```ваш_юзернейм@ваш.домен```)
 - [Mozilla Thunderbird](https://www.thunderbird.net) (GNU/Linux, Windows, MacOS)
 - [FairEmail](https://f-droid.org/packages/eu.faircode.email/) (Android)
 
