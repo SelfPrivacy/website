@@ -1,38 +1,3 @@
-.td-navbar {
-    background: $dark;
-    min-height: 5rem;
-    z-index: 15;
-    .navbar-brand__name {
-        display: none;
-    }
-    .nav-link {
-        color: $secondary !important;
-        font-weight: 600;
-        border-radius: 5px;
-        &:hover {
-            background-color: #61616144;
-            transition: background-color 0.2s ease-in-out;
-        }
-        &.nav-link.active {
-            background-color: #616161;
-        }
-    }
-    .td-navbar-nav-scroll {
-        height: unset !important;
-        margin-top: unset !important;
-        .nav-link {
-            padding: .5rem 1.5rem;
-        }
-        .navbar-nav {
-            padding-bottom: 0 !important;
-        }
-    }
-}
-
-.td-breadcrumbs__single {
-    visibility: hidden;
-}
-
 .td-sidebar-nav .td-sidebar-link__page,
 ul.ul-2>.td-sidebar-nav__section-title a {
     color: $gray !important;
@@ -43,7 +8,7 @@ ul.ul-2>.td-sidebar-nav__section-title a {
 }
 
 ul.ul-2 {
-    padding: 0;
+    padding: 0 2rem;
     &>.td-sidebar-nav__section-title a:hover {
         color: $primary !important;
         background-color: #7EB07F11;
@@ -197,4 +162,9 @@ li:has(input[type="checkbox"]) {
 
 .carousel-control-next, .carousel-control-prev {
     background-image: none;
+}
+
+.reading-time {
+    font-weight: 600 !important;
+    margin-bottom: .5rem !important;
 }
