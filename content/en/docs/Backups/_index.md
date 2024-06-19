@@ -34,7 +34,7 @@ A snapshot is created in 3 cases:
 
  * By user's manual command to back up a service;
  * Automatically at specified intervals if Automatic Backups are enabled;
- * As a precaution before an inplace restore of a service.
+ * As a precaution before an in-place restore of a service.
 
 ## How the data is stored?
 
