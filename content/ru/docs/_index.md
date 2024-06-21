@@ -8,8 +8,8 @@ menu:
     weight: 20
 ---
 
-{{% pageinfo %}}
+{{% alert %}}
 Добро пожаловать в документацию SelfPrivacy!
-{{% /pageinfo %}}
+{{% /alert %}}
 
 
