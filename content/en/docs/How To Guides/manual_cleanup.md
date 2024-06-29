@@ -8,13 +8,15 @@ description: >
 ---
 
 
-{{% pageinfo color="warning" %}}
+{{% alert color="info" %}}
 All commands in this guide are executed as root over SSH.
 If you do not have root access, see [this guide](/docs/how-to-guides/root_ssh/) for more information.
+{{% /alert %}}
 
+{{% alert color="warning" %}}
 If you have no space left, you will only be able to use the SSH keys you previously added.
 If you run out of disk space and have not added any SSH keys, contact SelfPrivacy support for further assistance.
-{{% /pageinfo %}}
+{{% /alert %}}
 
 There are several ways to clean up your server's disk space.
 
@@ -107,7 +109,7 @@ This is because Nginx will get confused by the missing log files, and they will 
 
 ## Deleting old system
 
-{{% alert color="warning" %}}
+{{% alert color="danger" %}}
 This operation can only be performed once during the lifetime of your server.
 
 If you have installed SelfPrivacy on your own hardware, this may lead to some data loss.
