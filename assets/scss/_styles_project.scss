@@ -204,3 +204,8 @@ a, a.btn-link {
 #sp-logo-keyhole {
   fill: $yellow
 }
+
+.lang-selector > ul > .nav-item > .nav-link {
+  padding: .5rem !important;
+  text-transform: uppercase;
+}
