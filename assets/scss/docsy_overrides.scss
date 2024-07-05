@@ -8,13 +8,17 @@ ul.ul-2>.td-sidebar-nav__section-title a {
 }
 
 ul.ul-2 {
-    padding: 0 2rem;
+    padding: 0 0 0 2rem;
     &>.td-sidebar-nav__section-title a:hover {
         color: $primary !important;
         background-color: #7EB07F11;
         transition: background-color 0.2s ease-in-out;
         transition: color 0.2s ease-in-out;
     }
+}
+
+.td-sidebar-nav__section.ul-0 {
+    padding: 0 1.5rem;
 }
 
 ul.ul-0 li a.tree-root,
