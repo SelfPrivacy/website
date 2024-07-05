@@ -25,6 +25,7 @@ description: >
 - [Matrix: @dev:selfprivacy.org](https//matrix.to/#/%23dev:selfprivacy.org)
 
 ### [Python](https://www.python.org/) / [NixOS](https://nixos.org/) — backend
+
 Серверная часть SelfPrivacy использует дистрибутив NixOS, и программу-демон написанную на Python, под названием SelfPrivacy API. Демон работает ради обеспечения связи между вашим сервером и приложением SelfPrivacy. Про то как тестировать и вносить изменения в SelfPrivacy API, вы можете прочитать [тут](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-rest-api/src/branch/master/CONTRIBUTING.md).
 
 - [Backend демон (SelfPrivacy API)](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-rest-api)
@@ -39,11 +40,12 @@ description: >
 - [Репозиторий](https://git.selfprivacy.org/kherel/selfprivacy.org.app)
 
 ### [Hugo](https://gohugo.io/) / [docsy](https://docsy.dev/)
+
 Если вы знаете как улучшить [наш сайт](https://selfprivacy.org):
 
 - [Главный сайт + Документация](https://git.selfprivacy.org/SelfPrivacy/selfprivacy.org)
 
+## За любой помощью обращайтесь в наши чаты:
 
-# За любой помощью обращайтесь в наши чаты:
 - [Telegram: @selfprivacy_dev](https://t.me/selfprivacy_dev)
-- [Matrix: @dev:selfprivacy.org](https//matrix.to/#/%23dev:selfprivacy.org)
+- [Matrix: @dev:selfprivacy.org](https://matrix.to/#/%23dev:selfprivacy.org)
