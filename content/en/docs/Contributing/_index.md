@@ -4,7 +4,7 @@ linkTitle: "Contributing"
 date: 2023-03-13T
 weight: 7
 description: >
-    You can help with translations and programming 
+    You can help with translations and programming
 ---
 
 ## Help us translate
@@ -24,6 +24,7 @@ We cannot approve major changes without the approval of the core developers. Of 
 - [Matrix: @dev:selfprivacy.org](https/matrix.to/#/%23dev:selfprivacy.org)
 
 ### [Python](https://www.python.org/) / [NixOS](https://nixos.org/) - backend
+
 The server side of SelfPrivacy uses the NixOS distribution, and a daemon program written in Python called SelfPrivacy API. The daemon works to provide a link between your server and SelfPrivacy app. You can read [here](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-rest-api/src/branch/master/CONTRIBUTING.md) about how to test and make changes to the SelfPrivacy API.
 
 - [Backend Demon (SelfPrivacy API)](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-rest-api)
@@ -39,11 +40,12 @@ You can also improve other components:
 - [Repository](https://git.selfprivacy.org/kherel/selfprivacy.org.app)
 
 ### [Hugo](https://gohugo.io/) / [Docsy](https://docsy.dev/)
+
 If you want to improve [our site](https://selfprivacy.org):
 
 - [Main Site + Documentation](https://git.selfprivacy.org/SelfPrivacy/selfprivacy.org)
 
-
 ## For any help, please contact our chats:
+
 - [Telegram: @selfprivacy_dev](https://t.me/selfprivacy_dev)
-- [Matrix: @dev:selfprivacy.org](https/matrix.to/#/%23dev:selfprivacy.org)
+- [Matrix: @dev:selfprivacy.org](https://matrix.to/#/%23dev:selfprivacy.org)
