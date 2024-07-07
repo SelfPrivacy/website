@@ -21,10 +21,6 @@ ul.ul-0 li a.tree-root,
 h5.taxonomy-title {
   display: none !important;
 }
-
-.nav-item {
-    margin-right: .5rem !important;
-  }
   
 .td-sidebar-nav-active-item {
     color: $primary !important;
@@ -77,17 +73,6 @@ h5.taxonomy-title {
         transition: none;
     }
 }
-
-.nav-tabs {
-    border: none !important;
-    a:not(.active).nav-link:hover {
-        background-color:  #0d6efd11;
-    }
-}
-
-.nav-item {
-    margin-right: .5rem !important;
-}
   
 .dropdown-menu {
     right: 0;
@@ -113,28 +98,6 @@ li:has(input[type="checkbox"]) {
 .tab-content {
     .tab-pane {
        border: none !important;
-       box-shadow: $shadow;
-    }
-    div {
-      transition: none;
-    }
-}
-
-.nav-tabs {
-  border: none !important;
-
-  .nav-item {
-    .nav-link {
-        border: none !important;
-        box-shadow: $shadow;
-        margin-bottom: -4px;
-    }
-    .nav-link.active {
-        border-color: transparent transparent white transparent !important;
-    }
-  }
-  a:not(.active).nav-link:hover {
-    background-color:  #0d6efd11;
   }
 }
 

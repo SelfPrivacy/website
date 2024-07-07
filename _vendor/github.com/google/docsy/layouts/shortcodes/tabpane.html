@@ -56,8 +56,10 @@
 {{ $persistKeyList := slice -}}
 {{ $tabPaneOrdinal := .Ordinal -}}
 
+
+<div class="container-fluid d-flex flex-column">
 {{/* Nav tabs */ -}}
-<ul class="nav nav-tabs{{ if $rightPane }} justify-content-end{{ end }}" id="tabs-{{- $tabPaneOrdinal -}}" role="tablist">
+<ul class="nav nav-pills{{ if $rightPane }} justify-content-end{{ end }} d-flex flex-nowrap align-items-stretch gap-2 flex-column flex-sm-row" id="tabs-{{- $tabPaneOrdinal -}}" role="tablist">
   {{ range $index, $element := $.Scratch.Get "tabs" -}}
 
     {{ $enabled := not $element.disabled -}}
@@ -108,7 +110,7 @@
 
       {{ $isActive := and $enabled (not $activeSet) -}}
 
-      <button class="nav-link
+      <button class="w-100 nav-link
         {{- if $isActive -}}
           {{ $activeSet = true }} active
         {{- end -}}
@@ -172,4 +174,5 @@
     </div>
 
   {{- end }}
+</div>
 </div>
