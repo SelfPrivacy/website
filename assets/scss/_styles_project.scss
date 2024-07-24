@@ -1,28 +1,56 @@
 @import "docsy_overrides";
 
-.sp-footer h2,
-.sp-footer h3,
-.sp-footer a.nav-link {
-  padding: 0.3rem 1rem !important;
+html {
+  max-width: 100%;
+  overflow-x: hidden;
 }
 
-.sp-footer a.nav-link:hover {
-  background-color: #61616144;
-  transition: background-color 0.2s ease-in-out;
-  border-radius: .3rem;
+body {
+  background-color: $bg-color;
 }
 
-.sp-footer a.nav-link span {
-  width: 2rem;
-  display: inline-flex;
-  align-items: center;
-  border-radius: .1rem;
-  padding: .5rem;
+main a, .btn-link {
+  color: $link;
+  display: inline-block;
+  padding: .01rem .2rem;
+  border-radius: .2rem;
+  transition: background-color .3s ease;
+  text-decoration-color: color-mix(in srgb, currentColor 20%, transparent);
+  font-weight: 400;
+  &:hover {
+    background-color: color-mix(in srgb, currentColor 20%, transparent);
+    transition: background-color 0s ease;
+  }
 }
 
-.sp-footer span i {
-  margin: auto;
+header .btn, footer .btn {
+  box-shadow: none;
 }
+
+footer .badge {
+  background-color: white !important;
+}
+
+::-moz-selection { /* Code for Firefox */
+  background: color-mix(in srgb, currentColor 20%, transparent);
+}
+
+::selection {
+  background: color-mix(in srgb, currentColor 20%, transparent);
+}
+
+#sp-logo-text {
+  fill: $gray
+}
+
+#sp-logo-icon {
+  fill: $gray
+}
+
+#sp-logo-keyhole {
+  fill: $primary
+}
+
 .rounded-img {
   border-radius: 1rem;
 }
@@ -31,39 +59,44 @@
   font-weight: 600;
 }
 
-.sp-button-shadow {
-  box-shadow: 0px -0.5rem 0px 0px rgba(0, 0, 0, 0.1) inset;
-}
-
-.sp-button-big-padding {
-  padding-bottom: 1rem;
-  padding-top: 0.8rem;
-}
-
 .sp-feature-title {
   font-weight: 600;
 }
 
 .sp-footer {
+  gap: 1rem;
+
+  h2,
+  h3,
+  .nav-link {
+    padding: 0.3rem 1rem !important;
+  }
+
+  div {
+    margin-top: 1rem;
+  }
+
   .nav-link {
     font-weight: 600;
     padding: 0.3rem 0;
-    color: $navbar-dark-color;
-    &:hover {
-      color: $navbar-dark-hover-color;
-    }
-    &:active {
-      color: $navbar-dark-active-color;
-    }
-    &:disabled {
-      color: $navbar-dark-disabled-color;
-    }
-    span {
+    transition: background-color .3s ease;
+    margin: .1rem 0;
+    border-radius: .3rem;
+
+    .platform-icon {
       width: 2rem;
       display: inline-flex;
       align-items: center;
       border-radius: .1rem;
       padding: .5rem;
+    }
+
+    &:hover {
+      background-color: color-mix(in srgb, $primary 20%, transparent);
+      transition: background-color 0s ease;
+    }
+    &.disabled {
+      color: color-mix(in srgb, $gray 60%, transparent);
     }
   }
   span i {
@@ -94,7 +127,7 @@
 
 .sp-service-card {
   background: white;
-  box-shadow: 0 8px 8px rgba(0, 0, 0, 0.25);
+  box-shadow: $shadow;
   border-radius: 10px;
   border: none;
 }
@@ -116,34 +149,6 @@
   column-gap: 5vw;
   flex-wrap: wrap;
   margin-top: 2rem;
-}
-
-a.nav-link.sp-coming-soon {
-  pointer-events: none;
-  cursor: default;
-  color: $gray;
-  &::after {
-    content: "Coming soon!";
-    display: inline-block;
-    background-color: $gray;
-    color: $dark;
-    margin-left: .5rem;
-    padding: .1rem .5rem;
-    border-radius: .1rem;
-  }
-}
-
-html {
-  max-width: 100%;
-  overflow-x: hidden;
-}
-
-body {
-  background-color: $bg-color;
-}
-
-a, a.btn-link {
-  text-decoration: none;
 }
 
 .sp-advantages {
@@ -186,26 +191,66 @@ a, a.btn-link {
   font-size: 2rem;
   padding: 1rem;
   background-color: transparent;
-  border: lightgray solid .25rem;
+  border: color-mix(in srgb, $gray 20%, transparent) solid .25rem;
   border-radius: .5rem;
   & > i {
-    color: lightgray;
+    color: color-mix(in srgb, $gray 20%, transparent);
   }
 }
 
-#sp-logo-text {
-  fill: $white
+.lang-selector {
+  width: 8rem;
+  
+  @include media-breakpoint-down(md) {
+    width: 100%;
+  }
+
+  .btn {
+    color: $link;
+    font-weight: 400;
+    text-transform: uppercase;
+    padding: .5rem !important;
+    text-decoration: underline color-mix(in srgb, currentColor 20%, transparent);
+    &.active {
+      cursor: default;
+      pointer-events: none;
+      color: $gray;
+      font-weight: 600;
+      border: none;
+      text-decoration: none;
+    }
+    &:hover {
+      transition: background-color 0s ease;
+      text-decoration: none;
+      background-color: color-mix(in srgb, currentColor 10%, transparent);
+    }
+  }
 }
 
-#sp-logo-icon {
-  fill: $gray
+.sp-download {
+  gap: .5rem;
+  & > * {
+    height: 2rem !important;
+    font-size: 1rem;
+    line-height: 3rem !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
 }
 
-#sp-logo-keyhole {
-  fill: $yellow
+main.docs {
+  width: 100%;
+
+  @include media-breakpoint-up(md) {
+    width: 80%;
+  }
 }
 
-.lang-selector > ul > .nav-item > .nav-link {
-  padding: .5rem !important;
-  text-transform: uppercase;
+button[data-bs-slide="next"] {
+  cursor: e-resize !important;
+}
+
+button[data-bs-slide="prev"] {
+  cursor: w-resize !important;
 }

@@ -70,5 +70,14 @@ other = "macOS"
 [footer_download_linux]
 other = "GNU/Linux"
 
+[footer_donate]
+other = "Donate"
+
 [videoUnsupported]
 other = "Your browser doesn't support embedded videos, but don't worry, you can <a href=\"{{ .RelPermalink }}\">download it</a> and watch it with your favorite video player!"
+
+[post_create_issue]
+other = "Report website issue"
+
+[post_create_project_issue]
+other = "Report app issue"

@@ -4,7 +4,7 @@
 -}}
 {{ $baseURL := urls.Parse $.Site.Params.Baseurl -}}
 
-<nav class="td-navbar navbar-dark js-navbar-scroll
+<nav class="td-navbar navbar js-navbar-scroll
             {{- if $cover }} td-navbar-cover {{- end }}">
 <div class="container-fluid flex-column flex-md-row">
   <a class="navbar-brand" href="{{ .Site.Home.RelPermalink }}">
@@ -18,10 +18,10 @@
     </span>
     {{- /**/ -}}
   </a>
-  <div class="td-navbar-nav-scroll ms-md-auto" id="main_navbar">
+  <div class="td-navbar-nav-scroll ms-md-auto d-none d-md-block" id="main_navbar">
     <ul class="navbar-nav">
       {{ $p := . -}}
-      {{ range .Site.Menus.main -}}
+      {{ range site.Menus.main -}}
       <li class="nav-item">
         {{ $active := or ($p.IsMenuCurrent "main" .) ($p.HasMenuCurrent "main" .) -}}
         {{ $href := "" -}}

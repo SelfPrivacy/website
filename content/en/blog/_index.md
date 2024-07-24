@@ -1,9 +1,9 @@
 ---
 title: "SelfPrivacy Blog"
-linkTitle: "Blog"
+linkTitle: "What's new?"
 menu:
   main:
-    weight: 30
+    weight: 1
 ---
 
 

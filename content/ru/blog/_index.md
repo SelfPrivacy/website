@@ -1,9 +1,9 @@
 ---
 title: "Блог SelfPrivacy"
-linkTitle: "Блог"
+linkTitle: "Что нового?"
 menu:
   main:
-    weight: 30
+    weight: 1
 ---
 
 

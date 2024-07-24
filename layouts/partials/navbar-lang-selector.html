@@ -1,14 +1,12 @@
 {{/* Link directly to documentation etc., if possible. */}}
 {{ $langPage := cond (gt (len .Translations) 0) . .Site.Home }}
 {{ $currentLang := .Language.Lang }}
-<div class="lang-selector">
-	<ul class="d-flex">
-		{{ range $langPage.AllTranslations }}
-			{{ if eq $currentLang .Language.Lang }}
-				<li class="nav-item"><a class="nav-link active" href="{{ .RelPermalink }}">{{ .Language.Lang }}</a></li>
-			{{ else }}
-				<li class="nav-item"><a class="nav-link" href="{{ .RelPermalink }}">{{ .Language.Lang }}</a></li>
-			{{ end }}
+<div class="lang-selector d-flex btn-group">
+	{{ range $langPage.AllTranslations }}
+		{{ if eq $currentLang .Language.Lang }}
+			<a class="active btn" href="{{ .RelPermalink }}">{{ .Language.Lang }}</a>
+		{{ else }}
+			<a class="btn" href="{{ .RelPermalink }}">{{ .Language.Lang }}</a>
 		{{ end }}
-	</ul>
+	{{ end }}
 </div>

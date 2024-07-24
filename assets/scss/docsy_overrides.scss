@@ -1,24 +1,15 @@
+// for lower level sections generated from folders instead of files, this rule makes them all have the same font-weight
 .td-sidebar-nav .td-sidebar-link__page,
 ul.ul-2>.td-sidebar-nav__section-title a {
     color: $gray !important;
     font-weight: 400;
     &:hover {
-        color: $blue !important;
+        background-color: color-mix(in srgb, $primary 20%, transparent);
     }
 }
 
 ul.ul-2 {
     padding: 0 0 0 2rem;
-    &>.td-sidebar-nav__section-title a:hover {
-        color: $primary !important;
-        background-color: #7EB07F11;
-        transition: background-color 0.2s ease-in-out;
-        transition: color 0.2s ease-in-out;
-    }
-}
-
-.td-sidebar-nav__section.ul-0 {
-    padding: 0 1.5rem;
 }
 
 ul.ul-0 li a.tree-root,
@@ -27,50 +18,36 @@ h5.taxonomy-title {
 }
 
 .nav-item {
-    margin-right: .5rem !important;
-  }
-  
-.td-sidebar-nav-active-item {
-    color: $primary !important;
-    font-weight: 600;
+    list-style-type: none;
 }
 
 .td-sidebar-nav a.active {
-    color: $primary !important;
-    background-color: #7EB07F22;
+    font-weight: 600 !important;
+    background-color: white;
+    cursor: default;
+    pointer-events: none;
+    text-decoration: none;
 }
   
 .td-sidebar-link {
-&.td-sidebar-link__section, &.td-sidebar-link__page {
-    border-radius: .3rem;
-    padding: .3rem .8rem !important;
-    margin: .1rem !important;
+    &.td-sidebar-link__section, &.td-sidebar-link__page {
+        text-decoration: underline color-mix(in srgb, currentColor 20%, transparent);
+        border-radius: .3rem;
+        padding: .3rem .8rem !important;
+        margin: .1rem !important;
+        transition: background-color .5s ease;
 
-    &:hover {
-        color: $primary !important;
-        background-color: #7EB07F11;
-        transition: background-color 0.2s ease-in-out;
-        transition: color 0.2s ease-in-out;
-    }
-}
-}
-  
-.td-toc {
-    ul {
-        margin-top: 1rem;
-    }
-    li {
-        display: block;
-        padding-bottom: .5rem;
-    }
-    a {
-        display: inline !important;
+        &:hover {
+            color: $dark;
+            background-color: color-mix(in srgb, $primary 50%, transparent);
+            transition: background-color 0s ease;
+        }
     }
 }
 
 .tab-content {
     .tab-pane {
-        border: 1px solid rgba(0, 0, 0, 0.125) !important;
+        border: 1px solid color-mix(in srgb, $gray 20%, transparent) !important;
         border-radius: 0px .25rem .25rem .25rem;
         max-width: 100% !important;
     }
@@ -80,17 +57,6 @@ h5.taxonomy-title {
     div {
         transition: none;
     }
-}
-
-.nav-tabs {
-    border: none !important;
-    a:not(.active).nav-link:hover {
-        background-color:  #0d6efd11;
-    }
-}
-
-.nav-item {
-    margin-right: .5rem !important;
 }
   
 .dropdown-menu {
@@ -110,7 +76,7 @@ li:has(input[type="checkbox"]) {
 }
 
 .btn,
-.text-secondary {
+.text-primary {
     font-weight: 600;
 }
 
@@ -132,13 +98,14 @@ li:has(input[type="checkbox"]) {
         border: none !important;
         box-shadow: $shadow;
         margin-bottom: -4px;
+        text-decoration: underline color-mix(in srgb, currentColor 20%, transparent);
     }
     .nav-link.active {
+        text-decoration: none;
+        cursor: default;
+        pointer-events: none;
         border-color: transparent transparent white transparent !important;
     }
-  }
-  a:not(.active).nav-link:hover {
-    background-color:  #0d6efd11;
   }
 }
 
@@ -149,18 +116,6 @@ li:has(input[type="checkbox"]) {
     z-index: 1;
     h3:before {
       content: none;
-    }
-}
-
-@media (min-width: 768px)  {
-    .td-sidebar {
-        padding-top: 5rem;
-    }
-    .td-404 main, .td-main main {
-        padding-top: 6.5rem;
-    }
-    .td-sidebar-toc {
-        padding-top: 2.75rem;
     }
 }
 

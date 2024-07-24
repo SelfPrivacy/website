@@ -2,17 +2,8 @@
 // Left side navigation
 //
 .td-sidebar-nav {
-  $_max-height: calc(100vh - 8.5rem);
-
-  padding: 0 1rem;
-  margin-right: -15px;
-  margin-left: -15px;
-
   @include media-breakpoint-up(md) {
-    @supports (position: sticky) {
-      max-height: $_max-height;
-      overflow-y: auto;
-    }
+    width: 18rem;
   }
 
   // Adjust height and padding when sidebar_search_disable is true, but only for
@@ -24,9 +15,6 @@
       // and adjust max-height:
       padding-top: 1rem;
 
-      @supports (position: sticky) {
-        max-height: calc(#{$_max-height} + 4.5rem);
-      }
     }
   }
 
@@ -97,10 +85,6 @@
     }
   }
 
-  & > .td-sidebar-nav__section {
-    padding-left: 1.5rem;
-  }
-
   li i {
     // Layout of icons
     padding-right: 0.5em;
@@ -122,15 +106,6 @@
 .td-sidebar {
   @include link-decoration;
 
-  @include media-breakpoint-up(md) {
-    padding-top: 4rem;
-    background-color: $td-sidebar-bg-color;
-    padding-right: 1rem;
-    border-right: 1px solid $td-sidebar-border-color;
-  }
-
-  padding-bottom: 1rem;
-
   &__toggle {
     line-height: 1;
     color: $gray-900;
@@ -143,15 +118,6 @@
 
   &__inner {
     order: 0;
-
-    @include media-breakpoint-up(md) {
-      @supports (position: sticky) {
-        position: sticky;
-        top: 4rem;
-        z-index: 10;
-        height: calc(100vh - 5rem);
-      }
-    }
 
     @include media-breakpoint-up(xl) {
       flex: 0 1 320px;
