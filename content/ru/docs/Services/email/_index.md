@@ -18,28 +18,30 @@ E-mail — проверенный временем протокол, не нуж
 
 #### SMTP
 
-SMTP Server: `your domain`
+SMTP Server: `ваш.домен`
 
 SMTP порт: `587`
 
 Тип подключения: `STARTLS`
 
-Юзернейм: `your username @ your domain` (ваш полный адрес электронной почты)
+Юзернейм: `ваш_юзернейм@ваш.домен` (ваш полный адрес электронной почты)
 
 #### IMAP
 
-IMAP Server: `your domain`
+IMAP Server: `ваш.домен`
 
 IMAP порт: `143`
 
 Тип подключения: `STARTLS`
 
-Юзернейм: `your username @ your domain` (ваш полный адрес электронной почты)
+Юзернейм: `ваш_юзернейм@ваш.домен` (ваш полный адрес электронной почты)
 
 ## Рекомендуемые E-mail клиенты
 
-- [Mozilla Thunderbird](https://www.thunderbird.net) (GNU/Linux, Windows, MacOS)
+- WEB-интерфейс "Roundcube": можно включить после [настройки сервера SelfPrivacy]({{< ref "docs/Getting started/_index.md" >}}). Он будет доступен по адресу `https://webmail.ВАШ.ДОМЕН`
+(В качестве логина используйте **полный** адрес электронной почты: ```ваш_юзернейм@ваш.домен```)
 - [FairEmail](https://f-droid.org/packages/eu.faircode.email/) (Android)
+- [Mozilla Thunderbird](https://www.thunderbird.net) (GNU/Linux, Windows, MacOS)
 
 Пример конфигурации для [Mozilla Thunderbird](https://www.thunderbird.net)
 {{< imgproc thunderbird Fill "1000x950" />}}

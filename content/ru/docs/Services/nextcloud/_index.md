@@ -27,7 +27,7 @@ description: >
 
 ## Рекомендуемые клиенты
 
-- WEB-интерфейс: доступен после настройки сервера SelfPrivacy, по адресу `https://cloud.ВАШ.ДОМЕН`
+- WEB-интерфейс: доступен после [настройки сервера SelfPrivacy]({{< ref "docs/Getting started/_index.md" >}}), по адресу `https://cloud.ВАШ.ДОМЕН`
 - [Официальное приложение](https://nextcloud.com/install/#install-clients) (GNU/Linux, Windows, macOS, Android, iOS)
 
 ## Как сбросить админ пароль
