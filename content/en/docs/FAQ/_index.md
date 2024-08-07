@@ -13,12 +13,11 @@ When we use centralised services, such as popular social networks, we trust the 
 
 Self-hosted is the term for keeping an online service in-house. The key to this approach is that you have an independent copy of the software on your server, without a third party running the service. To be an administrator, you don't need to be a programmer and understand all the intricacies of the inner workings of the server application, i.e. the service. Typically, application developers who are not beholden to the head office and its ad trackers will try to make the service as clear and simple to use as possible.
 
-Popular examples include self-hosted email servers, messengers such as XMPP or Matrix, and VPN solutions. If you've worked in a large organisation, you've probably seen a standalone email service on the company domain, and you've probably also come across corporate messengers. These are all self-hosted, but not by you, but by the company you worked for. 
+Popular examples include self-hosted email servers, messengers such as XMPP or Matrix, and VPN solutions. If you've worked in a large organisation, you've probably seen a standalone email service on the company domain, and you've probably also come across corporate messengers. These are all self-hosted, but not by you, but by the company you worked for.
 
 Why does a company need its own email and messenger? The answer is simple: to keep employee communications and company secrets in their own hands, under their own control.
 
 If you want flexible self-host tools that you can customise, or you just don't trust big companies and want to keep your data under your own control, self-hosting is for you.
-
 
 ## Can I trust my hosting provider?
 
@@ -26,8 +25,7 @@ We have all experienced being disconnected from the Internet due to overdue paym
 
 A reasonable question: can you trust these services, since all the data stored on your leased server is, after all, the data stored on the disc provider's discs.
 
-There is no clear answer to this question, because at the request of law enforcement agencies from the provider's jurisdiction, your data will surely be handed over without too many questions. But... do you often have problems with the foreign law? 
-
+There is no clear answer to this question, because at the request of law enforcement agencies from the provider's jurisdiction, your data will surely be handed over without too many questions. But... do you often have problems with the foreign law?
 
 ## The hoster is asking for my passport, what should I do?
 
@@ -36,6 +34,7 @@ The SelfPrivacy infrastructure currently relies on the hosting capabilities of H
 Providing photos or photocopies of documents to anyone online is a bad practice that we condemn. But thousands of users and we can vouch for the reliability of Hetzner, which is more privacy oriented. They have been around for many years and have a good reputation. For our part, however, we are looking for alternative solutions to this problem.
 
 ## Will this protect me from the FBI, FSB, Mi6, ...?
+
 We do our best to keep your data technically intact. But your hosting has to comply with the laws of its jurisdiction. We choose to host in as legal a jurisdiction as possible. So unless you are involved in criminal activities such as drug dealing, illegal porn, terrorism, and the like, your data is unlikely to be threatened.
 
 ## Can I put SelfPrivacy on my hardware?
@@ -48,17 +47,18 @@ No, we do not make money from users. We have no agreements with ISPs, nor do we 
 
 ## What's the point of a non-profit project?
 
-In a climate of aggressive consumerism, where only stories about effective business sell like hot cakes, non-profit projects are cautious. 
+In a climate of aggressive consumerism, where only stories about effective business sell like hot cakes, non-profit projects are cautious.
 
-The main motive behind SelfPrivacy that runs through our team is to make using the internet a little more comfortable, a little easier and - most importantly - a little more private. 
+The main motive behind SelfPrivacy that runs through our team is to make using the internet a little more comfortable, a little easier and - most importantly - a little more private.
 
 Privacy is an inalienable human right that allows us to feel like subjects, independent individuals. We're making a public project to get inspiration for new features and to look for bugs, not by a few people, but by tapping into the resources of an unlimited audience. After all, why does a musician write tunes and an artist create paintings? Moreover, developing a free solution that can take users to a new level of privacy is a matter of honour. And samurai have no goal, only a way.
 
 ## Why do we choose providers?
 
-There are several criteria we use when choosing an ISP:
+There are several criteria we use when choosing a provider:
 
-1. Availability of a REST API that manages the creation of the VPS. Otherwise SelfPrivacy will not be able to automatically create and configure the server, and much of the work will fall on the user's shoulders. Also, automatic disk expansion will not work (when the amount of data on your server grows and needs more space);
+1. Availability of an API interface for developers that manages the creation of the VPS. Otherwise SelfPrivacy will not be able to automatically create and configure the server, and much of the work will fall on the user's shoulders.
+Also, automatic disk expansion will not work (when the amount of data on your server grows and needs more space);
 2. Quality of service;
 3. Price.
 
@@ -72,24 +72,26 @@ On the deployed server, the following components are responsible for sending, re
 
 - Postfix — SMTP server;
 - Dovecot 2 — IMAP server;
-- Rspamd — SPAM filter;
+- Rspamd — SPAM filter.
 
 You can read more about using email on the [service page](https://selfprivacy.org/docs/services/email/).
 
-## Why have we added CloudFlare to the list of available providers?
+## Is CloudFlare required for SelfPrivacy to work?
 
-After the [0.8.0](https://selfprivacy.org/blog/2023/02/09/version-0.8.0-release/) update, all users can choose between [deSEC](https://desec.io/) and [CloudFlare](https://www.cloudflare.com/). We recommend to choose [deSEC](https://desec.io/), it is a privacy-oriented service.
+No, it is not mandatory. Users have the option to choose between [deSEC](https://desec.io/), [CloudFlare](https://www.cloudflare.com/), and [DigitalOcean](https://www.digitalocean.com/). We recommend choosing [deSEC](https://desec.io/), as it is a privacy-oriented service.
 
-CloudFlare is reliable and free. They probably collect data, otherwise it's hard to explain why you should proxy other people's traffic for free. In our case we only use it as a DNS server and don't proxy anything. In the future we will replace it with our own DNS once we have solved the reliability problem.
+**Why do we allow the use of CloudFlare?** The service is reliable and free. It likely collects data; otherwise, it's difficult to explain why they would proxy other people's traffic for free. **In our case, we use it only as a DNS server and do not proxy anything.** In the future, we will replace it with our own DNS once we resolve the reliability issues.
 
-We are currently testing yggdrasil + alfis, which will eliminate the need for a domain registrar and CloudFlare. However, the testing, bug reporting to developers and sleepless nights will continue as we try to provide users with only the most reliable solutions we can find.
+Currently, we are testing [Yggdrasil](https://yggdrasil-network.github.io/) + [Alfis](https://github.com/Revertron/Alfis).
 
 ## How to get help?
+
 If you encounter a problem, feel free to write to the groups with SelfPrivacy developers ;)
 
 - [Telegram chat: @selfprivacy_chat](https://t.me/selfprivacy_chat)
 - [Matrix chat: #chat:selfprivacy.org](https://matrix.to/#/#chat:selfprivacy.org)
 
-Or you can create an issue in our project repositories: 
+Or you can create an issue in our project repositories:
+
 - [Main app](https://git.selfprivacy.org/SelfPrivacy/selfprivacy.org.app)
 - [Other repositories](https://git.selfprivacy.org/SelfPrivacy)
