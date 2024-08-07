@@ -138,7 +138,7 @@ If the DNS token has access to the server itself, in the event of a breach, the 
 1. Create a new project, then go to manage the new project.
 
 2. Click the **Create** button at the top, and select **Domain/DNS**.
-{{< imgproc do Fill "626x287" />}}
+{{< imgproc dodo Fill "626x287" />}}
 
 3. Enter your domain name and select the project created for domain management.
 {{< imgproc do2 Fill "626x287" />}}
@@ -355,7 +355,7 @@ If something goes wrong, contact the [support chats]({{< relref "/docs/FAQ/_inde
 
 ---
 
-### After Installation, We Recommend Creating a Server Recovery Key
+### After installation, we recommend creating a server recovery key
 
 If something happens to your device, with the recovery key, you can seamlessly connect to the old server.
 
