@@ -347,7 +347,7 @@ The application will prompt you to create a master account that will act as the 
 
 At the end, click "Create Server", the process may take up to 30 minutes.
 
-If something goes wrong, contact the [support chats]({{< relref "/docs/FAQ/_index.md#how_to_get_help" >}}).
+If something goes wrong, contact the [support chats]({{< relref "/docs/FAQ/_index.md#how-to-get-help" >}}).
 
 ---
 
