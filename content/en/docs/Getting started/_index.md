@@ -18,16 +18,27 @@ you don't need a PhD to do it. It's as easy as shopping in an e-shop.
 * Generating tokens
 * Installation
 * Connecting to the services
+* Finding a passport and card with a balance of $10-15 and $5 per month
+* Registration of accounts
+* Domain purchasing
+* Connecting Domain to DNS Server
+* Generating tokens
+* Installation
+* Connecting to the services
 
+**If you delegate this process to someone else, you will lose your privacy.**
 **If you delegate this process to someone else, you will lose your privacy.**
 For 100% independence and control we recommend doing everything yourself.
 
 ## Accounts registration
 
 For stability, SelfPrivacy needs many accounts. We don't want to trust all the data to one company,
+For stability, SelfPrivacy needs many accounts. We don't want to trust all the data to one company,
 so we'd rather distribute parts of the system to different places.
 
 {{% alert title="Protecting accounts" color="warning" %}}
+**Systems are hacked through the weakest link.** To prevent accounts from being such a link, passwords must be different
+for each account and must be complex. `Qwerty123` or `VerySecurePassw0rd` are very bad passwords.
 **Systems are hacked through the weakest link.** To prevent accounts from being such a link, passwords must be different
 for each account and must be complex. `Qwerty123` or `VerySecurePassw0rd` are very bad passwords.
 An example of a good password is a passphrase:
@@ -41,6 +52,8 @@ or
 How can you remember such a complicated password? Absolutely not!
 Passwords do not need to be remembered, they need to be created and
 stored in a password manager, such as [KeePassXC](https://keepassxc.org/download/).
+Passwords do not need to be remembered, they need to be created and
+stored in a password manager, such as [KeePassXC](https://keepassxc.org/download/).
 However, you'll need to remember at least one — password from the password manager.
 
 {{% /alert %}}
@@ -48,14 +61,23 @@ However, you'll need to remember at least one — password from the password man
 ### Accounts to create
 
 * [Hetzner](https://www.hetzner.com) or [DigitalOcean](https://www.digitalocean.com) — virtual hosting servers.
+### Accounts to create
+
+* [Hetzner](https://www.hetzner.com) or [DigitalOcean](https://www.digitalocean.com) — virtual hosting servers.
 Whichever one you choose, your data and SelfPrivacy services will live on it.
+* Any domain registrar, such as [Porkbun](https://porkbun.com) (cryptocurrency payments accepted), to purchase your personal address on the Internet — the domain that will point to the server.
+* For DNS server where your domain operates, choose from: [deSEC](https://desec.io/), [DigitalOcean DNS](https://docs.digitalocean.com/products/networking/dns/), or [CloudFlare](https://cloudflare.com) (not recommended).
+* [Backblaze](https://www.backblaze.com/) — an IaaS provider, for storing your encrypted backups.
 * Any domain registrar, such as [Porkbun](https://porkbun.com) (cryptocurrency payments accepted), to purchase your personal address on the Internet — the domain that will point to the server.
 * For DNS server where your domain operates, choose from: [deSEC](https://desec.io/), [DigitalOcean DNS](https://docs.digitalocean.com/products/networking/dns/), or [CloudFlare](https://cloudflare.com) (not recommended).
 * [Backblaze](https://www.backblaze.com/) — an IaaS provider, for storing your encrypted backups.
 
 Registration is trivial, but sometimes account activation can take up to several days or require additional documents. Therefore, use real documents and fill everything out carefully.
 Providers protect themselves from spam this way, nothing personal :)
+Registration is trivial, but sometimes account activation can take up to several days or require additional documents. Therefore, use real documents and fill everything out carefully.
+Providers protect themselves from spam this way, nothing personal :)
 
+**Be sure to enable additional account protection — the second factor (MFA, 2FA).**
 **Be sure to enable additional account protection — the second factor (MFA, 2FA).**
 Without this simple step, your data will not be safe.
 
@@ -63,9 +85,25 @@ I know it was hard, but now your data is better protected than 95% of users.
 You should be proud of yourself! I'm proud of you 🤗
 
 ## Purchasing a Domain
+## Purchasing a Domain
 
 Enabled 2FA? Seriously! Let's move on to the interesting part!
+Enabled 2FA? Seriously! Let's move on to the interesting part!
 
+**_Domain_ — it's a piece of the Internet that you can name.**
+The potential for creativity is enormous, you're allowed up to 63 characters +  several hundred variations of domain extension such as .com, .org, .icu, etc.
+
+Visit your domain registrar. As an example, we will use [Porkbun](https://porkbun.com).
+
+Select a domain. You could opt for something simple like your surname, such as _smith.live_ or _doe.health_, or go for something more creative like _oops-happens.shop_.
+
+### Recommendations
+
+* **Always check the annual renewal price,** as it can significantly exceed the initial purchase cost.
+* **A normal domain price is $8-10 per year.**
+* **When registering a domain, you must provide a real email and phone number, otherwise, your registration could be revoked.** If you can't renew the domain, the system will not function as intended.
+* **Choose a name that's easy to dictate over the phone and to put on a business card.**
+* **Did I mention 2FA?**
 **_Domain_ — it's a piece of the Internet that you can name.**
 The potential for creativity is enormous, you're allowed up to 63 characters +  several hundred variations of domain extension such as .com, .org, .icu, etc.
 
@@ -174,12 +212,14 @@ Within a few minutes or, in the worst case, up to two days, the settings will ta
 ## Generating tokens
 
 **_API tokens_ are almost the same as login and password, only for a program, not a person.**
+**_API tokens_ are almost the same as login and password, only for a program, not a person.**
 SelfPrivacy application uses them to manage services in all accounts instead of you. Convenient!
 
 We do not need a token for your domain registrar. But we need a DNS provider token to manage the domain.
 
 {{< tabpane text=true >}}
   {{% tab "deSEC" %}}
+
 
 ### If you have chosen deSEC: How to get a token
 
@@ -216,10 +256,12 @@ From the menu that appears, click **My Profile**.
 {{< imgproc cloudflare-my-profile Fill "626x287" />}}
 
 3. We have four configuration categories to choose from: **Preferences**, **Authentication**,
+3. We have four configuration categories to choose from: **Preferences**, **Authentication**,
 **API Tokens** and **Sessions**. Select **API Tokens**.
 
 4. The first item we see is the **Create Token** button. Click it.
 
+5. Scroll down until you see the **Create Custom Token** field and the **Get Started** button on the right side.
 5. Scroll down until you see the **Create Custom Token** field and the **Get Started** button on the right side.
 Press it.
 
@@ -267,13 +309,34 @@ The instructions for obtaining a token for DigitalOcean DNS are similar to those
 
 {{% /tab %}}
 
+  {{% tab "DigitalOcean DNS" %}}
+
+### If You Chose DigitalOcean DNS: How to Get a Token
+
+The instructions for obtaining a token for DigitalOcean DNS are similar to those used for DigitalOcean hosting servers. However, for managing DNS, you need to create a separate project. Be careful in the project selection menu to avoid confusion. Tokens from different projects should not be the same.
+
+{{< video src="do" muted="true" autoplay="true" loop="true" >}}
+
+1. Go to [this link](https://cloud.digitalocean.com/account/) and log in to the previously created account.
+
+2. In the left menu, go to the **API** page - the last item at the very bottom.
+
+3. Click **Generate New Token** in the **Personal Access Tokens** menu.
+
+4. **Copy the token**.
+
+{{% /tab %}}
+
 {{< /tabpane >}}
 
 ### How to get server provider token
 
+
 {{< tabpane text=true >}}
 
   {{% tab "Hetzner" %}}
+
+### If You Chose Hetzner
 
 ### If You Chose Hetzner
 
@@ -283,19 +346,29 @@ The instructions for obtaining a token for DigitalOcean DNS are similar to those
 
 3. _Point the mouse at the side panel._ It should open and show you menu items. We are interested in the last one — **Security** (with a key icon).
 {{< imgproc hetzner Fill "626x287" />}}
+3. _Point the mouse at the side panel._ It should open and show you menu items. We are interested in the last one — **Security** (with a key icon).
+{{< imgproc hetzner Fill "626x287" />}}
 
 4. Next, at the top of the interface we see something like the following list:
+**SSH Keys, API Tokens, Certificates, Members.**
+We need the **API Tokens**. Click on it.
 **SSH Keys, API Tokens, Certificates, Members.**
 We need the **API Tokens**. Click on it.
 
 5. On the right side of the interface you will see the **Generate API token** button. Press it.
 {{< imgproc hetzner2 Fill "626x287" />}}
+5. On the right side of the interface you will see the **Generate API token** button. Press it.
+{{< imgproc hetzner2 Fill "626x287" />}}
 
+6. In the **Description** field, give your token a name (this can be any name that you like, it does not change anything in essence).
 6. In the **Description** field, give your token a name (this can be any name that you like, it does not change anything in essence).
 
 7. Under **Description**, select **permissions**. Select **Read & Write**.
 
 8. Click **Generate API Token.**
+
+9. A window with your token will appear, save it.
+{{< imgproc hetzner3 Fill "626x287" />}}
 
 9. A window with your token will appear, save it.
 {{< imgproc hetzner3 Fill "626x287" />}}
@@ -307,13 +380,20 @@ We need the **API Tokens**. Click on it.
 ### If You Chose DigitalOcean
 
 {{< video src="do" muted="true" autoplay="true" loop="true" >}}
+### If You Chose DigitalOcean
 
+{{< video src="do" muted="true" autoplay="true" loop="true" >}}
+
+1. Go to [this link](https://cloud.digitalocean.com/account/) and log in to the previously created account.
 1. Go to [this link](https://cloud.digitalocean.com/account/) and log in to the previously created account.
 
 2. In the left menu, go to the **API** page - the last item at the very bottom.
+2. In the left menu, go to the **API** page - the last item at the very bottom.
 
 3. Click **Generate New Token** in the **Personal Access Tokens** menu.
+3. Click **Generate New Token** in the **Personal Access Tokens** menu.
 
+4. **Copy** the token.
 4. **Copy** the token.
 
 {{% /tab %}}
@@ -327,11 +407,13 @@ We need the **API Tokens**. Click on it.
 1. Visit the following [link](https://secure.backblaze.com/user_overview.htm) and log in to the previously created account.
 
 2. On the left side of the interface, select **App Keys** in the **B2 Cloud Storage** subcategory.
+2. On the left side of the interface, select **App Keys** in the **B2 Cloud Storage** subcategory.
 
 3. Click on the blue **Generate New Master Application Key** button.
 
 4. In the appeared pop-up window confirm the generation.
 
+5. Copy **keyID** and **applicationKey**.
 5. Copy **keyID** and **applicationKey**.
 
 ---

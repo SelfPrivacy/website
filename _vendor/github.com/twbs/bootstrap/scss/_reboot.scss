@@ -456,7 +456,9 @@ button,
 
   @if $enable-button-pointers {
     &:not(:disabled) {
-      cursor: pointer; // 3
+      &:not(.active) {
+        cursor: pointer; // 3
+      }
     }
   }
 }
