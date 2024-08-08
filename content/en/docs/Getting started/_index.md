@@ -138,10 +138,10 @@ If the DNS token has access to the server itself, in the event of a breach, the 
 1. Create a new project, then go to manage the new project.
 
 2. Click the **Create** button at the top, and select **Domain/DNS**.
-{{< imgproc dodo Fill "626x287" />}}
+{{< imgproc docean_create_domain Fill "626x287" />}}
 
 3. Enter your domain name and select the project created for domain management.
-{{< imgproc do2 Fill "626x287" />}}
+{{< imgproc docean_project Fill "626x287" />}}
 
 4. Click **Add Domain**.
 
