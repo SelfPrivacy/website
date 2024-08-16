@@ -20,6 +20,6 @@ The best option is **regular** user funding. At least $1 a month.
 
 All donations will go to the development of the project and decent pay for the team. We, like any other opensource project, live off donations.
 
-## 💸 Librepay: For regular payments
+## 💸 Liberapay: For regular payments
 
 <https://liberapay.com/SelfPrivacy.org>
