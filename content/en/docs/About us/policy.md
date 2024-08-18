@@ -3,7 +3,7 @@ title: "Privacy Policy"
 date: 2023-05-15
 weight: 5
 description: >
-  Our policies and politics.
+  Our policies and politics
 ---
 
 **Last updated: May 15, 2023**
