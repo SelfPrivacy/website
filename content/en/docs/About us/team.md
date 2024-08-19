@@ -22,8 +22,8 @@ International team of independent professionals:
 
 ## We get help
 
-- [Nlnet](https://nlnet.nl/);
-- [Roscomsvoboda](https://roskomsvoboda.org/). Speech in Russian [youtube](https://www.youtube.com/watch?v=mdeUTUPeJjA);
+- [NLnet](https://nlnet.nl/);
+- [Roskomsvoboda](https://roskomsvoboda.org/). Speech in Russian [youtube](https://www.youtube.com/watch?v=mdeUTUPeJjA);
 - [Privacy Accelerator](https://privacyaccelerator.org/);
 - Open Source World Community;
 - [NixOS](https://nixos.org/) Community.
