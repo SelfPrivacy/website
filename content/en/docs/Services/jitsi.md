@@ -1,6 +1,7 @@
 ---
 title: "Jitsi"
 date: 2023-01-11T17:15:31+03:00
+weight: 6
 description: >
   Video conference
 ---
@@ -14,7 +15,7 @@ But there is an alternative — [Jitsi](https://jitsi.org/), which is an open so
 
 ## Recommended official clients
 
-- WEB interface: available after setting up the SelfPrivacy server, at `https://meet.YOUR.DOMAIN`.
+- WEB interface: available after [setting up the SelfPrivacy server]({{< ref "docs/Getting started/_index.md" >}}), at `https://meet.YOUR.DOMAIN`.
 - [Android](https://f-droid.org/en/packages/org.jitsi.meet/)
 - [iOS](https://apps.apple.com/us/app/jitsi-meet/id1165103905)
 - [Flatpak](https://flathub.org/apps/org.jitsi.jitsi-meet)

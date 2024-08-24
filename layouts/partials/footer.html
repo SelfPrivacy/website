@@ -1,25 +1,12 @@
 {{ $links := .Site.Params.links }}
-<div class="bg-dark pt-4 px-5 pb-5 row sp-footer">
-
-      <div class="col-12 order-last order-md-first py-4">
-          <a class="navbar-brand" href="{{ .Site.Home.RelPermalink }}">
-            <span class="navbar-brand__logo navbar-logo">
-              {{- if ne .Site.Params.ui.navbar_logo false -}}
-                {{ with resources.Get "icons/logo.svg" -}}
-                  {{ ( . | minify).Content | safeHTML -}}
-                {{ end -}}
-              {{ end -}}
-            </span>
-          </a>
-      </div>
-
-      <div class="col-md-4 col-xs-12 py-4">
+<div class="bg-dark px-5 py-5 row sp-footer">
+      <div class="col-md-4 col-xs-12 pt-4">
         <h2 class="text-secondary">{{ T "footer_learn_more" }}</h2>
         <ul class="list-unstyled">
           <li><a href="{{ ref . "/docs/services/" }}" class="nav-link">{{ T "footer_available_services"}}</a></li>
           <li><a href="{{ ref . "/docs/" }}" class="nav-link">{{ T "footer_user_guide" }}</a></li>
           <li><a href="{{ ref . "/blog/" }}" class="nav-link">{{ T "footer_blog" }}</a></li>
-           {{ with .Site.Params.privacy_policy }}<li><a href="{{ . }}" class="nav-link">{{ T "footer_privacy_policy" }}</a></li>{{ end }}
+          <li><a href="{{ ref . "/privacy-policy/" }}" class="nav-link">{{ T "footer_privacy_policy" }}</a></li>
 
         </ul>
         <h3 class="text-secondary">{{ T "footer_get_help" }}</h3>
@@ -29,7 +16,7 @@
         </ul>
       </div>
 
-      <div class="col-md-4 col-xs-12 py-4">
+      <div class="col-md-4 col-xs-12 pt-4">
         <h2 class="text-secondary">{{ T "footer_contribute" }}</h2>
         <ul class="list-unstyled">
             <li><a href="https://git.selfprivacy.org/SelfPrivacy" class="nav-link" rel="noopener noreferrer" target="_blank">{{ T "footer_source_code" }}</a></li>
@@ -40,7 +27,7 @@
         </ul>
       </div>
 
-      <div class="col-md-4 col-xs-12 py-4">
+      <div class="col-md-4 col-xs-12 pt-4">
         <h2 class="text-secondary">{{ T "footer_download" }}</h2>
           <h3 class="text-secondary">{{ T "footer_download_phone" }}</h3>
           <ul class="list-unstyled">
@@ -52,7 +39,7 @@
         <h3 class="text-secondary">{{ T "footer_download_desktop" }}</h3>
           <ul class="list-unstyled">
             <li><a href="https://git.selfprivacy.org/kherel/selfprivacy.org.app/releases/latest" class="nav-link" rel="noopener noreferrer" target="_blank"><span><i class="fa-brands fa-linux"></i></span> {{ T "footer_download_linux" }}</a></li>
-            <li><a href="https://git.selfprivacy.org/kherel/selfprivacy.org.app/releases/latest" class="nav-link sp-coming-soon" rel="noopener noreferrer" target="_blank"><span><i class="fa-brands fa-windows"></i></span> {{ T "footer_download_windows" }}</a></li>
+            <li><a href="https://git.selfprivacy.org/kherel/selfprivacy.org.app/releases/latest" class="nav-link" rel="noopener noreferrer" target="_blank"><span><i class="fa-brands fa-windows"></i></span> {{ T "footer_download_windows" }}</a></li>
             <li><a href="https://git.selfprivacy.org/kherel/selfprivacy.org.app/releases/latest" class="nav-link sp-coming-soon" rel="noopener noreferrer" target="_blank"><span><i class="fa-brands fa-apple"></i></span> {{ T "footer_download_macos" }}</a></li>
           </ul>
 

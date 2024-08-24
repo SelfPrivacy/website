@@ -60,6 +60,10 @@ time_format_default = "02.01.2006"
 time_format_blog = "02.01.2006"
 
 [markup]
+  [markup.tableOfContents]
+     startLevel = 2
+     endLevel = 2
+     ordered = false
   [markup.goldmark]
     [markup.goldmark.renderer]
       unsafe = true
@@ -77,7 +81,6 @@ section = ["HTML", "print", "RSS"]
 
 [params]
 copyright = "SelfPrivacy"
-privacy_policy = "https://selfprivacy.org/privacy-policy/"
 
 # First one is picked as the Twitter card image if not set on page.
 # images = ["images/project-illustration.png"]

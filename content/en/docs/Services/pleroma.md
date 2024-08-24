@@ -1,6 +1,7 @@
 ---
 title: "Pleroma"
 date: 2023-01-11T17:17:40+03:00
+weight: 5
 description: >
   Decentralized Social Network Server
 ---
@@ -18,7 +19,7 @@ At SelfPrivacy we use [Pleroma](https://pleroma.social/).
 
 ## Recommended clients
 
-- WEB-interface: available after SelfPrivacy server configuration, at `https://pleroma.YOUR.DOMAIN`
+- WEB-interface: available after [setting up the SelfPrivacy server]({{< ref "docs/Getting started/_index.md" >}}), at `https://pleroma.YOUR.DOMAIN`
 - [Husky](https://f-droid.org/packages/su.xash.husky/) (Android)
 
 

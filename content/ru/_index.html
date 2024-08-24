@@ -5,19 +5,10 @@ linkTitle = "SelfPrivacy"
 +++
 
 {{< blocks/section color="dark" type="section">}}
-	<div class="row">
+	<div class="flex-md-row flex-column-reverse d-flex justify-content-center align-content-center">
 		<div class="col-xs-12 col-md-4">
 			<div class="container rounded">
-				<div id="screenshotsCarouselControls" class="carousel slide" data-ride="carousel">
-					<ol class="carousel-indicators">
-						<li data-target="#screenshotsCarouselControls" data-slide-to="0" class="active"></li>
-						<li data-target="#screenshotsCarouselControls" data-slide-to="1"></li>
-						<li data-target="#screenshotsCarouselControls" data-slide-to="2"></li>
-						<li data-target="#screenshotsCarouselControls" data-slide-to="3"></li>
-						<li data-target="#screenshotsCarouselControls" data-slide-to="4"></li>
-						<li data-target="#screenshotsCarouselControls" data-slide-to="5"></li>
-						<li data-target="#screenshotsCarouselControls" data-slide-to="6"></li>
-					</ol>
+				<div id="screenshotsCarouselControls" class="carousel slide" data-bs-ride="carousel">
 					<div class="carousel-inner rounded">
 						<div class="carousel-item">
 							<img class="d-block w-100" src="/images/screenshots/1-ru.png" alt="Первый слайд">
@@ -40,28 +31,34 @@ linkTitle = "SelfPrivacy"
 						<div class="carousel-item">
 							<img class="d-block w-100" src="/images/screenshots/7-ru.png" alt="Седьмой слайд">
 						</div>
-						
 					</div>
-					<a class="carousel-control-prev" href="#screenshotsCarouselControls" role="button"
-						data-slide="prev">
+					<ol class="carousel-indicators">
+						<li data-bs-target="#screenshotsCarouselControls" data-bs-slide-to="0" class="active"></li>
+						<li data-bs-target="#screenshotsCarouselControls" data-bs-slide-to="1"></li>
+						<li data-bs-target="#screenshotsCarouselControls" data-bs-slide-to="2"></li>
+						<li data-bs-target="#screenshotsCarouselControls" data-bs-slide-to="3"></li>
+						<li data-bs-target="#screenshotsCarouselControls" data-bs-slide-to="4"></li>
+						<li data-bs-target="#screenshotsCarouselControls" data-bs-slide-to="5"></li>
+						<li data-bs-target="#screenshotsCarouselControls" data-bs-slide-to="6"></li>
+					</ol>
+					<button class="carousel-control-prev" type="button" data-bs-target="#screenshotsCarouselControls" data-bs-slide="prev">
 						<span class="carousel-control-prev-icon" aria-hidden="true"></span>
-						<span class="sr-only">Previous</span>
-					</a>
-					<a class="carousel-control-next" href="#screenshotsCarouselControls" role="button"
-						data-slide="next">
+						<span class="visually-hidden">Назад</span>
+					  </button>
+					  <button class="carousel-control-next" type="button" data-bs-target="#screenshotsCarouselControls" data-bs-slide="next">
 						<span class="carousel-control-next-icon" aria-hidden="true"></span>
-						<span class="sr-only">Next</span>
-					</a>
+						<span class="visually-hidden">Далее</span>
+					  </button>					
 				</div>
 			</div>
 		</div>
-		<div class="col-xs-12 col-md-8 my-auto">
+		<div class="col-xs-12 col-md-8 col-lg-6 my-auto">
 			<div class="container my-4">
 				<h1>
 					Приложение SelfPrivacy поможет настроить селфхост-сервисы и управлять ими
 				</h1>
 				<a class="btn btn-lg btn-primary mb-4 mt-4 btn-block sp-button-shadow sp-button-big-padding"
-					href="{{< relref " /download">}}">
+					href="{{< relref "/download" >}}">
 					Скачать
 				</a>
 			</div>
@@ -69,146 +66,125 @@ linkTitle = "SelfPrivacy"
 	</div>
 	{{< /blocks/section>}}
 
-	<section class="container-fluid">
-			<div class="row w-100">
-				<h2 class="mx-auto text-center">Ваши личные сервисы</h2>
+	<section class="px-5">
+			<div class="w-100">
+				<h2 class="mx-auto text-center font-weight-bolder">Ваши личные сервисы</h2>
 			</div>
 
-			<div class="row w-100 mt-5 mb-3">
-				<h3 class="mx-auto text-center">Для серьезных дел</h3>
-			</div>
+			<div class="sp-service-container">
+				<div class="w-100 mb-3">
+					<h3 class="mx-auto text-center">Для серьезных дел</h3>
+				</div>
 
-			<div class="row justify-content-md-center">
-				<div class="col-md-4 col-xs-12 sp-services-row">
+				<div class="d-flex flex-row justify-content-md-center sp-services-row">
 					{{< landing-service "/images/services/email.svg" "Электронная почта" >}}
 						<p class="card-text">Для семьи или компании с неограниченным количеством почтовых ящиков.</p>
 						{{< /landing-service>}}
-				</div>
-
-				<div class="col-md-4 col-xs-12 sp-services-row">
-					{{< landing-service "/images/services/nextcloud.svg" "Файловое облако" >}}
-						<p class="card-text">Nextcloud — приватная и функциональная замена Dropbox и G-drive.</p>
-						{{< /landing-service>}}
-				</div>
-
-				<div class="col-md-4 col-xs-12 sp-services-row">
-					{{< landing-service "/images/services/gitea.svg" "Git-репозиторий" >}}
-						<p class="card-text">Gitea — отличный аналог Github, который принадлежит вам, а не Microsoft.
+						{{< landing-service "/images/services/nextcloud.svg" "Файловое облако" >}}
+							<p class="card-text">Nextcloud — приватная и функциональная замена Dropbox и G-drive.</p>
+							{{< /landing-service>}}
+						{{< landing-service "/images/services/forgejo.svg" "Git-репозиторий" >}}
+						<p class="card-text">Forgejo — отличный аналог Github, который принадлежит вам, а не Microsoft.
 						</p>
 						{{< /landing-service>}}
-				</div>
-			</div>
-
-			<div class="row w-100 mt-5 mb-3">
-				<h3 class="mx-auto text-center">Для развлечений и общения</h3>
-			</div>
-
-			<div class="row justify-content-md-center">
-				<div class="col-md-4 col-xs-12 sp-services-row">
-					{{< landing-service "/images/services/deltachat.svg" "Мессенджер" >}}
-						<p class="card-text">Самый приватный мессенджер — это тот, у которого серверная часть находится
-							под вашим контролем. Это делает DeltaChat
-							приватнее Telegram и Signal.</p>
+						{{< landing-service "/images/services/bitwarden.svg" "Менеджер паролей" >}}
+							<p class="card-text">Пароли больше не нужно запоминать, копировать между устройствами,
+								придумывать или вводить вручную.</p>
+							<p class="card-text">Bitwarden — надежный менеджер паролей для всех устройств.</p>
 						{{< /landing-service>}}
 				</div>
-
-				<div class="col-md-4 col-xs-12 sp-services-row">
-					{{< landing-service "/images/services/pleroma.svg" "Децентрализованная социальная сеть" >}}
-						<p class="card-text">Pleroma — социальная сеть в которой вы решаете, кого заблокировать и что
-							публиковать. Никакой больше рекламы и слежки.</p>
-						{{< /landing-service>}}
-				</div>
-
-				<div class="col-md-4 col-xs-12 sp-services-row">
-					{{< landing-service "/images/services/jitsi.svg" "Видеоконференция">}}
-						<p class="card-text">Zoom и Google-meet больше не нужны, когда есть Jitsi-meet. Очень простое и
-							удобное решение для видеоконференций.</p>
-						{{< /landing-service>}}
-				</div>
-			</div>
-
-
-			<div class="row w-100 mt-5 mb-3">
-				<h3 class="mx-auto text-center">Для хорошей жизни</h3>
-			</div>
-
-			<div class="row justify-content-md-center">
-				<div class="col-md-4 col-xs-12 sp-services-row">
-					{{< landing-service "/images/services/openconnect.svg" "VPN для друзей и близких" >}}
-				<p class=" card-text">Ни один публичный VPN не может быть приватным, если только он не расположен на вашем сервере.
-						OpenConnect — подключайте
-						неограниченное количество устройств.</p>
-						{{< /landing-service>}}
-				</div>
-
-				<div class="col-md-4 col-xs-12 sp-services-row">
-					{{< landing-service "/images/services/bitwarden.svg" "Менеджер паролей" >}}
-						<p class="card-text">Пароли больше не нужно запоминать, копировать между устройствами,
-							придумывать или вводить вручную.</p>
-						<p class="card-text">Bitwarden — надежный менеджер паролей для всех устройств.</p>
-						{{< /landing-service>}}
+				
+				<div class="sp-service-container">
+					<div class="w-100 mt-5 mb-3">
+						<h3 class="mx-auto text-center">Для развлечений и общения</h3>
+					</div>
+					<div class="row justify-content-md-center sp-services-row">
+							{{< landing-service "/images/services/deltachat.svg" "Мессенджер" >}}
+								<p class="card-text">Самый приватный мессенджер — это тот, у которого серверная часть находится
+								под вашим контролем. Это делает DeltaChat
+								приватнее Telegram и Signal.</p>
+							{{< /landing-service>}}
+							{{< landing-service "/images/services/pleroma.svg" "Децентрализованная социальная сеть" >}}
+								<p class="card-text">Pleroma — социальная сеть в которой вы решаете, кого заблокировать и что
+								публиковать. Никакой больше рекламы и слежки.</p>
+							{{< /landing-service>}}
+							{{< landing-service "/images/services/jitsi.svg" "Видеоконференция">}}
+								<p class="card-text">Zoom и Google-meet больше не нужны, когда есть Jitsi-meet. Очень простое и
+								удобное решение для видеоконференций.</p>
+							{{< /landing-service>}}
+					</div>
 				</div>
 			</div>
+</section>
+
+<section class="container-fluid d-flex flex-column sp-advantages">
+	<div class="w-100 sp-advantages-header">
+		<h2 class="mx-auto text-center">Преимущества</h2>
+	</div>
+
+	{{< image-container privacy "Приватность" "sp-feature sp-feature-green">}}
+		<p class="card-text">Без регистрации, куков, телеметрии, логов, гугл аналитики и облаков.</p>
+	{{< /image-container>}}
+
+	{{< image-container zerotrust "Нулевое доверие" "sp-feature sp-feature-blue" "right">}}
+		<p class="card-text">SelfPrivacy разработан по принципу "нулевого доверия", даже к самим разработчикам SelfPrivacy. Это значит, что вы — единственный владелец своих данных.</p>
+	{{< /image-container>}}
+
+	{{< image-container security "Безопасность" "sp-feature sp-feature-purple" >}}
+		<p class="card-text">Открытый код. Вознаграждение $2000 за RCE-уязвимость значительно повышает безопасность в сравнении с обычными self-hosted решениями.</p>
+	{{< /image-container>}}
+
+	{{< image-container simplicity "Простота" "sp-feature sp-feature-green" "right">}}
+		<p class="card-text">Это работает просто. Без консоли, сложных инструкций, мониторинга и привлечения специалистов.</p>
+	{{< /image-container>}}
+
+	{{< image-container arrow "Без лицензионных соглашений" "sp-feature sp-feature-blue" >}}
+		<p class="card-text">Что написано в лицензионных соглашениях, которые вы принимаете, не читая? Там написано, что с вашими данными можно делать что угодно. В SelfPrivacy нет лицензионных соглашений.</p>
+	{{< /image-container>}}
+
+	{{< image-container coolhack3r "Экономия времени, денег и сил" "sp-feature sp-feature-purple" "right">}}
+		<p class="card-text">Как сэкономить $500 или две недели жизни? Столько понадобится времени и денег специалисту, чтобы настроить все самому с нуля?</p>
+		<p class="card-text">Команда SelfPrivacy непрерывно работает, чтобы ускорить и упростить этот процесс до нескольких кликов.</p>
+		<p class="card-text">Теперь создание личного дата-центра под силу любому желающему.</p>
+	{{< /image-container>}}
+
+	{{< image-container thisisfine "Функционал" "sp-feature sp-feature-green">}}
+		<p class="card-text">Ваши данные никуда не пропадут благодаря регулярному автоматическому резервному копированию в отдельный дата-центр.</p>
+	{{< /image-container>}}
+
+	{{< image-container smartphonecomparison "Независимость" "sp-feature sp-feature-blue" "right" >}}
+		<p class="card-text">Ваши коммуникации в интернете не зависят от Google, Facebook, Amazon и прочих мегакорпораций.</p>
+		<p class="card-text">Ваши сервисы — ваши правила! Вас не заблокируют, не отключат, случайно или по какой-либо другой причине. Ваша инфраструктура и данные всегда останутся с вами.</p>
+	{{< /image-container>}}
+
+	{{< image-container datactrl "Контроль данных" "sp-feature sp-feature-purple" >}}
+		<p class="card-text">Почему корпорациям так нужны ваши данные? Чтобы больше покупали, чтобы Вы голосовали, как им нужно. В SelfPrivacy ваши данные остаются только у вас.</p>
+	{{< /image-container>}}
 </section>
 
 <section class="container-fluid">
 	<div class="row w-100">
-		<h2 class="mx-auto text-center">Преимущества</h2>
+		<h2 class="mx-auto text-center">Нас поддерживают</h2>
 	</div>
+	
 
-	{{< landing-feature privacy "Приватность">}}
-		<p class="card-text">Без регистрации, куков, телеметрии, логов, гугл аналитики и облаков.</p>
-	{{< /landing-feature>}}
-
-	{{< landing-feature zerotrust "Нулевое доверие" "right">}}
-		<p class="card-text">SelfPrivacy разработан по принципу "нулевого доверия", даже к самим разработчикам SelfPrivacy. Это значит, что вы — единственный владелец своих данных.</p>
-	{{< /landing-feature>}}
-
-	{{< landing-feature security "Безопасность">}}
-		<p class="card-text">Открытый код. Вознаграждение $2000 за RCE-уязвимость значительно повышает безопасность в сравнении с обычными self-hosted решениями.</p>
-	{{< /landing-feature>}}
-
-	{{< landing-feature simplicity "Простота" "right">}}
-		<p class="card-text">Это работает просто. Без консоли, сложных инструкций, мониторинга и привлечения специалистов.</p>
-	{{< /landing-feature>}}
-
-	{{< landing-feature arrow "Без лицензионных соглашений">}}
-		<p class="card-text">Что написано в лицензионных соглашениях, которые вы принимаете, не читая? Там написано, что с вашими данными можно делать что угодно. В SelfPrivacy нет лицензионных соглашений.</p>
-	{{< /landing-feature>}}
-
-	{{< landing-feature coolhack3r "Экономия времени, денег и сил" "right">}}
-		<p class="card-text">Как сэкономить $500 или две недели жизни? Столько понадобится времени и денег специалисту, чтобы настроить все самому с нуля?</p>
-		<p class="card-text">Команда SelfPrivacy непрерывно работает, чтобы ускорить и упростить этот процесс до нескольких кликов.</p>
-		<p class="card-text">Теперь создание личного дата-центра под силу любому желающему.</p>
-	{{< /landing-feature>}}
-
-	{{< landing-feature thisisfine "Функционал">}}
-		<p class="card-text">Ваши данные никуда не пропадут благодаря регулярному автоматическому резервному копированию в отдельный дата-центр.</p>
-	{{< /landing-feature>}}
-
-	{{< landing-feature smartphonecomparison "Независимость" "right" >}}
-		<p class="card-text">Ваши коммуникации в интернете не зависят от Google, Facebook, Amazon и прочих мегакорпораций.</p>
-		<p class="card-text">Ваши сервисы — ваши правила! Вас не заблокируют, не отключат, случайно или по какой-либо другой причине. Ваша инфраструктура и данные всегда останутся с вами.</p>
-	{{< /landing-feature>}}
-
-	{{< landing-feature datactrl "Контроль данных">}}
-		<p class="card-text">Почему корпорациям так нужны ваши данные? Чтобы больше покупали, чтобы Вы голосовали, как им нужно. В SelfPrivacy ваши данные остаются только у вас.</p>
-	{{< /landing-feature>}}
-</section>
-
-
-<section class="container-fluid">
-<div class="row w-100">
-	<h2 class="mx-auto text-center">Нас поддерживают</h2>
-</div>
-
-<div class="card sp-supported-by-card h-100">
-	<div class="card-body sp-supported-by-list">
+<div class="container-fluid">
+	<div class="sp-supported-by-list">
 		<a href="https://nlnet.nl/project/SelfPrivacy/" target="_blank" rel="noopener noreferrer">
-			<img class="sp-supperted-by-img" src="/images/logos/nlnet.svg" alt="NLnet foundation">
+			<object role="img" aria-label="NLnet foundation" class="d-flex justify-content-center align-items-center sp-supported-by-img" type="image/svg+xml" data="/images/logos/nlnet.svg">
+                <div class="error">
+					<i class="fa-solid fa-triangle-exclamation"></i>
+					NLnet foundation
+				</div>
+            </object>
 		</a>
 		<a href="https://privacyaccelerator.org" target="_blank" rel="noopener noreferrer">
-			<img class="sp-supperted-by-img" src="/images/logos/PrivacyAcceleratorLogo.svg" alt="Privacy Accelerator">
+			<object role="img" aria-label="Privacy Accelerator" class="d-flex justify-content-center align-items-center sp-supported-by-img" type="image/svg+xml" data="/images/logos/PrivacyAcceleratorLogo.svg">
+                <div class="error">
+					<i class="fa-solid fa-triangle-exclamation"></i>
+					Privacy Accelerator
+				</div>
+            </object>
 		</a>
     </div>
 </div>

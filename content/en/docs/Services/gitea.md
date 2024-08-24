@@ -1,6 +1,7 @@
 ---
 title: "Gitea"
 date: 2023-01-11T18:09:12+03:00
+weight: 3
 description: >
   Gitea is a self-hosted Git service
 ---
@@ -16,7 +17,7 @@ Be careful, the first account registered on your instance, gets admin rights.
 {{% /alert %}}
 
 ## Recommended clients
-- WEB-interface: available after SelfPrivacy server configuration, at `https://git.YOUR.DOMAIN`
+- WEB-interface: available after [setting up the SelfPrivacy server]({{< ref "docs/Getting started/_index.md" >}}), at `https://git.YOUR.DOMAIN`
 - [Official console git client](https://git-scm.com/downloads) (GNU/Linux, Windows, macOS, *unix)
 
 If you want a client with a graphical interface, you can choose it from [list of recommendations on the official website.](https://git-scm.com/download/gui/linux)

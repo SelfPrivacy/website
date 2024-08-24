@@ -1,6 +1,7 @@
 ---
 title: "Bitwarden"
 date: 2023-01-11T18:09:37+03:00
+weight: 7
 description: >
   Your password manager 
 ---
@@ -12,7 +13,7 @@ Information security experts recommend using complex passwords and creating a un
 - [Official project website](https://bitwarden.com/open-source/)
 
 ## Recommended clients
-- WEB-interface: available after SelfPrivacy server configuration, at `https://password.YOUR.DOMAIN`
+- WEB-interface: available after [setting up the SelfPrivacy server]({{< ref "docs/Getting started/_index.md" >}}), at `https://password.YOUR.DOMAIN`
 - [Official client](https://bitwarden.com/download/) (GNU/Linux, Windows, macOS, Android, iOS)
 
 ## Setting an admin token manually

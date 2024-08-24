@@ -1,0 +1,10 @@
+{{ if and .GitInfo .Site.Params.github_repo -}}
+<div class="td-page-meta__lastmod">
+  {{ T "post_last_mod" }}:
+  {{ with .GitInfo }} {{/* Trim WS */ -}}
+    <a href="{{ $.Site.Params.github_repo }}/commit/{{ .Hash }}">
+      {{ $.Lastmod | time.Format ":date_long" }}
+    </a>
+  {{- end }}
+  </div>
+{{ end -}}
