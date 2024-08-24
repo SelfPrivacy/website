@@ -106,30 +106,3 @@ rm /var/log/nginx/* && systemctl reload nginx
 
 As you can see, we don't just delete the files, but also reload Nginx.
 This is because Nginx will get confused by the missing log files, and they will not be recreated until Nginx is reloaded.
-
-## Deleting old system
-
-{{% alert color="danger" %}}
-This operation can only be performed once during the lifetime of your server.
-
-If you have installed SelfPrivacy on your own hardware, this may lead to some data loss.
-{{% /alert %}}
-
-When you install SelfPrivacy on a server, the existing system gets replaced by NixOS. But the old system is still there
-and takes up disk space, so you can roll back to it if you want.
-
-To measure how much disk space the old system takes up, run the following command:
-
-```bash
-du -h --max-depth=1 /old-root/
-```
-
-If there is no old system in place, you will see `du: cannot access '/old-root/': No such file or directory`.
-
-But if you do have an old system, you may delete it by running the following command:
-
-```bash
-rm -rf /old-root/
-```
-
-This usually frees up around 1.8 GiB of disk space on typical SelfPrivacy servers.
