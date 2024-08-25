@@ -66,88 +66,59 @@ linkTitle = "SelfPrivacy"
 	</div>
 	{{< /blocks/section>}}
 
-	<section class="container">
+	<section class="px-5">
 			<div class="w-100">
 				<h2 class="mx-auto text-center font-weight-bolder">Ваши личные сервисы</h2>
 			</div>
 
-			<div class="w-100 mt-5 mb-3">
-				<h3 class="mx-auto text-center">Для серьезных дел</h3>
-			</div>
+			<div class="sp-service-container">
+				<div class="w-100 mb-3">
+					<h3 class="mx-auto text-center">Для серьезных дел</h3>
+				</div>
 
-			<div class="row justify-content-md-center">
-				<div class="col-md-4 col-xs-12 sp-services-row">
+				<div class="d-flex flex-row justify-content-md-center sp-services-row">
 					{{< landing-service "/images/services/email.svg" "Электронная почта" >}}
 						<p class="card-text">Для семьи или компании с неограниченным количеством почтовых ящиков.</p>
 						{{< /landing-service>}}
-				</div>
-
-				<div class="col-md-4 col-xs-12 sp-services-row">
-					{{< landing-service "/images/services/nextcloud.svg" "Файловое облако" >}}
-						<p class="card-text">Nextcloud — приватная и функциональная замена Dropbox и G-drive.</p>
-						{{< /landing-service>}}
-				</div>
-
-				<div class="col-md-4 col-xs-12 sp-services-row">
-					{{< landing-service "/images/services/gitea.svg" "Git-репозиторий" >}}
-						<p class="card-text">Gitea — отличный аналог Github, который принадлежит вам, а не Microsoft.
+						{{< landing-service "/images/services/nextcloud.svg" "Файловое облако" >}}
+							<p class="card-text">Nextcloud — приватная и функциональная замена Dropbox и G-drive.</p>
+							{{< /landing-service>}}
+						{{< landing-service "/images/services/forgejo.svg" "Git-репозиторий" >}}
+						<p class="card-text">Forgejo — отличный аналог Github, который принадлежит вам, а не Microsoft.
 						</p>
 						{{< /landing-service>}}
+						{{< landing-service "/images/services/bitwarden.svg" "Менеджер паролей" >}}
+							<p class="card-text">Пароли больше не нужно запоминать, копировать между устройствами,
+								придумывать или вводить вручную.</p>
+							<p class="card-text">Bitwarden — надежный менеджер паролей для всех устройств.</p>
+						{{< /landing-service>}}
 				</div>
-			</div>
-
-			<div class="w-100 mt-5 mb-3">
-				<h3 class="mx-auto text-center">Для развлечений и общения</h3>
-			</div>
-
-			<div class="row justify-content-md-center">
-				<div class="col-md-4 col-xs-12 sp-services-row">
-					{{< landing-service "/images/services/deltachat.svg" "Мессенджер" >}}
-						<p class="card-text">Самый приватный мессенджер — это тот, у которого серверная часть находится
-						под вашим контролем. Это делает DeltaChat
-						приватнее Telegram и Signal.</p>
-					{{< /landing-service>}}
-				</div>
-
-				<div class="col-md-4 col-xs-12 sp-services-row">
-					{{< landing-service "/images/services/pleroma.svg" "Децентрализованная социальная сеть" >}}
-						<p class="card-text">Pleroma — социальная сеть в которой вы решаете, кого заблокировать и что
-						публиковать. Никакой больше рекламы и слежки.</p>
-					{{< /landing-service>}}
-				</div>
-
-				<div class="col-md-4 col-xs-12 sp-services-row">
-					{{< landing-service "/images/services/jitsi.svg" "Видеоконференция">}}
-						<p class="card-text">Zoom и Google-meet больше не нужны, когда есть Jitsi-meet. Очень простое и
-						удобное решение для видеоконференций.</p>
-					{{< /landing-service>}}
-				</div>
-			</div>
-
-
-			<div class="w-100 mt-5 mb-3">
-				<h3 class="mx-auto text-center">Для хорошей жизни</h3>
-			</div>
-
-			<div class="row justify-content-md-center">
-				<div class="col-md-4 col-xs-12 sp-services-row">
-					{{< landing-service "/images/services/openconnect.svg" "VPN для друзей и близких" >}}
-						<p class=" card-text">Ни один публичный VPN не может быть приватным, если только он не расположен на вашем сервере.	OpenConnect — подключайте неограниченное количество устройств.</p>
-					{{< /landing-service>}}
-				</div>
-
-				<div class="col-md-4 col-xs-12 sp-services-row">
-					{{< landing-service "/images/services/bitwarden.svg" "Менеджер паролей" >}}
-						<p class="card-text">Пароли больше не нужно запоминать, копировать между устройствами,
-							придумывать или вводить вручную.</p>
-						<p class="card-text">Bitwarden — надежный менеджер паролей для всех устройств.</p>
-					{{< /landing-service>}}
+				
+				<div class="sp-service-container">
+					<div class="w-100 mt-5 mb-3">
+						<h3 class="mx-auto text-center">Для развлечений и общения</h3>
+					</div>
+					<div class="row justify-content-md-center sp-services-row">
+							{{< landing-service "/images/services/deltachat.svg" "Мессенджер" >}}
+								<p class="card-text">Самый приватный мессенджер — это тот, у которого серверная часть находится
+								под вашим контролем. Это делает DeltaChat
+								приватнее Telegram и Signal.</p>
+							{{< /landing-service>}}
+							{{< landing-service "/images/services/pleroma.svg" "Децентрализованная социальная сеть" >}}
+								<p class="card-text">Pleroma — социальная сеть в которой вы решаете, кого заблокировать и что
+								публиковать. Никакой больше рекламы и слежки.</p>
+							{{< /landing-service>}}
+							{{< landing-service "/images/services/jitsi.svg" "Видеоконференция">}}
+								<p class="card-text">Zoom и Google-meet больше не нужны, когда есть Jitsi-meet. Очень простое и
+								удобное решение для видеоконференций.</p>
+							{{< /landing-service>}}
+					</div>
 				</div>
 			</div>
 </section>
 
-<section class="container-fluid">
-	<div class="w-100">
+<section class="container-fluid d-flex flex-column sp-advantages">
+	<div class="w-100 sp-advantages-header">
 		<h2 class="mx-auto text-center">Преимущества</h2>
 	</div>
 
@@ -191,19 +162,29 @@ linkTitle = "SelfPrivacy"
 	{{< /image-container>}}
 </section>
 
-
 <section class="container-fluid">
-<div class="w-100">
-	<h2 class="mx-auto text-center">Нас поддерживают</h2>
-</div>
+	<div class="row w-100">
+		<h2 class="mx-auto text-center">Нас поддерживают</h2>
+	</div>
+	
 
 <div class="container-fluid">
 	<div class="sp-supported-by-list">
 		<a href="https://nlnet.nl/project/SelfPrivacy/" target="_blank" rel="noopener noreferrer">
-			<img class="sp-supported-by-img" src="/images/logos/nlnet.svg" alt="NLnet foundation">
+			<object role="img" aria-label="NLnet foundation" class="d-flex justify-content-center align-items-center sp-supported-by-img" type="image/svg+xml" data="/images/logos/nlnet.svg">
+                <div class="error">
+					<i class="fa-solid fa-triangle-exclamation"></i>
+					NLnet foundation
+				</div>
+            </object>
 		</a>
 		<a href="https://privacyaccelerator.org" target="_blank" rel="noopener noreferrer">
-			<img class="sp-supported-by-img" src="/images/logos/PrivacyAcceleratorLogo.svg" alt="Privacy Accelerator">
+			<object role="img" aria-label="Privacy Accelerator" class="d-flex justify-content-center align-items-center sp-supported-by-img" type="image/svg+xml" data="/images/logos/PrivacyAcceleratorLogo.svg">
+                <div class="error">
+					<i class="fa-solid fa-triangle-exclamation"></i>
+					Privacy Accelerator
+				</div>
+            </object>
 		</a>
     </div>
 </div>
