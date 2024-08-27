@@ -106,7 +106,7 @@
   // scss-docs-start nav-pills-css-vars
   --#{$prefix}nav-pills-border-radius: #{$nav-pills-border-radius};
   --#{$prefix}nav-pills-link-active-color: #{$nav-pills-link-active-color};
-  --#{$prefix}nav-pills-link-active-bg: #{$nav-pills-link-active-bg};
+  // --#{$prefix}nav-pills-link-active-bg: #{$nav-pills-link-active-bg};
   // scss-docs-end nav-pills-css-vars
 
   .nav-link {
@@ -119,12 +119,13 @@
       background-color: transparent;
       border-color: transparent;
     }
-  }
 
-  .nav-link.active,
-  .show > .nav-link {
-    color: var(--#{$prefix}nav-pills-link-active-color);
-    @include gradient-bg(var(--#{$prefix}nav-pills-link-active-bg));
+    &.active {
+      color: $dark !important;
+      font-weight: 500;
+      background-color: white;
+      box-shadow: $shadow;
+    }
   }
 }
 
@@ -163,6 +164,7 @@
 // Hide tabbable panes to start, show them when `.active`
 
 .tab-content {
+  box-shadow: $shadow;
   > .tab-pane {
     display: none;
   }
