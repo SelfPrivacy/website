@@ -19,7 +19,7 @@
     {{- /**/ -}}
   </a>
   <div class="td-navbar-nav-scroll ms-md-auto" id="main_navbar">
-    <ul class="navbar-nav">
+    <ul class="navbar-nav gap-1">
       {{ $p := . -}}
       {{ range .Site.Menus.main -}}
       <li class="nav-item">
@@ -46,11 +46,6 @@
       {{ if .Site.Params.versions -}}
       <li class="nav-item dropdown d-none d-lg-block">
         {{ partial "navbar-version-selector.html" . -}}
-      </li>
-      {{ end -}}
-      {{ if (gt (len .Site.Home.Translations) 0) -}}
-      <li class="nav-item">
-        {{ partial "navbar-lang-selector.html" . -}}
       </li>
       {{ end -}}
     </ul>
