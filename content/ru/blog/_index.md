@@ -3,7 +3,7 @@ title: "Блог SelfPrivacy"
 linkTitle: "Что нового?"
 menu:
   main:
-    weight: 1
+    weight: 2
 ---
 
 

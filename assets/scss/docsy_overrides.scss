@@ -90,15 +90,17 @@ li:has(input[type="checkbox"]) {
     }
 }
 
-.nav-tabs {
+.nav-pills {
   border: none !important;
 
   .nav-item {
+    align-content: center !important;
     .nav-link {
         border: none !important;
-        box-shadow: $shadow;
-        margin-bottom: -4px;
         text-decoration: underline color-mix(in srgb, currentColor 20%, transparent);
+    }
+    .nav-link:hover {
+        background-color: color-mix(in srgb, currentColor 20%, transparent) !important;;
     }
     .nav-link.active {
         text-decoration: none;

@@ -51,17 +51,18 @@
 
   .nav-link {
     text-transform: none;
-    color: $primary !important;
+    color: $gray;
     font-weight: $font-weight-bold;
     border-radius: 5px;
     padding: .5rem 1.5rem !important;
     margin-top: unset !important;
     &:hover {
-      background-color: color-mix(in srgb, $primary 10%, transparent);
-      transition: background-color 0.2s ease-in-out;
+      background-color: color-mix(in srgb, $primary 20%, transparent);
+      transition: background-color 0s ease;
     }
     &.nav-link.active {
-        background-color: color-mix(in srgb, $primary 20%, transparent);;
+        background-color: $gray;
+        color: $primary;
     }
   }
 

@@ -211,6 +211,8 @@ footer .badge {
 }
 
 .lang-selector {
+  background-color: white;
+  gap: 0 !important;
   width: 8rem;
   
   @include media-breakpoint-down(md) {
@@ -255,7 +257,7 @@ main.docs {
   width: 100%;
 
   @include media-breakpoint-up(md) {
-    width: 80%;
+    max-width: 60vw;
   }
 }
 
@@ -265,4 +267,19 @@ button[data-bs-slide="next"] {
 
 button[data-bs-slide="prev"] {
   cursor: w-resize !important;
+}
+
+.sp-docs-header {
+  background-color: white;
+  padding: 8rem 2rem 1rem;
+  margin-bottom: 3rem;
+  border-radius: 4px;
+}
+
+h1 {
+  font-size: 3rem !important;
+}
+
+.sp-screenshots-container {
+  width: 35rem;
 }

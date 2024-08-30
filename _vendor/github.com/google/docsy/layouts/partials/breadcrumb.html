@@ -4,7 +4,7 @@
 {{ end -}}
 <nav aria-label="breadcrumb" class="td-breadcrumbs
     {{- if $isSingle }} d-none {{- end }}">
-  <ol class="breadcrumb pb-4">
+  <ol class="breadcrumb">
     {{- template "breadcrumbnav" (dict "p1" . "p2" .) }}
   </ol>
 </nav>

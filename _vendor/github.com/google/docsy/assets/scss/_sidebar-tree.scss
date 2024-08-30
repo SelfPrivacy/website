@@ -108,8 +108,7 @@
 
   &__toggle {
     line-height: 1;
-    color: $gray-900;
-    margin: 1rem;
+    color: $gray-900 !important;
   }
 
   &__search {
@@ -133,6 +132,10 @@
   }
   #content-mobile {
     display: none;
+  }
+
+  form > .td-breadcrumbs > ol > li > a {
+    text-decoration: underline color-mix(in srgb, currentColor 20%, transparent) !important;
   }
 
   @include media-breakpoint-down(lg) {

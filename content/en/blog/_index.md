@@ -3,7 +3,7 @@ title: "SelfPrivacy Blog"
 linkTitle: "What's new?"
 menu:
   main:
-    weight: 1
+    weight: 2
 ---
 
 

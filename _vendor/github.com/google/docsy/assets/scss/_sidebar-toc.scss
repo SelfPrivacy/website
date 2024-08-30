@@ -27,25 +27,19 @@
 .td-toc {
   a {
     display: inline;
-    font-weight: $font-weight-light;
     padding-bottom: 0.25rem;
   }
 
   li {
-    list-style: none;
-    display: block;
-    padding-bottom: .7rem;
-  }
-
-  li li {
-    margin-left: 0.5rem;
+    margin-left: 1rem;
+    list-style: disc;
   }
 
   #TableOfContents {
     // Hugo's ToC is a mouthful, this can be used to style the top level h2 entries.
     // > ul > li > ul > li > a {}
 
-    a {
+    a, li::marker {
       color: $gray-600;
 
       &:focus,
