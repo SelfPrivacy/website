@@ -127,7 +127,7 @@ Just now we selected the free plan and obtained the nameservers: **alberto.ns.cl
 {{% /tab %}}
   {{% tab "DigitalOcean DNS (not recommended)" %}}
 
-### If You Chose DigitalOcean DNS: How to Add a Domain
+### If you chose DigitalOcean DNS: How to add a domain
 
 If you plan to use DigitalOcean for both the server and DNS (which we do not recommend), you **will need to create a separate project (in the DigitalOcean interface) for DNS records**.
 
@@ -138,10 +138,10 @@ If the DNS token has access to the server itself, in the event of a breach, the 
 1. Create a new project, then go to manage the new project.
 
 2. Click the **Create** button at the top, and select **Domain/DNS**.
-{{< imgproc do Fill "626x287" />}}
+{{< imgproc docean_create_domain Fill "626x287" />}}
 
 3. Enter your domain name and select the project created for domain management.
-{{< imgproc do2 Fill "626x287" />}}
+{{< imgproc docean_project Fill "626x287" />}}
 
 4. Click **Add Domain**.
 
@@ -150,7 +150,7 @@ You will get the nameservers, which will be needed in the next step.
 {{% /tab %}}
 {{< /tabpane >}}
 
-## Use the Obtained Nameservers with Your Registrar
+## Use the obtained nameservers with your registrar
 
 DigitalOcean has a [good guide](https://docs.digitalocean.com/products/networking/dns/getting-started/dns-registrars/#instructions) for many popular registrars. Even if you are not using DigitalOcean for DNS, this guide can help you!
 
@@ -251,7 +251,7 @@ your.domain - **DNS:Edit, Zone:Read**.
 {{% /tab %}}
   {{% tab "DigitalOcean DNS" %}}
 
-### If You Chose DigitalOcean DNS: How to Get a Token
+### If you chose DigitalOcean DNS: How to get a token
 
 The instructions for obtaining a token for DigitalOcean DNS are similar to those used for DigitalOcean hosting servers. However, for managing DNS, you need to create a separate project. Be careful in the project selection menu to avoid confusion. Tokens from different projects should not be the same.
 
@@ -275,7 +275,7 @@ The instructions for obtaining a token for DigitalOcean DNS are similar to those
 
   {{% tab "Hetzner" %}}
 
-### If You Chose Hetzner
+### If you chose Hetzner
 
 1. Visit the following [link](https://console.hetzner.cloud/). Authorize the account you created earlier.
 
@@ -304,7 +304,7 @@ We need the **API Tokens**. Click on it.
 
   {{% tab "DigitalOcean" %}}
 
-### If You Chose DigitalOcean
+### If you chose DigitalOcean
 
 {{< video src="do" muted="true" autoplay="true" loop="true" >}}
 
@@ -347,7 +347,7 @@ The application will prompt you to create a master account that will act as the 
 
 At the end, click "Create Server", the process may take up to 30 minutes.
 
-If something goes wrong, contact the [support chats]({{< relref "/docs/FAQ/_index.md#how_to_get_help" >}}).
+If something goes wrong, contact the [support chats]({{< relref "/docs/FAQ/_index.md#how-to-get-help" >}}).
 
 ---
 
@@ -355,7 +355,7 @@ If something goes wrong, contact the [support chats]({{< relref "/docs/FAQ/_inde
 
 ---
 
-### After Installation, We Recommend Creating a Server Recovery Key
+### After installation, we recommend creating a server recovery key
 
 If something happens to your device, with the recovery key, you can seamlessly connect to the old server.
 
