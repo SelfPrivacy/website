@@ -61,7 +61,7 @@ To access your server's root shell you will have to generate your SSH key and ad
 1. Open Termux.
 2. Run the following command:
     ```bash
-    apt update -y && apt upgrade -y && apt install open-ssh -y &&
+    apt update -y && apt upgrade -y && apt install openssh -y &&
     ssh-keygen -t ed25519 -f /data/data/com.termux/files/usr/etc/ssh/ssh_host_ed25519_key
     ```
     You will be asked to enter a passphrase. You can leave it empty, but it is recommended to use a passphrase.

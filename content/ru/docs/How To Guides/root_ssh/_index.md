@@ -62,7 +62,7 @@ description: >
 1. Откройте Termux.
 2. Выполните следующую команду:
     ```bash
-    apt update -y && apt upgrade -y && apt install open-ssh -y &&
+    apt update -y && apt upgrade -y && apt install openssh -y &&
     ssh-keygen -t ed25519 -f /data/data/com.termux/files/usr/etc/ssh/ssh_host_ed25519_key
     ```
     Вам будет предложено ввести кодовую фразу. Вы можете оставить ее пустой, но рекомендуется использовать кодовую фразу.
