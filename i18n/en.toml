@@ -37,6 +37,12 @@ other = "Test nightly builds"
 [footer_matrix_contributor_chat]
 other = "Matrix contributor chat"
 
+[footer_fediverse_account]
+other = "Fediverse account"
+
+[footer_forum]
+other = "Community forum"
+
 [footer_telegram_contributor_chat]
 other = "Telegram contributor chat"
 
@@ -72,3 +78,9 @@ other = "GNU/Linux"
 
 [videoUnsupported]
 other = "Your browser doesn't support embedded videos, but don't worry, you can <a href=\"{{ .RelPermalink }}\">download it</a> and watch it with your favorite video player!"
+
+[post_create_issue]
+other = "Report website issue"
+
+[post_create_project_issue]
+other = "Report app issue"

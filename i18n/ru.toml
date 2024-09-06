@@ -37,6 +37,12 @@ other = "Тестировать ночные сборки"
 [footer_matrix_contributor_chat]
 other = "Чат контрибьюторов в Matrix"
 
+[footer_fediverse_account]
+other = "Профиль в федивёрсе"
+
+[footer_forum]
+other = "Форум сообщества"
+
 [footer_telegram_contributor_chat]
 other = "Чат контрибьюторов в Telegram"
 
@@ -72,3 +78,12 @@ other = "GNU/Linux"
 
 [videoUnsupported]
 other = "Ваш браузер не поддерживает встраиваемое видео, но не переживайте, вы можете <a href=\"{{ .RelPermalink }}\">скачать его</a> и смотреть в вашем любимом видеоплеере!"
+
+[post_view_this]
+other = "Смотреть исходный текст"
+
+[post_edit_this]
+other = "Изменить"
+
+[post_create_child_page]
+other = "Добавить страницу"
