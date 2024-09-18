@@ -7,6 +7,18 @@ description: >
     Frequently asked questions about our project.
 ---
 
+## How to get help?
+
+If you encounter a problem, feel free to write to the groups with SelfPrivacy developers ;)
+
+- Telegram chat: [@selfprivacy_chat](https://t.me/selfprivacy_chat)
+- Matrix chat: [#chat:selfprivacy.org](https://matrix.to/#/#chat:selfprivacy.org)
+
+Or you can create an issue in our project repositories:
+
+- [Main app](https://git.selfprivacy.org/SelfPrivacy/selfprivacy.org.app)
+- [Other repositories](https://git.selfprivacy.org/SelfPrivacy)
+
 ## What are self-hosted services and what are their advantages?
 
 When we use centralised services, such as popular social networks, we trust the admins of the resource that stores our correspondence, our photos and even the most important secrets said in a chat with close people. We allow our interests and music preferences to be analyzed, receive targeted advertising based on them, and most likely participate in unnamed audience analysis programs and all sorts of surveillance.
@@ -45,6 +57,12 @@ Unfortunately, no. But it is one of the features we plan to introduce in future 
 
 No, we do not make money from users. We have no agreements with ISPs, nor do we use advertising or analytics in the app.
 
+## Where we get the money from?
+
+We are a non-profit project and do not make money from our users. Our main sponsor is the European fund [NLnet](https://nlnet.nl). Here is [our project page on the fund's website](https://nlnet.nl/project/SelfPrivacy/).
+
+We are also supported by the fund [Privacy Accelerator](https://privacyaccelerator.org/) and your [donations]({{< relref "/docs/About us/donations" >}}).
+
 ## What's the point of a non-profit project?
 
 In a climate of aggressive consumerism, where only stories about effective business sell like hot cakes, non-profit projects are cautious.
@@ -66,6 +84,24 @@ We would like to add support for new hosting providers, but at the moment all th
 
 Those who don't ask for a passport or other substantial proof of identity tend to create problems for email traffic - they send spam from them. For example, scaleway's emails are blocked and you have to write to support to get them unblocked. This severely disrupts the end-to-end process of using the email service in SelfPrivacy.
 
+## Is CloudFlare required for SelfPrivacy to work?
+
+No, it is not mandatory. Users have the option to choose between [deSEC](https://desec.io/), [CloudFlare](https://www.cloudflare.com/), and [DigitalOcean](https://www.digitalocean.com/). We recommend choosing [deSEC](https://desec.io/), as it is a privacy-oriented service.
+
+**Why do we allow the use of CloudFlare?** The service is reliable and free. It likely collects data; otherwise, it's difficult to explain why they would proxy other people's traffic for free. **In our case, we use it only as a DNS server and do not proxy anything.** In the future, we will replace it with our own DNS once we resolve the reliability issues.
+
+Currently, we are testing [Yggdrasil](https://yggdrasil-network.github.io/) + [Alfis](https://github.com/Revertron/Alfis).
+
+## Why SelfPrivacy use NixOS?
+
+SelfPrivacy uses NixOS as operating system for servers, which may seem like a strange choice, but let's explain main points why NixOS is better for SelfPrivacy use-case:
+
+1. NixOS can be state-less (and it is in SelfPrivacy). NixOS can bootstrap itself from a NixOS configuration on every boot, so we can omit additional state and keep only /nix/store and data of your services.
+
+2. NixOS is atomic. Updates are applied atomically, and can be roll-backed just in case.
+
+3. NixOS allows to keep all the configuration in one place, and modify it via single mechanism (Nix language).
+
 ## What do we use as our email server?
 
 On the deployed server, the following components are responsible for sending, receiving, filtering emails:
@@ -76,22 +112,6 @@ On the deployed server, the following components are responsible for sending, re
 
 You can read more about using email on the [service page](https://selfprivacy.org/docs/services/email/).
 
-## Is CloudFlare required for SelfPrivacy to work?
+## Email sending not working
 
-No, it is not mandatory. Users have the option to choose between [deSEC](https://desec.io/), [CloudFlare](https://www.cloudflare.com/), and [DigitalOcean](https://www.digitalocean.com/). We recommend choosing [deSEC](https://desec.io/), as it is a privacy-oriented service.
-
-**Why do we allow the use of CloudFlare?** The service is reliable and free. It likely collects data; otherwise, it's difficult to explain why they would proxy other people's traffic for free. **In our case, we use it only as a DNS server and do not proxy anything.** In the future, we will replace it with our own DNS once we resolve the reliability issues.
-
-Currently, we are testing [Yggdrasil](https://yggdrasil-network.github.io/) + [Alfis](https://github.com/Revertron/Alfis).
-
-## How to get help?
-
-If you encounter a problem, feel free to write to the groups with SelfPrivacy developers ;)
-
-- [Telegram chat: @selfprivacy_chat](https://t.me/selfprivacy_chat)
-- [Matrix chat: #chat:selfprivacy.org](https://matrix.to/#/#chat:selfprivacy.org)
-
-Or you can create an issue in our project repositories:
-
-- [Main app](https://git.selfprivacy.org/SelfPrivacy/selfprivacy.org.app)
-- [Other repositories](https://git.selfprivacy.org/SelfPrivacy)
+The issue is described on the [service page]({{< relref "/docs/services/email/" >}}) under the last heading.
