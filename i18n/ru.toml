@@ -37,6 +37,12 @@ other = "Тестировать ночные сборки"
 [footer_matrix_contributor_chat]
 other = "Чат контрибьюторов в Matrix"
 
+[footer_fediverse_account]
+other = "Профиль в федивёрсе"
+
+[footer_forum]
+other = "Форум сообщества"
+
 [footer_telegram_contributor_chat]
 other = "Чат контрибьюторов в Telegram"
 
