@@ -22,7 +22,7 @@
 
 .docs.td-main {
   flex-grow: 1;
-  padding: 3rem;
+  @include padding(3rem);
   
   @include media-breakpoint-up(md) {
   gap: 3rem;

@@ -270,19 +270,28 @@ button[data-bs-slide="prev"] {
 }
 
 .sp-docs-header {
-  background-color: white;
-  padding: 8rem 2rem 1rem;
+  background-color: $white;
+  padding-top: 8rem;
+  @include padding-right(2rem);
+  @include padding-left(2rem);
+  @include padding-bottom(1rem);
+
   margin-bottom: 3rem;
   border-radius: 4px;
 }
 
 h1 {
-  font-size: 3rem !important;
-  @include media-breakpoint-down(md) {
-    font-size: 1px;
+  @include font-size(3rem);
+  line-height: 1.4;
+
+  .btn {
+    @include font-size(.5em);
   }
 }
 
 .sp-screenshots-container {
-  width: 35rem;
+  @include rfs(32rem, width);
+  @include media-breakpoint-down(md) {
+    width: 90%;
+  }
 }
