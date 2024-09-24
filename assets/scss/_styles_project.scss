@@ -278,6 +278,9 @@ button[data-bs-slide="prev"] {
 
 h1 {
   font-size: 3rem !important;
+  @include media-breakpoint-down(md) {
+    font-size: 1px;
+  }
 }
 
 .sp-screenshots-container {

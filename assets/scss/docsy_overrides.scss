@@ -129,3 +129,10 @@ li:has(input[type="checkbox"]) {
     font-weight: 600 !important;
     margin-bottom: .5rem !important;
 }
+
+.td-page-meta a{
+    margin-bottom: .5em;
+    @include media-breakpoint-down(md) {
+        width: 100%;
+    }
+}
