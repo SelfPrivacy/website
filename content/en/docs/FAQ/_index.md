@@ -9,14 +9,14 @@ description: >
 
 ## How to get help?
 
-If you encounter a problem, feel free to write to the groups with SelfPrivacy developers ;)
+If you encounter a problem, feel free to write to the SelfPrivacy chats ;)
 
 - Telegram chat: [@selfprivacy_chat](https://t.me/selfprivacy_chat)
 - Matrix chat: [#chat:selfprivacy.org](https://matrix.to/#/#chat:selfprivacy.org)
 
 Or you can create an issue in our project repositories:
 
-- [Main app](https://git.selfprivacy.org/SelfPrivacy/selfprivacy.org.app)
+- [Main app](https://git.selfprivacy.org/SelfPrivacy/selfprivacy.org.app/issues)
 - [Other repositories](https://git.selfprivacy.org/SelfPrivacy)
 
 ## What are self-hosted services and what are their advantages?
@@ -88,13 +88,13 @@ Those who don't ask for a passport or other substantial proof of identity tend t
 
 No, it is not mandatory. Users have the option to choose between [deSEC](https://desec.io/), [CloudFlare](https://www.cloudflare.com/), and [DigitalOcean](https://www.digitalocean.com/). We recommend choosing [deSEC](https://desec.io/), as it is a privacy-oriented service.
 
-**Why do we allow the use of CloudFlare?** The service is reliable and free. It likely collects data; otherwise, it's difficult to explain why they would proxy other people's traffic for free. **In our case, we use it only as a DNS server and do not proxy anything.** In the future, we will replace it with our own DNS once we resolve the reliability issues.
+**Why do we allow the use of CloudFlare?** The service is reliable and free. It likely collects data; otherwise, it's difficult to explain why they would proxy other people's traffic for free. **In our case, we use it only as a DNS server and do not proxy anything.** In the future, we will replace it with DNS on the user's server, once we resolve the reliability issues.
 
 Currently, we are testing [Yggdrasil](https://yggdrasil-network.github.io/) + [Alfis](https://github.com/Revertron/Alfis).
 
-## Why SelfPrivacy use NixOS?
+## Why does SelfPrivacy use NixOS?
 
-SelfPrivacy uses NixOS as operating system for servers, which may seem like a strange choice, but let's explain main points why NixOS is better for SelfPrivacy use-case:
+SelfPrivacy uses NixOS as the operating system for servers, which may seem like a strange choice, but let's explain main points why NixOS is better for SelfPrivacy use-case:
 
 1. NixOS can be state-less (and it is in SelfPrivacy). NixOS can bootstrap itself from a NixOS configuration on every boot, so we can omit additional state and keep only /nix/store and data of your services.
 
@@ -112,6 +112,6 @@ On the deployed server, the following components are responsible for sending, re
 
 You can read more about using email on the [service page](https://selfprivacy.org/docs/services/email/).
 
-## Email sending not working
+## Sending Email dos not work
 
-The issue is described on the [service page]({{< relref "/docs/services/email/" >}}) under the last heading.
+The issue is described on the [service page]({{< relref "/docs/services/email/#sending-email-does-not-work" >}}).
