@@ -57,7 +57,7 @@ Unfortunately, no. But it is one of the features we plan to introduce in future 
 
 No, we do not make money from users. We have no agreements with ISPs, nor do we use advertising or analytics in the app.
 
-## Where we get the money from?
+## Where do we get the money from?
 
 We are a non-profit project and do not make money from our users. Our main sponsor is the European fund [NLnet](https://nlnet.nl). Here is [our project page on the fund's website](https://nlnet.nl/project/SelfPrivacy/).
 
