@@ -88,7 +88,7 @@ Those who don't ask for a passport or other substantial proof of identity tend t
 
 No, it is not mandatory. Users have the option to choose between [deSEC](https://desec.io/), [CloudFlare](https://www.cloudflare.com/), and [DigitalOcean](https://www.digitalocean.com/). We recommend choosing [deSEC](https://desec.io/), as it is a privacy-oriented service.
 
-**Why do we allow the use of CloudFlare?** The service is reliable and free. It likely collects data; otherwise, it's difficult to explain why they would proxy other people's traffic for free. **In our case, we use it only as a DNS server and do not proxy anything.** In the future, we will replace it with DNS on the user's server, once we resolve the reliability issues.
+**Why do we allow the use of CloudFlare?** The service is reliable and free. It likely collects data; otherwise, it's difficult to explain why they would proxy other people's traffic for free. **In our case, we use it only as a DNS server and do not proxy anything.** In the future, we may replace it with DNS on the user's server if reliability issues are resolved.
 
 Currently, we are testing [Yggdrasil](https://yggdrasil-network.github.io/) + [Alfis](https://github.com/Revertron/Alfis).
 
