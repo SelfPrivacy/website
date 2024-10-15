@@ -87,4 +87,4 @@ Sending email may be blocked by your provider.
 
 Hetzner [responds](https://docs.hetzner.com/cloud/servers/faq/#why-can-i-not-send-any-mails-from-my-server) that they do indeed block the email for new accounts. After one month of server operation and the first successful payment, Hetzner asks to contact support to clarify the reasons for using email. You may mention that you plan to use email to communicate with users of your services.
 
-With DigitalOcean, such a problem has not been observed, but if you have encountered this, try to get in touch with the hosting support.
+With DigitalOcean, you can't send emails at all. They would tell you to use a third-party service like [SendGrid](https://sendgrid.com/) as a relay. You can track the status of relay support in SelfPrivacy in the [issue](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-nixos-config/issues/100).
