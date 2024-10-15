@@ -44,20 +44,6 @@ h5.taxonomy-title {
         }
     }
 }
-
-.tab-content {
-    .tab-pane {
-        border: 1px solid color-mix(in srgb, $gray 20%, transparent) !important;
-        border-radius: 0px .25rem .25rem .25rem;
-        max-width: 100% !important;
-    }
-    ul li, ol li {
-        margin-bottom: unset !important;
-    }
-    div {
-        transition: none;
-    }
-}
   
 .dropdown-menu {
     right: 0;
@@ -81,12 +67,17 @@ li:has(input[type="checkbox"]) {
 }
 
 .tab-content {
+    border: none !important;
+    border-radius: .5rem;
     .tab-pane {
-       border: none !important;
-       box-shadow: $shadow;
+        border-radius: .5rem;
+        max-width: 100% !important;
+    }
+    ul li, ol li {
+        margin-bottom: unset !important;
     }
     div {
-      transition: none;
+        transition: none;
     }
 }
 
