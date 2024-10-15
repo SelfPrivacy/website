@@ -31,14 +31,6 @@ footer .badge {
   background-color: white !important;
 }
 
-::-moz-selection { /* Code for Firefox */
-  background: color-mix(in srgb, currentColor 20%, transparent);
-}
-
-::selection {
-  background: color-mix(in srgb, currentColor 20%, transparent);
-}
-
 #sp-logo-text {
   fill: $gray
 }
