@@ -2,7 +2,7 @@
 {{ with .Parent -}}
   {{ $isSingle = .IsHome -}}
 {{ end -}}
-<nav aria-label="breadcrumb" class="td-breadcrumbs
+<nav aria-label="breadcrumb" class="td-breadcrumbs w-100
     {{- if $isSingle }} d-none {{- end }}">
   <ol class="breadcrumb">
     {{- template "breadcrumbnav" (dict "p1" . "p2" .) }}
