@@ -9,7 +9,7 @@ body {
   background-color: $bg-color;
 }
 
-main a, .btn-link {
+main a, .btn-link, .breadcrumb-item a {
   color: $link;
   display: inline-block;
   padding: .01rem .2rem;
@@ -53,6 +53,10 @@ footer .badge {
 
 .sp-feature-title {
   font-weight: 600;
+}
+
+footer {
+  @include padding(3rem);
 }
 
 .sp-footer {
