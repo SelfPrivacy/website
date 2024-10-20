@@ -38,8 +38,11 @@
 
     svg {
       display: inline-block;
-      margin: 0 2rem;
       height: 30px;
+    }
+    
+    span.navbar-brand__logo.navbar-logo {
+      @include margin-left(4rem);
     }
   }
 
