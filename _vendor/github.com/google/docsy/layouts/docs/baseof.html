@@ -15,7 +15,7 @@
           <div class="d-flex flex-column flex-md-row flex-grow-1">
             <main class="docs" role="main">
               {{ partial "version-banner.html" . }}
-              <div class="d-none d-md-flex flex-row justify-content-between align-items-center mb-3">
+              <div class="d-none d-md-flex flex-row align-items-center mb-3">
                 {{ if not .Site.Params.ui.breadcrumb_disable }}{{ partial "breadcrumb.html" . }}{{ end }}
                 {{ partial "navbar-lang-selector.html" . -}}
               </div>

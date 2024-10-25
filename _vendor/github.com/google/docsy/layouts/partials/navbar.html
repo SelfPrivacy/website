@@ -6,7 +6,7 @@
 
 <nav class="td-navbar navbar js-navbar-scroll
             {{- if $cover }} td-navbar-cover {{- end }}">
-<div class="container-fluid flex-column flex-md-row">
+<div class="container-fluid flex-column flex-sm-row">
   <a class="navbar-brand" href="{{ .Site.Home.RelPermalink }}">
     {{- /**/ -}}
     <span class="navbar-brand__logo navbar-logo">
@@ -19,7 +19,7 @@
     {{- /**/ -}}
   </a>
   <div class="td-navbar-nav-scroll ms-md-auto d-block" id="main_navbar">
-    <ul class="navbar-nav">
+    <ul class="navbar-nav flex-column flex-sm-row">
       {{ $p := . -}}
       {{ range site.Menus.main -}}
       <li class="nav-item">

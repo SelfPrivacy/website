@@ -279,10 +279,10 @@ button[data-bs-slide="prev"] {
 h1 {
   @include font-size(3rem);
   line-height: 1.4;
+}
 
-  .btn {
-    @include font-size(.5em);
-  }
+.btn {
+  @include font-size(.5em);
 }
 
 .sp-screenshots-container {
