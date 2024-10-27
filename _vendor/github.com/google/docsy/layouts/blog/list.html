@@ -26,7 +26,6 @@
             {{ end }}
           <p class="w-75">{{ .Plain | safeHTML | truncate 250 }}</p>
           </header>
-          <p class="pt-0"><a href="{{ .RelPermalink }}" aria-label="{{ T "ui_read_more"}} - {{ .LinkTitle }}">{{ T "ui_read_more"}}</a></p>
         </div>
       </li>
       {{ end -}}
