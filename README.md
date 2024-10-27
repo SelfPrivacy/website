@@ -61,6 +61,11 @@ In the text use `imgproc` shortcode with explicit width and height:
 {{< imgproc filename Fill "1001x808" />}}
 ```
 
+### To add a cover image to the blog post
+1. Create a new folder
+1. Create a file called `index.md`(not `_index.md`!) in that folder
+1. Put your image in that folder
+
 ### To change layout
 Go to the `_vendor/github.com/google/docsy/layouts` and change files there. Do not copy files to the project's `layouts/` folder, it was used before the theme was vendored and will be removed later.
 
