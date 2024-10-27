@@ -6,8 +6,6 @@ description: >
    Service configuration and monitoring
 ---
 
-![Release banner showcasing new UI](/images/releases/0.12.0-banner.png)
-
 {{% alert color="info" %}}
 This release is made possible with the support of [NLnet foundation](https://nlnet.nl/project/SelfPrivacy/)
 {{% /alert %}}

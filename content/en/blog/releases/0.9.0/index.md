@@ -6,9 +6,6 @@ description: >
   Backups, DeSEC DNS and more!
 ---
 
-![Release banner showcasing new UI](/images/releases/0.9.0-banner.png)
-
-
 {{% alert color="info" %}}
 This release is made possible with the support of [NlNet foundation](https://nlnet.nl/project/SelfPrivacy/)
 {{% /alert %}}

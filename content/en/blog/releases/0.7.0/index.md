@@ -6,8 +6,6 @@ description: >
   Monitor disk space usage, move services between volumes, expand server capacity, and more.
 ---
 
-![Release banner showcasing new UI](/images/releases/0.7.0-banner.png)
-
 ## Changes:
 
 - **Monitor disk space usage, move services between volumes, expand server capacity.**

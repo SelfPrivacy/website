@@ -7,9 +7,6 @@ description: >
   Digital Ocean support, new setup UI, and more!
 ---
 
-![Release banner showcasing new UI](/images/releases/0.8.0-banner.png)
-
-
 ## Changes
 ### Server setup:
 - Added support for Digital Ocean as server provider
