@@ -170,6 +170,12 @@ li:has(input[type="checkbox"]) {
     background-color: $primary;
 }
 
-.td-default main > section:first-of-type {
-    padding-top: 5rem !important;
+.td-content {
+    li > p {
+        margin: 0 !important;
+    }
+
+&:not(li) > ul > li {
+    margin-bottom: .5rem !important;
+    }
 }
