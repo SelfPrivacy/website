@@ -2,6 +2,7 @@
 title: "The European Union must keep funding free software"
 linkTitle: "Open letter to the european union"
 date: 2024-07-24
+weight: 1
 description: >
   This is open letter urging the European Commission to continue funding the NGI programmes that support free software in Europe, emphasizing their importance for technological sovereignty and innovation.
 ---
