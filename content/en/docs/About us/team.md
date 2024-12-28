@@ -1,6 +1,6 @@
 ---
 title: "Team"
-date: 2017-01-05T
+date: 2017-01-05
 weight: 1
 description: >
   Our team, contributors and like-minded people

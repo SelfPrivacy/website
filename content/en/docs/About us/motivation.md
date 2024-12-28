@@ -1,6 +1,6 @@
 ---
 title: "Motivation"
-date: 2017-01-05T
+date: 2017-01-05
 weight: 2
 description: >
   Why we do it and what we want to achieve
