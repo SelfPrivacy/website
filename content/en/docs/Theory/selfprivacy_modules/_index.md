@@ -209,7 +209,7 @@ in
         type = "string";
         weight = 2;
       };
-    };
+    };themes
     defaultTheme = (lib.mkOption {
       default = "auto";
       type = lib.types.enum [
@@ -221,7 +221,11 @@ in
     }) // {
       meta = {
         type = "enum";
-        options = themes;
+        options = [
+          "auto"
+          "light"
+          "dark"
+        ];
         weight = 3;
       };
     };
