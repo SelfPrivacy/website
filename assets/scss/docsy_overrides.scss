@@ -69,15 +69,13 @@ li:has(input[type="checkbox"]) {
 .tab-content {
     border: none !important;
     border-radius: .5rem;
+    background-color: white;
     .tab-pane {
         border-radius: .5rem;
         max-width: 100% !important;
     }
     ul li, ol li {
         margin-bottom: unset !important;
-    }
-    div {
-        transition: none;
     }
 }
 
