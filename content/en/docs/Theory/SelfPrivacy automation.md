@@ -35,7 +35,7 @@ All you have to do is pay for the domain once a year at your registrar. Don't fo
 
 __*Full automation*__
 
-Security of communication with your server is ensured by TLS ≥ v.1.2, like in banks. For this purpose SelfPrivacy uses a certificate from Let's Ecncypt, the world's most popular provider trusted by millions of web portals.
+Security of communication with your server is ensured by TLS ≥ v.1.2, like in banks. For this purpose SelfPrivacy uses a certificate from Let's Encrypt, the world's most popular provider trusted by millions of web portals.
 
 ## Updating the operating system on your server
 
