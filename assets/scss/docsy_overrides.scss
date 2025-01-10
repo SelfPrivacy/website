@@ -23,7 +23,7 @@ h5.taxonomy-title {
 
 .td-sidebar-nav a.active {
     font-weight: 600 !important;
-    background-color: white;
+    background-color: $white;
     cursor: default;
     pointer-events: none;
     text-decoration: none;
@@ -69,7 +69,7 @@ li:has(input[type="checkbox"]) {
 .tab-content {
     border: none !important;
     border-radius: .5rem;
-    background-color: white;
+    background-color: $white;
     .tab-pane {
         border-radius: .5rem;
         max-width: 100% !important;
@@ -101,7 +101,7 @@ li:has(input[type="checkbox"]) {
 }
 
 .tab-body {
-    background-color: white;
+    background-color: $white;
     border: none !important;
     position: relative;
     z-index: 1;
