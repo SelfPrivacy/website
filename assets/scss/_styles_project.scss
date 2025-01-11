@@ -281,10 +281,6 @@ h1 {
   line-height: 1.4;
 }
 
-.btn {
-  @include font-size(.5em);
-}
-
 .sp-screenshots-container {
   @include rfs(32rem, width);
   @include media-breakpoint-down(md) {
