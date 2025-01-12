@@ -266,12 +266,7 @@ button[data-bs-slide="prev"] {
 }
 
 .sp-docs-header {
-  background-color: $white;
-  padding-top: 8rem;
-  @include padding-right(2rem);
-  @include padding-left(2rem);
-  @include padding-bottom(1rem);
-
+  padding-top: 2rem;
   margin-bottom: 3rem;
   border-radius: 4px;
 }
@@ -279,6 +274,7 @@ button[data-bs-slide="prev"] {
 h1 {
   @include font-size(3rem);
   line-height: 1.4;
+  margin-bottom: 2rem;
 }
 
 .sp-screenshots-container {
