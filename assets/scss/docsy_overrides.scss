@@ -67,6 +67,7 @@ li:has(input[type="checkbox"]) {
 }
 
 .tab-content {
+    max-width: 80%;
     border: none !important;
     border-radius: .5rem;
     background-color: $white;
@@ -124,4 +125,27 @@ li:has(input[type="checkbox"]) {
     @include media-breakpoint-down(md) {
         width: 100%;
     }
+}
+
+.td-toc {
+    position: fixed;
+    right: 4.3rem;
+    top: 6rem;
+    text-align: left;
+    width: 20rem;
+    max-width: 20rem;
+    #TableOfContents > ul > li {
+        list-style: none;
+        margin-bottom: .5rem;
+    }
+}
+
+.navbar-nav {
+    position: fixed;
+    top: 3rem;
+    right: 3rem;
+}
+
+.td-navbar {
+    z-index: 1;
 }
