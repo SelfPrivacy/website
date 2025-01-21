@@ -44,6 +44,10 @@ h5.taxonomy-title {
         }
     }
 }
+
+.td-sidebar {
+    min-width: 18rem;
+}
   
 .dropdown-menu {
     right: 0;
@@ -67,7 +71,6 @@ li:has(input[type="checkbox"]) {
 }
 
 .tab-content {
-    max-width: 80%;
     border: none !important;
     border-radius: .5rem;
     background-color: $white;
@@ -148,4 +151,8 @@ li:has(input[type="checkbox"]) {
 
 .td-navbar {
     z-index: 1;
+}
+
+.td-content > * {
+    width: 60% !important;
 }
