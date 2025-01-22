@@ -27,10 +27,6 @@ header .btn, footer .btn {
   box-shadow: none;
 }
 
-footer .badge {
-  background-color: $white !important;
-}
-
 #sp-logo-text {
   fill: $gray
 }
@@ -57,7 +53,15 @@ footer .badge {
 
 footer {
   @include padding(3rem);
+
+  .badge {
+  background-color: $white !important;
+  }
+
+  background-color: $bg-color;
+  z-index: 9999;
 }
+
 
 .sp-footer {
   gap: 1rem;
