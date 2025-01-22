@@ -132,7 +132,7 @@ li:has(input[type="checkbox"]) {
 
 .td-toc {
     position: fixed;
-    right: 4.3rem;
+    right: 3.3rem;
     top: 6rem;
     text-align: left;
     width: 20rem;
@@ -140,6 +140,12 @@ li:has(input[type="checkbox"]) {
     #TableOfContents > ul > li {
         list-style: none;
         margin-bottom: .5rem;
+        margin-left: 0 !important;
+    }
+    @include media-breakpoint-down(xxl) {
+        position: inherit;
+        right: unset;
+        top: unset;
     }
 }
 

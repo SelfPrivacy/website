@@ -2,10 +2,6 @@
 // Left side navigation
 //
 .td-sidebar-nav {
-  @include media-breakpoint-up(md) {
-    max-width: 20vw;
-    min-width: 10vw;
-  }
 
   // Adjust height and padding when sidebar_search_disable is true, but only for
   // >= `lg` views, because on tablet (`md`) and mobile (<= `sm`), the search
