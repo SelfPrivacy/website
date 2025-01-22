@@ -171,3 +171,7 @@ li:has(input[type="checkbox"]) {
         width: 100%;
     }
 }
+
+.td-page-meta a:hover {
+    background-color: $primary;
+}
