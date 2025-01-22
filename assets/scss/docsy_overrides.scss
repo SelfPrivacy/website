@@ -99,7 +99,7 @@ li:has(input[type="checkbox"]) {
         text-decoration: none;
         cursor: default;
         pointer-events: none;
-        border-color: transparent transparent white transparent !important;
+        border-color: transparent transparent $white transparent !important;
     }
   }
 }
