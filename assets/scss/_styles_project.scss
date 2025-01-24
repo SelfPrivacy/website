@@ -210,37 +210,6 @@ footer {
   }
 }
 
-.lang-selector {
-  background-color: $white;
-  gap: 0 !important;
-  width: 8rem;
-  
-  @include media-breakpoint-down(md) {
-    width: 100%;
-  }
-
-  .btn {
-    color: $link;
-    font-weight: 400;
-    text-transform: uppercase;
-    padding: .5rem !important;
-    text-decoration: underline color-mix(in srgb, currentColor 20%, transparent);
-    &.active {
-      cursor: default;
-      pointer-events: none;
-      color: $gray;
-      font-weight: 600;
-      border: none;
-      text-decoration: none;
-    }
-    &:hover {
-      transition: background-color 0s ease;
-      text-decoration: none;
-      background-color: color-mix(in srgb, currentColor 10%, transparent);
-    }
-  }
-}
-
 .sp-download {
   gap: .5rem;
   & > * {
