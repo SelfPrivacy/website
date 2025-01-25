@@ -137,6 +137,7 @@ li:has(input[type="checkbox"]) {
     text-align: left;
     width: 20rem;
     max-width: 20rem;
+    padding-top: .3rem;
     #TableOfContents > ul > li {
         list-style: none;
         margin-bottom: .5rem;
@@ -153,13 +154,8 @@ li:has(input[type="checkbox"]) {
     z-index: 1;
 }
 
-.td-content > * {
-    @include media-breakpoint-up(xl) {
-        width: 60% !important;
-    }
-}
-
-.docs.td-main {
+.docs {
+    padding-top: .6rem;
     width: 100vw;
     div {
         width: 100%;
@@ -171,11 +167,17 @@ li:has(input[type="checkbox"]) {
 }
 
 .td-content {
+    & > * {
+        @include media-breakpoint-up(xl) {
+            width: 60% !important;
+        }
+    }
+
     li > p {
         margin: 0 !important;
     }
 
-&:not(li) > ul > li {
-    margin-bottom: .5rem !important;
+    &:not(li) > ul > li {
+        margin-bottom: .5rem !important;
     }
 }
