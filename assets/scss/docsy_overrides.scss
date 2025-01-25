@@ -169,3 +169,7 @@ li:has(input[type="checkbox"]) {
 .td-page-meta a:hover {
     background-color: $primary;
 }
+
+.td-default main > section:first-of-type {
+    padding-top: 5rem !important;
+}
