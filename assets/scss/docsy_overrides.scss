@@ -137,7 +137,6 @@ li:has(input[type="checkbox"]) {
     text-align: left;
     width: 20rem;
     max-width: 20rem;
-    padding-top: .3rem;
     #TableOfContents > ul > li {
         list-style: none;
         margin-bottom: .5rem;
@@ -176,7 +175,6 @@ li:has(input[type="checkbox"]) {
     li > p {
         margin: 0 !important;
     }
-
     &:not(li) > ul > li {
         margin-bottom: .5rem !important;
     }
