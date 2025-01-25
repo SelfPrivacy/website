@@ -247,6 +247,7 @@ button[data-bs-slide="prev"] {
   max-width: 80%;
   .lead {
     color: $gray;
+    max-width: 35rem !important;
   }
 }
 
