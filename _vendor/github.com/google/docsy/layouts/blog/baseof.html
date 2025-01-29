@@ -15,11 +15,6 @@
           </aside>
           <div class="d-flex flex-column flex-md-row flex-grow-1">
             <main class="docs" role="main">
-              {{ with .CurrentSection.OutputFormats.Get "rss" -}}
-              <a class="td-rss-button" title="RSS" href="{{ .RelPermalink | safeURL }}" target="_blank" rel="noopener">
-                <i class="fa-solid fa-rss" aria-hidden="true"></i>
-              </a>
-              {{ end -}}
               {{ block "main" . }}{{ end }}
             </main>
           </div>

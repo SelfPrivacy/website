@@ -7,6 +7,13 @@
             <li><a href="{{ ref . "/docs/services/" }}" class="nav-link">{{ T "footer_available_services"}}</a></li>
             <li><a href="{{ ref . "/docs/" }}" class="nav-link">{{ T "footer_user_guide" }}</a></li>
             <li><a href="{{ ref . "/blog/" }}" class="nav-link">{{ T "footer_blog" }}</a></li>
+            <li>
+              {{ with .CurrentSection.OutputFormats.Get "rss" -}}
+                <a class="nav-link" title="RSS" href="{{ .RelPermalink | safeURL }}" target="_blank" rel="noopener">
+                  <i class="fa-solid fa-rss" aria-hidden="true"></i> RSS blog updates
+                </a>
+              {{ end -}}
+            </li>
             <li><a href="https://forum.selfprivacy.org" class="nav-link" rel="noopener noreferrer" target="_blank">{{ T "footer_forum" }}</a></li>
             <li><a rel="me" href="https://fedi.selfprivacy.org/@selfprivacy" class="nav-link" rel="noopener noreferrer" target="_blank">{{ T "footer_fediverse_account" }}</a></li>
             <li><a href="{{ ref . "/privacy-policy/" }}" class="nav-link">{{ T "footer_privacy_policy" }}</a></li>
