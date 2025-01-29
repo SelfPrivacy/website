@@ -164,21 +164,33 @@ li:has(input[type="checkbox"]) {
     }
 }
 
+main.docs {
+    @include media-breakpoint-up(xl) {
+        margin-right: 20rem;
+        padding-right: 4rem;
+    }
+}
+
 .td-page-meta a:hover {
     background-color: $primary;
 }
 
 .td-content {
-    & > * {
-        @include media-breakpoint-up(xl) {
-            width: 60% !important;
-        }
-    }
+    display: flex;
+    flex-direction: column;
 
     li > p {
         margin: 0 !important;
     }
     &:not(li) > ul > li {
         margin-bottom: .5rem !important;
+    }
+
+    .highlight pre {
+        max-width: 100ch;
+    }
+
+    li > .highlight pre {
+        max-width: 80ch;
     }
 }
