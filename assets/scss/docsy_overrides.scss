@@ -137,11 +137,14 @@ li:has(input[type="checkbox"]) {
     text-align: left;
     width: 20rem;
     max-width: 20rem;
-    #TableOfContents > ul > li {
-        list-style: none;
-        margin-bottom: .5rem;
-        margin-left: 0 !important;
+    #TableOfContents > ul {
+        border-left: 3px solid $primary;
+        li {
+            list-style: none;
+            margin-bottom: .5rem;
+        }
     }
+
     @include media-breakpoint-down(xxl) {
         position: inherit;
         right: unset;
