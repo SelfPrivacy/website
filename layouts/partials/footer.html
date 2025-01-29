@@ -10,7 +10,7 @@
             <li>
               {{ with .CurrentSection.OutputFormats.Get "rss" -}}
                 <a class="nav-link" title="RSS" href="{{ .RelPermalink | safeURL }}" target="_blank" rel="noopener">
-                  <i class="fa-solid fa-rss" aria-hidden="true"></i> RSS blog updates
+                  <i class="fa-solid fa-rss" aria-hidden="true"></i> {{ T "footer_rss" }}
                 </a>
               {{ end -}}
             </li>

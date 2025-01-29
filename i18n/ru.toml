@@ -10,6 +10,9 @@ other = "Пользовательская документация"
 [footer_blog]
 other = "Блог"
 
+[footer_rss]
+other = "RSS подписка на блог"
+
 [footer_get_help]
 other = "Получить помощь"
 

@@ -43,6 +43,9 @@ other = "Fediverse account"
 [footer_forum]
 other = "Community forum"
 
+[footer_rss]
+other = "RSS blog updates"
+
 [footer_telegram_contributor_chat]
 other = "Telegram contributor chat"
 
