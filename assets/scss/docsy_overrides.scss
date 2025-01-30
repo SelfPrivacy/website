@@ -161,12 +161,13 @@ li:has(input[type="checkbox"]) {
     width: 100vw;
     div {
         width: 100%;
+        gap: 0 !important;
     }
 }
 
 main.docs {
     @include media-breakpoint-up(xl) {
-        margin-right: 25%;
+        margin-right: 35%;
         padding: 0 0 0 10%;
     }
     @include media-breakpoint-between(md, xl) {
@@ -183,11 +184,12 @@ main.docs {
     flex-direction: column;
     overflow: hidden;
 
-    li > p {
+    ul > li > p {
         margin: 0 !important;
     }
+
     &:not(li) > ul > li {
-        margin-bottom: .5rem !important;
+        margin-bottom: 1rem !important;
     }
 
     .highlight {
