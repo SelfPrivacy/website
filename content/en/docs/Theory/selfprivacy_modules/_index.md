@@ -4,7 +4,7 @@ linkTitle: "SelfPrivacy modules"
 weight: 6
 date: 2022-01-09
 description: >
-  The building blocks of SelfPrivacy.
+  The building blocks of SelfPrivacy
 markup:
   tableOfContents:
     startLevel: 2
