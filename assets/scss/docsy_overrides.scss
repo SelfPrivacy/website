@@ -167,7 +167,7 @@ li:has(input[type="checkbox"]) {
 main.docs {
     @include media-breakpoint-up(xl) {
         margin-right: 20rem;
-        padding-right: 4rem;
+        padding: 0 6rem;
     }
 }
 
@@ -186,11 +186,18 @@ main.docs {
         margin-bottom: .5rem !important;
     }
 
-    .highlight pre {
-        max-width: 100ch;
+    .highlight {
+        margin-bottom: 2rem;
+        pre {
+            max-width: 100ch;
+        }
     }
 
-    li > .highlight pre {
+    li > .highlight  {
         max-width: 80ch;
+    }
+
+    .tab-content .tab-pane .highlight {
+        max-width: 40rem;
     }
 }
