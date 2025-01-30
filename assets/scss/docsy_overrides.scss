@@ -181,6 +181,7 @@ main.docs {
 .td-content {
     display: flex;
     flex-direction: column;
+    overflow: hidden;
 
     li > p {
         margin: 0 !important;
