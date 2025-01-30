@@ -6,7 +6,7 @@ description: >
   Our team, contributors and like-minded people
 ---
 
-# About us
+## About us
 
 International team of independent professionals:
 
