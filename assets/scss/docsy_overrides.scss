@@ -165,16 +165,6 @@ li:has(input[type="checkbox"]) {
     }
 }
 
-main.docs {
-    @include media-breakpoint-up(xl) {
-        margin-right: 35%;
-        padding: 0 0 0 10%;
-    }
-    @include media-breakpoint-between(md, xl) {
-        max-width: 50%;
-    }
-}
-
 .td-page-meta a:hover {
     background-color: $primary;
 }
