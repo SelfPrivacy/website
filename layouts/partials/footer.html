@@ -1,6 +1,21 @@
 {{ $links := .Site.Params.links }}
-<footer class="pb-5 d-flex flex-column">
-      <div class="d-flex flex-row align-content-stretch flex-wrap sp-footer">
+<footer class="sp-footer">
+      <div class="flex-grow-1 flex-md-grow-3">
+        <h2>{{ T "footer_download" }}</h2>
+        <h3>{{ T "footer_download_phone" }}</h3>
+        <ul class="list-unstyled">
+          <li><a href="https://f-droid.org/en/packages/pro.kherel.selfprivacy/" class="nav-link" rel="noopener noreferrer" target="_blank"><span class="platform-icon"><i class="fa-brands fa-android"></i></span> {{ T "footer_download_fdroid" }}</a></li>
+          <li><a href="https://play.google.com/store/apps/details?id=org.selfprivacy.app" class="nav-link" rel="noopener noreferrer" target="_blank"><span class="platform-icon"><i class="fa-solid fa-play"></i></span> {{ T "footer_download_google_play" }}</a></li>
+          <li><a href="https://git.selfprivacy.org/kherel/selfprivacy.org.app/releases/latest" class="nav-link" rel="noopener noreferrer" target="_blank"><span class="platform-icon"><i class="fa-solid fa-file"></i></span> {{ T "footer_download_apk" }}</a></li>
+          <li class="nav-link disabled" rel="noopener noreferrer" target="_blank"><span class="platform-icon"><i class="fa-brands fa-apple"></i></span> {{ T "footer_download_ios" }} <span class="badge text-bg-primary">coming soon</span></li>
+        </ul>
+        <h3>{{ T "footer_download_desktop" }}</h3>
+        <ul class="list-unstyled">
+          <li><a href="https://git.selfprivacy.org/kherel/selfprivacy.org.app/releases/latest" class="nav-link" rel="noopener noreferrer" target="_blank"><span class="platform-icon"><i class="fa-brands fa-linux"></i></span> {{ T "footer_download_linux" }}</a></li>
+          <li><a href="https://git.selfprivacy.org/kherel/selfprivacy.org.app/releases/latest" class="nav-link" rel="noopener noreferrer" target="_blank"><span class="platform-icon"><i class="fa-brands fa-windows"></i></span> {{ T "footer_download_windows" }}</a></li>
+          <li class="nav-link disabled" rel="noopener noreferrer" target="_blank"><span class="platform-icon"><i class="fa-brands fa-apple"></i></span> {{ T "footer_download_macos" }} <span class="badge text-bg-primary">coming soon</span></li>
+        </ul>
+        </div>
         <div class="flex-grow-1 flex-md-grow-1">
           <h2>{{ T "footer_learn_more" }}</h2>
           <ul class="list-unstyled">
@@ -45,20 +60,4 @@
               <li><a href="https://https://liberapay.com/SelfPrivacy.org/" class="nav-link" rel="noopener noreferrer" target="_blank">{{ T "footer_donate" }}</a></li>
             </ul>
         </div>
-        <div class="flex-grow-1 flex-md-grow-3">
-          <h2>{{ T "footer_download" }}</h2>
-          <h3>{{ T "footer_download_phone" }}</h3>
-          <ul class="list-unstyled">
-            <li><a href="https://f-droid.org/en/packages/pro.kherel.selfprivacy/" class="nav-link" rel="noopener noreferrer" target="_blank"><span class="platform-icon"><i class="fa-brands fa-android"></i></span> {{ T "footer_download_fdroid" }}</a></li>
-            <li><a href="https://play.google.com/store/apps/details?id=org.selfprivacy.app" class="nav-link" rel="noopener noreferrer" target="_blank"><span class="platform-icon"><i class="fa-solid fa-play"></i></span> {{ T "footer_download_google_play" }}</a></li>
-            <li><a href="https://git.selfprivacy.org/kherel/selfprivacy.org.app/releases/latest" class="nav-link" rel="noopener noreferrer" target="_blank"><span class="platform-icon"><i class="fa-solid fa-file"></i></span> {{ T "footer_download_apk" }}</a></li>
-            <li class="nav-link disabled" rel="noopener noreferrer" target="_blank"><span class="platform-icon"><i class="fa-brands fa-apple"></i></span> {{ T "footer_download_ios" }} <span class="badge text-bg-primary">coming soon</span></li>
-          </ul>
-          <h3>{{ T "footer_download_desktop" }}</h3>
-          <ul class="list-unstyled">
-            <li><a href="https://git.selfprivacy.org/kherel/selfprivacy.org.app/releases/latest" class="nav-link" rel="noopener noreferrer" target="_blank"><span class="platform-icon"><i class="fa-brands fa-linux"></i></span> {{ T "footer_download_linux" }}</a></li>
-            <li><a href="https://git.selfprivacy.org/kherel/selfprivacy.org.app/releases/latest" class="nav-link" rel="noopener noreferrer" target="_blank"><span class="platform-icon"><i class="fa-brands fa-windows"></i></span> {{ T "footer_download_windows" }}</a></li>
-            <li class="nav-link disabled" rel="noopener noreferrer" target="_blank"><span class="platform-icon"><i class="fa-brands fa-apple"></i></span> {{ T "footer_download_macos" }} <span class="badge text-bg-primary">coming soon</span></li>
-          </ul>
-      </div>
     </footer>
