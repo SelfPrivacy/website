@@ -52,7 +52,8 @@ header .btn, footer .btn {
 }
 
 footer {
-  @include padding(3rem);
+  display: grid;
+  grid-template-columns: 10fr 30fr 12fr;
 
   .badge {
   background-color: $white !important;
@@ -266,4 +267,34 @@ h1 {
 
 .sp-breadcrumb {
   height: 1rem;
+}
+
+.docs.td-main {
+  display: grid;
+  grid-template-columns: 10fr 25fr 12fr;
+  grid-template-areas: "sidebar content toc";
+  gap: 4rem;
+}
+
+.td-sidebar {
+  grid-area: sidebar;
+}
+
+nav.navbar {
+  display: grid;
+  grid-template-columns: 10fr 25fr 12fr;
+  grid-template-areas: "logo nav ...";
+  gap: 4rem;
+  padding: unset;
+}
+
+.navbar-brand {
+  grid-area: logo;
+  background-color: $dark;
+  margin-right: unset;
+  padding: 3rem;
+}
+
+.td-navbar-nav-scroll {
+  grid-area: nav;
 }
