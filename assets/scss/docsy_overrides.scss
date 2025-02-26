@@ -24,6 +24,7 @@ h5.taxonomy-title {
 .td-sidebar-nav a.active {
     font-weight: 600 !important;
     background-color: $primary;
+    color: $dark;
     cursor: default;
     pointer-events: none;
     text-decoration: none;
@@ -32,7 +33,6 @@ h5.taxonomy-title {
 .td-sidebar-link {
     &.td-sidebar-link__section, &.td-sidebar-link__page {
         text-decoration: underline color-mix(in srgb, currentColor 20%, transparent);
-        border-radius: .3rem;
         padding: .3rem .8rem !important;
         margin: .1rem 0 !important;
         transition: background-color .5s ease;
@@ -45,8 +45,9 @@ h5.taxonomy-title {
     }
 }
 
-.td-sidebar {
-    min-width: 18rem;
+aside.td-sidebar {
+    background-color: $dark;
+    color: $bg-color;
 }
   
 .dropdown-menu {
@@ -196,4 +197,22 @@ li:has(input[type="checkbox"]) {
     .tab-content .tab-pane .highlight {
         max-width: 40rem;
     }
+}
+
+.docs.td-main {
+    flex-grow: unset;
+    padding: unset;
+}
+
+.td-navbar {
+    margin: unset;
+    min-height: unset;
+}
+
+.td-sidebar-nav__section-title a {
+    color: whitesmoke;
+}
+
+.td-sidebar-link.td-sidebar-link__section, .td-sidebar-link.td-sidebar-link__page {
+    padding: .3rem 3rem !important;
 }
