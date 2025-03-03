@@ -4,7 +4,7 @@ linkTitle: "Changing DNS provider to deSEC"
 weight: 2
 date: 2023-10-21
 description: >
-    For those who want to change their DNS provider after server installation.
+    For those who want to change their DNS provider after server installation
 ---
 
 

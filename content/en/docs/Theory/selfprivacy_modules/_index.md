@@ -4,7 +4,7 @@ linkTitle: "SelfPrivacy modules"
 weight: 6
 date: 2022-01-09
 description: >
-  The building blocks of SelfPrivacy.
+  The building blocks of SelfPrivacy
 markup:
   tableOfContents:
     startLevel: 2
@@ -209,7 +209,7 @@ in
         type = "string";
         weight = 2;
       };
-    };themes
+    };
     defaultTheme = (lib.mkOption {
       default = "auto";
       type = lib.types.enum [
@@ -622,7 +622,7 @@ Integer, required. Set it to `1`. We will increment it in case we make backwards
 
 #### id
 
-**String, required.**
+**String, required**
 
 An ID of your module. Generally, it is the same as the name of the service your module provides.
 
@@ -630,7 +630,7 @@ Alphanumeric (`A-Za-z0-9`) symbols and hyphens (`-`) are allowed. Your systemd s
 
 #### name
 
-**String, required.**
+**String, required**
 
 A display name of your module. Generally, it is a display name of the service your module provides.
 
@@ -638,7 +638,7 @@ It will be shown to the user in the app.
 
 #### description
 
-**String, required.**
+**String, required**
 
 A description of your module. Generally, it is a description of the service your module provides.
 
@@ -646,7 +646,7 @@ It will be shown to the user in the app.
 
 #### svgIcon
 
-**String, required.**
+**String, required**
 
 An icon of your module. Generally, it is an icon of the service your module provides.
 
@@ -660,7 +660,7 @@ Place an icon into the `icon.svg` file. It has the following requirements:
 
 #### showUrl
 
-**Bool, optional. Implied to be true by default.**
+**Bool, optional. Implied to be true by default**
 
 If **true**, the app will show an "open in browser" button in the interface.
 
@@ -668,7 +668,7 @@ Usually turned off for the services that don't provide a web interface.
 
 #### primarySubdomain
 
-**String, optional.**
+**String, optional**
 
 By default, API looks at the `subdomain` option to determine service's URL. If your service has multiple subdomain, you can set which subdomain option should be used during URL generation.
 
@@ -700,7 +700,7 @@ If **false**, backups feature will be disabled for this module.
 
 #### backupDescription
 
-**String, optional. Implied to be "No backup description found!" by default.**
+**String, optional. Implied to be "No backup description found!" by default**
 
 If you set `canBeBackedUp` to `true`, you must define a brief description of what will be backed up. Here are some examples:
 
@@ -712,7 +712,7 @@ Keep it short, in a single sentence.
 
 #### systemdServices
 
-**A list of strings, required.**
+**A list of strings, required**
 
 Here you must define all sytsemd units that API must manage. Use full forms, such as `forgejo.service`, instead of `forgejo`.
 
@@ -751,19 +751,19 @@ systemdServices = [
 
 #### user
 
-**String, optional. Implied to be the same value as `id` by default.**
+**String, optional. Implied to be the same value as `id` by default**
 
 The unix user of the service provided by this module. Used to ensure ownership of data folders.
 
 #### group
 
-**String, optional. Implied to be the same value as `user` by default.**
+**String, optional. Implied to be the same value as `user` by default**
 
 The unix group of the service provided by this module. Used to ensure ownership of data folders.
 
 #### folders
 
-**List of strings, optional.**
+**List of strings, optional**
 
 A list of folders that have to be backed up and moved between volumes. Generally, you should gut here folders that you bind mount somewhere in `/var/lib`. It is implied that these folders are owned by `user` and `group` described above. If you need the folder to be owned by someone else, use `ownedFolders`.
 
@@ -788,7 +788,7 @@ folders = [
 
 #### ownedFolders
 
-**List of attrsets, optional.**
+**List of attrsets, optional**
 
 A list of folders that have to be backed up and moved between volumes, but require ownership other than defined in `user` and `group`.
 
