@@ -4,7 +4,7 @@ linkTitle: "Architecture"
 weight: 5
 date: 2022-01-09
 description: >
-  How the project is organized and how it works.
+  How the project is organized and how it works
 ---
 
 Yes, you could use kubernetes. But why when immutability is ensured by NixOS?
