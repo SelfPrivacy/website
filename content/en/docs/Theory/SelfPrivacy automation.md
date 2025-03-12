@@ -4,7 +4,7 @@ linkTitle: "How automation works"
 date: 2023-04-27
 weight: 2
 description: >
-    SelfPrivacy tries to automate all steps of the server setup and management so it does not take much time.
+    SelfPrivacy tries to automate all steps of the server setup and management so it does not take much time
 ---
 
 Self-hosted means "independent server hosting" or "hosting yourself". This is when IT people do not use popular services like Google, they install free (like freedom) alternatives on their own or rented servers (VPS). It turns out that you get the same service, but under your own control. Often, free analogues will be more functional, private and secure than free off-the-shelf options from big companies.
