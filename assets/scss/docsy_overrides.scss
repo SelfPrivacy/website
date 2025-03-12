@@ -130,17 +130,28 @@ li:has(input[type="checkbox"]) {
 }
 
 .td-toc {
-    right: 3.3rem;
-    top: 6rem;
+    position: sticky;
+    top: 0;
+    right: 0;
     text-align: left;
+    align-self: flex-start;
+    max-height: 100vh;
+    overflow-y: auto;
     #TableOfContents {
-        position: sticky;
-        align-self: start;
         ul {
-            border-left: 3px solid $primary;
+            border-left: 4px solid $primary;
             li {
-                list-style: none;
-                margin-bottom: .5rem;
+                list-style: none !important;
+                margin-left: unset;
+                width: fit-content;
+                margin-bottom: unset;
+                a {
+                    padding: .5rem 2rem;
+                    display: block;
+                    &:hover {
+                        background-color: $primary
+                    }
+                }
             }
         }
     }
@@ -159,10 +170,6 @@ li:has(input[type="checkbox"]) {
 .docs {
     padding-top: .6rem;
     width: 100vw;
-    div {
-        width: 100%;
-        gap: 0 !important;
-    }
 }
 
 .td-page-meta a:hover {
