@@ -1,7 +1,7 @@
 // for lower level sections generated from folders instead of files, this rule makes them all have the same font-weight
 .td-sidebar-nav .td-sidebar-link__page,
 ul.ul-2>.td-sidebar-nav__section-title a {
-    color: $gray !important;
+    color: white !important;
     font-weight: 400;
     &:hover {
         background-color: color-mix(in srgb, $primary 20%, transparent);
@@ -33,13 +33,11 @@ h5.taxonomy-title {
 .td-sidebar-link {
     &.td-sidebar-link__section, &.td-sidebar-link__page {
         text-decoration: underline color-mix(in srgb, currentColor 20%, transparent);
-        padding: .3rem .8rem !important;
-        margin: .1rem 0 !important;
         transition: background-color .5s ease;
 
         &:hover {
-            color: $dark;
-            background-color: color-mix(in srgb, $primary 50%, transparent);
+            color: $primary;
+            background-color: $gray;
             transition: background-color 0s ease;
         }
     }

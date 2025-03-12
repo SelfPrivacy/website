@@ -3,6 +3,7 @@
 html {
   max-width: 100%;
   overflow-x: hidden;
+  background-color: $gray;
 }
 
 body {
@@ -93,7 +94,9 @@ footer {
     }
 
     &:hover {
-      background-color: color-mix(in srgb, $primary 20%, transparent);
+      background-color: white;
+      color: $primary;
+      width: content-fit;
       transition: background-color 0s ease;
     }
     &.disabled {

@@ -59,7 +59,7 @@
     padding: .3rem 1rem !important;
     margin-top: unset !important;
     &:hover {
-      background-color: color-mix(in srgb, $primary 20%, transparent);
+      background-color: $primary;
       transition: background-color 0s ease;
     }
     &.nav-link.active {
