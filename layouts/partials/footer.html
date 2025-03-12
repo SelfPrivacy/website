@@ -1,6 +1,7 @@
 {{ $links := .Site.Params.links }}
 <footer class="sp-footer">
-      <div class="flex-grow-1 flex-md-grow-3">
+  <div>
+      <div class="sp-ft-dl">
         <h2>{{ T "footer_download" }}</h2>
         <h3>{{ T "footer_download_phone" }}</h3>
         <ul class="list-unstyled">
@@ -16,7 +17,7 @@
           <li class="nav-link disabled" rel="noopener noreferrer" target="_blank"><span class="platform-icon"><i class="fa-brands fa-apple"></i></span> {{ T "footer_download_macos" }} <span class="badge text-bg-primary">coming soon</span></li>
         </ul>
         </div>
-        <div class="flex-grow-1 flex-md-grow-1">
+        <div class="sp-ft-info">
           <h2>{{ T "footer_learn_more" }}</h2>
           <ul class="list-unstyled">
             <li><a href="{{ ref . "/docs/services/" }}" class="nav-link">{{ T "footer_available_services"}}</a></li>
@@ -39,7 +40,7 @@
             <li><a href="https://t.me/selfprivacy_chat" class="nav-link" rel="noopener noreferrer" target="_blank">{{ T "footer_telegram_chat" }}</a></li>
           </ul>
         </div>
-        <div class="flex-grow-1 flex-md-grow-2">
+        <div class="sp-ft-contribute">
           <h2>{{ T "footer_contribute" }}</h2>
           {{ $gh_repo := ($.Param "github_repo") -}}
           {{ $gh_project_repo := ($.Param "github_project_repo") -}}
@@ -60,4 +61,5 @@
               <li><a href="https://https://liberapay.com/SelfPrivacy.org/" class="nav-link" rel="noopener noreferrer" target="_blank">{{ T "footer_donate" }}</a></li>
             </ul>
         </div>
+      </div>
     </footer>

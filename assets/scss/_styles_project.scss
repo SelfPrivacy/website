@@ -14,7 +14,6 @@ main a, .btn-link, .breadcrumb-item a {
   color: $link;
   display: inline-block;
   padding: .01rem .2rem;
-  border-radius: .2rem;
   transition: background-color .3s ease;
   text-decoration-color: color-mix(in srgb, currentColor 20%, transparent);
   font-weight: 400;
@@ -52,38 +51,44 @@ header .btn, footer .btn {
   font-weight: 600;
 }
 
+// header and docs sidebar are in different blocks; to create a single vertical sidebar their widths should match
+$sidebar-w: 13fr;
+
 footer {
   display: grid;
-  grid-template-columns: 10fr 30fr 12fr;
+  grid-template-columns: $sidebar-w 37fr;
+  background-color: $primary;
+  z-index: 9999;
+
+  &>div {
+    grid-column: 2;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 2rem;
+  }
 
   .badge {
   background-color: $white !important;
   }
-
-  background-color: $bg-color;
-  z-index: 9999;
 }
 
-
 .sp-footer {
-  gap: 1rem;
-
   h2,
   h3,
   .nav-link {
-    padding: 0.3rem 1rem !important;
+    padding-left: 2rem !important;
   }
 
-  div {
-    margin-top: 1rem;
+  h2,
+  h3 {
+    color: white;
   }
+
 
   .nav-link {
     font-weight: 600;
     padding: 0.3rem 0;
     transition: background-color .3s ease;
-    margin: .1rem 0;
-    border-radius: .3rem;
 
     .platform-icon {
       width: 2rem;
@@ -229,9 +234,12 @@ footer {
 main.docs {
   width: 100%;
   min-width: 0;
+  padding-left: 2rem;
+
   @include media-breakpoint-down(lg) {
     margin-top: 0;
   }
+  
   top: 3rem;
   display: block;
   z-index: 9999;
