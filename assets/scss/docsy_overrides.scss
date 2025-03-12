@@ -170,9 +170,10 @@ li:has(input[type="checkbox"]) {
 }
 
 .td-content {
-    display: flex;
-    flex-direction: column;
-    overflow: hidden;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 37fr 13fr;
+    gap: 3rem !important;
 
     ul > li > p {
         margin: 0 !important;

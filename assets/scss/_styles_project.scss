@@ -274,9 +274,9 @@ h1 {
 
 .docs.td-main {
   display: grid;
-  grid-template-columns: 10fr 25fr 12fr;
-  grid-template-areas: "sidebar content toc";
-  gap: 4rem;
+  grid-template-columns: $sidebar-w 37fr;
+  grid-template-areas: "sidebar content";
+  gap: unset;
 }
 
 .td-sidebar {
@@ -285,10 +285,13 @@ h1 {
 
 nav.navbar {
   display: grid;
-  grid-template-columns: 10fr 25fr 12fr;
-  grid-template-areas: "logo nav ...";
-  gap: 4rem;
+  grid-template-columns: $sidebar-w 37fr;
+  grid-template-areas: "logo nav";
   padding: unset;
+}
+
+#main_navbar {
+  justify-self: end;
 }
 
 .navbar-brand {
