@@ -40,24 +40,62 @@ anchor = "smart"
 # Comment out the next line to disable GA tracking. Also disables the feature described in [params.ui.feedback].
 #id = "UA-00000000-0"
 
-# Language configuration
+# Main menu
 
-[languages]
-[languages.en]
-title = "SelfPrivacy"
-languageName ="English"
-# Weight used for sorting.
-weight = 1
-[languages.en.params]
-description = "SelfPrivacy app allows you to set up self-hosted services and manage them."
-[languages.ru]
-title = "SelfPrivacy"
-languageName ="Русский"
-contentDir = "content/ru"
-[languages.ru.params]
-description = "Приложение SelfPrivacy поможет настроить селфхост-сервисы и управлять ими"
+# Keep same main menu on each page:
+sectionPagesMenu = "main"
+
 time_format_default = "02.01.2006"
 time_format_blog = "02.01.2006"
+
+# Language configuration
+[languages]
+  [languages.en]
+    title = "SelfPrivacy"
+    languageName ="English"
+    [languages.en.params]
+      description = "SelfPrivacy app allows you to set up self-hosted services and manage them."
+      weight = 1 # Weight used for sorting.
+    [languages.en.menus]
+      [[languages.en.menus.main]]
+        name = "Documentation"
+        pageRef = "docs"
+        weight = 1
+      [[languages.en.menus.main]]
+        name = "What's new?"
+        pageRef = "blog"
+        weight = 2
+      [[languages.en.menus.main]]
+        name = "Download"
+        pageRef = "download"
+        weight = 3
+      [[languages.en.menus.main]]
+        name = "Donate!"
+        url = "/docs/contributing/#donate"
+        weight = 4
+  [languages.ru]
+    title = "SelfPrivacy"
+    languageName ="Русский"
+    contentDir = "content/ru"
+    [languages.ru.params]
+      description = "Приложение SelfPrivacy поможет настроить селфхост-сервисы и управлять ими"
+    [languages.ru.menus]
+      [[languages.ru.menus.main]]
+        name = "Документация"
+        pageRef = "docs"
+        weight = 1
+      [[languages.ru.menus.main]]
+        name = "Что нового?"
+        pageRef = "blog"
+        weight = 2
+      [[languages.ru.menus.main]]
+        name = "Скачать приложение"
+        pageRef = "download"
+        weight = 3
+      [[languages.ru.menus.main]]
+        name = "Поддержать проект"
+        url = "/docs/contributing/#поддержать-финансово"
+        weight = 4
 
 [markup]
   [markup.tableOfContents]
