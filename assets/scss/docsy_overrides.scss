@@ -138,13 +138,6 @@ li:has(input[type="checkbox"]) {
     margin-bottom: .5rem !important;
 }
 
-.td-page-meta a{
-    margin-bottom: .5em;
-    @include media-breakpoint-down(md) {
-        width: 100%;
-    }
-}
-
 .td-toc {
     position: sticky;
     top: 0;
@@ -185,20 +178,37 @@ li:has(input[type="checkbox"]) {
     min-height: unset;
 }
 
-.docs {
+.docs.td-main {
     padding-top: .6rem;
     width: 100vw;
+    flex-grow: unset;
+    padding: unset;
+    main {
+        padding-bottom: unset;
+    }
 }
 
-.td-page-meta a:hover {
-    background-color: $primary;
+.td-page-meta {
+    margin-top: 1rem;
+    a {
+        padding: 1rem 2rem 2rem;
+        height: 100%;
+        color: $gray !important;
+        &:hover {
+            background-color: $primary;
+            color: $dark !important;
+        }
+    }
 }
+
 
 .td-content {
     width: 100%;
     display: grid;
     grid-template-columns: 37fr 13fr;
     gap: 3rem !important;
+    order: unset;
+    padding-inline-start: 2rem;
 
     ul > li > p {
         margin: 0 !important;
