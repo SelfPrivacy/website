@@ -222,8 +222,11 @@ li:has(input[type="checkbox"]) {
 
     .highlight {
         margin-bottom: 2rem;
+        max-width: 50ch;
         pre {
-            max-width: 100ch;
+            max-width: 100%;
+            overflow-x: auto;
+            padding: 2rem 1rem !important;
         }
     }
 
@@ -250,4 +253,8 @@ li:has(input[type="checkbox"]) {
     padding-inline-start: 2rem;
     background-color: $primary;
     width: 100%;
-  }
+}
+
+.td-page-meta__lastmod {
+    margin-bottom: 2rem;
+}
