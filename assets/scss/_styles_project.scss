@@ -354,3 +354,23 @@ nav.navbar {
   border-color: $sp-violet;
   background-color: color-mix(in srgb, $sp-violet 10%, transparent);
 }
+
+.lp-header {
+  padding-left: 2rem;
+}
+
+.lp-dl-btn {
+  font-size: large;
+  background-color: $primary;
+  border-radius: 3em;
+  padding: 1em 2em;
+  color: $dark !important;
+  text-decoration: none !important;
+  &:hover {
+    background-color: $gray;
+    color: $bg-color !important;
+    i {
+      color: $primary;
+    }
+  }
+}
