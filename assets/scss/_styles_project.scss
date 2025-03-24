@@ -276,11 +276,18 @@ h1 {
   height: 1rem;
 }
 
+ol.breadcrumb {
+  padding: 1rem 0 0 2rem;
+}
+
 .docs.td-main {
   display: grid;
   grid-template-columns: $sidebar-w 37fr;
   grid-template-areas: "sidebar content";
   gap: unset;
+  &>* {
+    padding-top: 2rem;
+  }
 }
 
 .td-sidebar {
@@ -292,26 +299,35 @@ nav.navbar {
   grid-template-columns: $sidebar-w 37fr;
   grid-template-areas: "logo nav";
   padding: unset;
+  align-items: stretch;
 }
 
-#main_navbar {
-  justify-self: end;
+.navbar-logo {
+  display: block;
 }
 
 .navbar-brand {
   grid-area: logo;
   background-color: $dark;
   margin-right: unset;
-  padding: 3rem;
 }
 
-.td-navbar-nav-scroll {
-  grid-area: nav;
+.navbar-brand {
+  padding: 3rem 3rem 1rem 3rem;
 }
 
-.lang-selector > ul > .nav-item > .nav-link {
-  padding: .5rem !important;
-  text-transform: uppercase;
+#main_navbar {
+  padding: 3rem 3rem 0rem 0rem;
+  .nav-item .nav-link {
+    color: $gray;
+    &.active {
+      background-color: $bg-color;
+    }
+    &:hover {
+      background-color: $gray;
+      color: $primary;
+    }
+  }
 }
 
 // podcast

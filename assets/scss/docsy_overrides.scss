@@ -181,6 +181,8 @@ li:has(input[type="checkbox"]) {
 
 .td-navbar {
     z-index: 1;
+    margin: unset;
+    min-height: unset;
 }
 
 .docs {
@@ -220,18 +222,20 @@ li:has(input[type="checkbox"]) {
     .tab-content .tab-pane .highlight {
         max-width: 40rem;
     }
-}
 
-.docs.td-main {
-    flex-grow: unset;
-    padding: unset;
-}
-
-.td-navbar {
-    margin: unset;
-    min-height: unset;
+    .main-content {
+        display: flex;
+        flex-direction: column;
+    }
 }
 
 .td-sidebar-nav__section-title a {
     color: whitesmoke;
 }
+
+.td-navbar-nav-scroll {
+    grid-area: nav;
+    padding-inline-start: 2rem;
+    background-color: $primary;
+    width: 100%;
+  }
