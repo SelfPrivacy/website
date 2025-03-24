@@ -8,44 +8,65 @@ description: >
 ---
 
 
-## Помощь с переводом
+## Поддержать финансово
 
-Для коллаборации мы используем наш собственный [инстанс weblate](https://weblate.selfprivacy.org/projects/selfprivacy/selfprivacy-app/).
-Вы можете создать аккаунт и помочь нам перевести проект на ваш родной язык.
+- [Задонатить на LiberaPay](https://liberapay.com/SelfPrivacy.org)
 
-## Если вы программист
+Все донаты пойдут на развитие проекта и достойную оплату для [команды]({{< ref "team.md" >}}). Как и многие другие проекты с открытым исходным кодом, мы живём за счёт пожертвований.
 
-Про то, как работает SelfPrivacy, вы можете прочитать в [документации](https://selfprivacy.org/docs/theory/).
+Коммерческий путь накладывает свои ограничения:
+- Ориентация на зарабатывание денег, а не на конфиденциальность;
+- Готовность продаться мегакорпорации;
+- Функциональность, диктуемая рынком, маркетингом, рекламными слоганами.
 
-Вы можете помочь нам закрыть мелкие задачи в Issues, которые помечены тегом "Contributions welcome". К примеру, по [ссылке](https://git.selfprivacy.org/kherel/selfprivacy.org.app/issues?q=&type=all&state=open&labels=118) вы увидите задачи с тегом "Contributions welcome" для основного приложения.
+Чтобы мы могли этого избежать, помогите проекту — вносите пожертвования *регулярно*, хотя бы 100 рублей в месяц.
 
-Мы не можем одобрить значительные изменения без согласования с основными разработчиками. Вы можете создать форк проекта, но если вы хотите получить одобрение, пожалуйста, обсудите предлагаемые изменения в одном из чатов проекта:
+> С 2019 года я вкладываю в проект заметную часть семейного бюджета и времени. Потому что я уверен в необходимости SelfPrivacy.
+>
+> — *Кирилл Жолнай (основатель)*
 
+## Помочь с кодом
+
+Представьтесь в любом из наших чатов:
 - [Telegram: @selfprivacy_dev](https://t.me/selfprivacy_dev)
 - [Matrix: @dev:selfprivacy.org](https//matrix.to/#/%23dev:selfprivacy.org)
 
-### [Python](https://www.python.org/) / [NixOS](https://nixos.org/) — backend
+Мы не можем одобрить значительные изменения без согласования с основными разработчиками. Если вы хотите чтобы ваши изменения одобрили, сначала обсудите их в одном из чатов проекта.
 
-Серверная часть SelfPrivacy использует дистрибутив NixOS, и программу-демон написанную на Python, под названием SelfPrivacy API. Демон работает ради обеспечения связи между вашим сервером и приложением SelfPrivacy. Про то как тестировать и вносить изменения в SelfPrivacy API, вы можете прочитать [тут](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-rest-api/src/branch/master/CONTRIBUTING.md).
+### Фронтенд
 
-- [Backend демон (SelfPrivacy API)](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-rest-api)
+- [Репозиторий приложения](https://git.selfprivacy.org/SelfPrivacy/selfprivacy.org.app)
+
+Приложение написано на [Dart](https://dart.dev/) и[Flutter](https://flutter.dev/).
+
+Начните с [задач, помеченных тегом "Contributions welcome"](https://git.selfprivacy.org/SelfPrivacy/selfprivacy.org.app/issues?q=&type=all&state=open&labels=118).
+
+Также вы можете помочь, [сообщив о багах](https://git.selfprivacy.org/SelfPrivacy/selfprivacy.org.app/issues/new?template=.gitea%2fISSUE_TEMPLATE%2fbug.yaml) или [предложив свою идею](https://git.selfprivacy.org/SelfPrivacy/selfprivacy.org.app/issues/new?template=.gitea%2fISSUE_TEMPLATE%2ffeature.yaml).
+
+
+### Бекенд
+
+Серверная часть SelfPrivacy использует дистрибутив [NixOS](https://nixos.org/) и программу-демон [SelfPrivacy API](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-rest-api), написанную на [Python](https://www.python.org/). Демон обеспечивает связь между вашим сервером и приложением SelfPrivacy.
+
+- [SelfPrivacy API Contributing Guide](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-rest-api/src/branch/master/CONTRIBUTING.md)
 
 Также вы можете улучшить другие наши NixOS компоненты:
-
 - [NixOS config](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-nixos-config)
 - [NixOS infect](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-nixos-infect)
 
-### [Dart](https://dart.dev/) + [Flatter](https://flutter.dev/) — frontend app
+## Переводить приложение
 
-- [Репозиторий](https://git.selfprivacy.org/kherel/selfprivacy.org.app)
+Вы можете помочь перевести проект на ваш родной язык или улучшить существующий перевод.
 
-### [Hugo](https://gohugo.io/) / [docsy](https://docsy.dev/)
+Для этого создайте аккаунт на [нашем инстансе Weblate](https://weblate.selfprivacy.org/projects/selfprivacy/selfprivacy-app/).
 
-Если вы знаете как улучшить [наш сайт](https://selfprivacy.org):
 
-- [Главный сайт + Документация](https://git.selfprivacy.org/SelfPrivacy/selfprivacy.org)
+## Помочь улучшить сайт
 
-## За любой помощью обращайтесь в наши чаты:
+- [Репозиторий сайта](https://git.selfprivacy.org/SelfPrivacy/selfprivacy.org)
 
-- [Telegram: @selfprivacy_dev](https://t.me/selfprivacy_dev)
-- [Matrix: @dev:selfprivacy.org](https://matrix.to/#/%23dev:selfprivacy.org)
+Сайт написан на статическом генераторе сайтов [Hugo](https://gohugo.io/) и использует изменённую [тему Docsy](https://docsy.dev/).
+
+Вы можете улучшить [документацию](https://git.selfprivacy.org/SelfPrivacy/selfprivacy.org/src/branch/master/content/en/docs) на Markdown.
+
+Также вы можете помочь исправить [существующие проблемы](https://git.selfprivacy.org/SelfPrivacy/selfprivacy.org/issues) или [сообщить о новых](https://git.selfprivacy.org/SelfPrivacy/selfprivacy.org/issues/new).
