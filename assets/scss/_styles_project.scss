@@ -57,7 +57,8 @@ $sidebar-w: 13fr;
 footer {
   display: grid;
   grid-template-columns: $sidebar-w 37fr;
-  background-color: $primary;
+  background-color: $gray;
+  color: $bg-color;
   z-index: 9999;
 
   &>div {
@@ -68,44 +69,40 @@ footer {
   }
 
   .badge {
-  background-color: $white !important;
+    background-color: $bg-color !important;
   }
-}
 
-.sp-footer {
   h2,
   h3,
   .nav-link {
+    font-size: medium;
     padding-left: 2rem !important;
   }
 
   h2,
   h3 {
-    color: white;
-  }
-
+    font-weight: 600;
+    padding: 1em 0 0 0;
+  }  
 
   .nav-link {
-    font-weight: 600;
-    padding: 0.3rem 0;
+    padding: 0.1rem 0;
     transition: background-color .3s ease;
 
     .platform-icon {
       width: 2rem;
       display: inline-flex;
       align-items: center;
-      border-radius: .1rem;
       padding: .5rem;
     }
 
     &:hover {
-      background-color: white;
-      color: $primary;
+      background-color: $dark;
       width: content-fit;
       transition: background-color 0s ease;
     }
     &.disabled {
-      color: color-mix(in srgb, $gray 60%, transparent);
+      color: $primary;
     }
   }
   span i {
@@ -234,7 +231,6 @@ footer {
 main.docs {
   width: 100%;
   min-width: 0;
-  padding-left: 2rem;
 
   @include media-breakpoint-down(lg) {
     margin-top: 0;
