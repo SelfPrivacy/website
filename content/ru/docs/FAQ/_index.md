@@ -62,7 +62,7 @@ description: >
 
 Мы — некоммерческий проект и не зарабатываем на своих пользователях. Наш основной спонсор — это Европейский фонд [NLnet](https://nlnet.nl). Вот [страница нашего проекта на сайте фонда](https://nlnet.nl/project/SelfPrivacy/).
 
-Также нам помог фонд [Privacy Accelerator](https://privacyaccelerator.org/) и ваши [донаты]({{< relref "/docs/About us/donations" >}}).
+Также нам помог фонд [Privacy Accelerator](https://privacyaccelerator.org/) и ваши [донаты]({{< relref "/docs/Contributing/#поддержать-финансово" >}}).
 
 ## В чем смысл некоммерческого проекта?
 
