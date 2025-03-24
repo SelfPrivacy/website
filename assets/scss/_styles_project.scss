@@ -231,14 +231,14 @@ footer {
 main.docs {
   width: 100%;
   min-width: 0;
+  top: 3rem;
+  display: block;
+  z-index: 9999;
 
   @include media-breakpoint-down(lg) {
     margin-top: 0;
   }
   
-  top: 3rem;
-  display: block;
-  z-index: 9999;
 }
 
 button[data-bs-slide="next"] {

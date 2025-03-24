@@ -201,6 +201,9 @@ li:has(input[type="checkbox"]) {
     }
 }
 
+.td-content, .td-blog-posts {
+    padding-inline: 2rem;
+}
 
 .td-content {
     width: 100%;
@@ -208,7 +211,6 @@ li:has(input[type="checkbox"]) {
     grid-template-columns: 37fr 13fr;
     gap: 3rem !important;
     order: unset;
-    padding-inline-start: 2rem;
 
     ul > li > p {
         margin: 0 !important;
