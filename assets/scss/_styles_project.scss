@@ -51,9 +51,6 @@ header .btn, footer .btn {
   font-weight: 600;
 }
 
-// header and docs sidebar are in different blocks; to create a single vertical sidebar their widths should match
-$sidebar-w: 13fr;
-
 footer {
   display: grid;
   grid-template-columns: $sidebar-w 37fr;
