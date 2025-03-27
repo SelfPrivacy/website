@@ -1,4 +1,8 @@
 <div class="td-content">
+	<div class="side-content">
+		{{ partial "toc.html" . }}
+		{{ partial "taxonomy_terms_clouds.html" . }}
+	</div>
 	<div class="main-content">
 		<time datetime="{{  $.Date.Format "2006-01-02" }}" class="text-muted mb-3 d-block">{{ $.Date.Format $.Site.Params.time_format_blog  }}</time>
 		<header class="td-byline sp-docs-header">
@@ -17,9 +21,5 @@
 		{{ end -}}
 		{{ partial "pager.html" . }}
 		{{ partial "page-meta-lastmod.html" . -}}
-	</div>
-	<div class="side-content">
-		{{ partial "toc.html" . }}
-		{{ partial "taxonomy_terms_clouds.html" . }}
 	</div>
 </div>
