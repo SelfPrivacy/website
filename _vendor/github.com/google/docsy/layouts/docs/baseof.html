@@ -12,16 +12,14 @@
           <aside class="td-sidebar d-print-none">
             {{ partial "sidebar.html" . }}
           </aside>
-          <div class="">
-            <main class="docs" role="main">
-              {{ partial "version-banner.html" . }}
-              <div class="d-none d-md-flex flex-row align-items-center mb-3 sp-breadcrumb">
-                {{ if not .Site.Params.ui.breadcrumb_disable }}{{ partial "breadcrumb.html" . }}{{ end }}
-              </div>
-              {{ block "main" . }}{{ end }}
-              {{ partial "page-meta-links.html" . }}
-            </main>
-        </div>
+          <main class="docs" role="main">
+            {{ partial "version-banner.html" . }}
+            <div class="d-none d-md-flex flex-row align-items-center mb-3 sp-breadcrumb">
+              {{ if not .Site.Params.ui.breadcrumb_disable }}{{ partial "breadcrumb.html" . }}{{ end }}
+            </div>
+            {{ block "main" . }}{{ end }}
+            {{ partial "page-meta-links.html" . }}
+          </main>
       </div>
       {{ partial "footer.html" . }}
     </div>
