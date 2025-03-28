@@ -10,14 +10,17 @@ body {
   background-color: $bg-color;
 }
 
-main a, .btn-link, .breadcrumb-item a {
+a, .btn-link, .breadcrumb-item a {
   color: $link;
-  display: inline-block;
+  display: inline;
   padding: .01rem .2rem;
   transition: background-color .3s ease;
+  text-decoration: underline .1rem;
   text-decoration-color: color-mix(in srgb, currentColor 20%, transparent);
+  text-underline-offset: .2rem;
   font-weight: 400;
   &:hover {
+    text-decoration: none;
     background-color: color-mix(in srgb, currentColor 20%, transparent);
     transition: background-color 0s ease;
   }
@@ -74,10 +77,6 @@ footer {
     }
   }
 
-  .badge {
-    background-color: $bg-color !important;
-  }
-
   h2,
   h3,
   .nav-link {
@@ -93,9 +92,12 @@ footer {
 
   .nav-link {
     padding: 0.1rem 0;
-    transition: background-color .3s ease;
+    text-decoration: underline .1rem;
+    text-decoration-color: color-mix(in srgb, currentColor 20%, transparent);
+    transition: color .3s ease;
 
     .platform-icon {
+      color: $primary;
       width: 2rem;
       display: inline-flex;
       align-items: center;
@@ -103,14 +105,30 @@ footer {
     }
 
     &:hover {
-      background-color: $dark;
+      background-color: initial;
+      color: color-mix(in srgb, currentColor 50%, transparent);
       width: content-fit;
-      transition: background-color 0s ease;
+      transition: color 0s ease;
     }
+
     &.disabled {
+      text-decoration: none;
       color: $primary;
+      .badge {
+        font-weight: lighter;
+        font-size: initial;
+        padding-left: 0 !important;
+        background-color: unset !important;
+        background-image: unset;
+        color: $primary !important;
+      }
     }
   }
+
+  .sp-ft-dl {
+    font-weight: bold;
+  }
+
   span i {
     margin: auto;
   }
