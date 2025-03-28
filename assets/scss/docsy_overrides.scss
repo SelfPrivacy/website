@@ -37,6 +37,10 @@ h5.taxonomy-title {
     list-style-type: none;
 }
 
+.td-sidebar__toggle {
+    color: $primary!important;
+}
+
 .td-sidebar-nav a.active {
     font-weight: 600 !important;
     background-color: $primary;
@@ -45,7 +49,7 @@ h5.taxonomy-title {
     pointer-events: none;
     text-decoration: none;
 }
-  
+
 .td-sidebar-link {
     &.td-sidebar-link__section, &.td-sidebar-link__page {
         text-decoration: underline color-mix(in srgb, currentColor 20%, transparent);
@@ -59,23 +63,38 @@ h5.taxonomy-title {
     }
 }
 
+.td-sidebar form {
+    margin: 0 2rem;
+    & > .td-breadcrumbs > ol > li {
+        color: $primary !important;
+        &>a {
+            color: $bg-color !important;
+        }
+    }
+}
+
+
+.breadcrumb-item + .breadcrumb-item::before {
+    color: unset !important;
+}
+
 aside.td-sidebar {
     background-color: $dark;
     color: $bg-color;
 }
-  
+
 .dropdown-menu {
     right: 0;
     left: unset;
     padding: 0px;
     box-shadow: $shadow;
 }
-  
+
 .dropdown-item {
     padding: 0.5rem 1.5rem;
     border-radius: 0.25rem;
 }
-  
+
 li:has(input[type="checkbox"]) {
     list-style-type: none;
 }
@@ -155,7 +174,7 @@ li:has(input[type="checkbox"]) {
                 width: fit-content;
                 margin-bottom: unset;
                 a {
-                    padding: .5rem 2rem;
+                    padding: 0.3rem 2rem 0.3rem 1rem;
                     display: block;
                     &:hover {
                         background-color: $primary
@@ -163,12 +182,6 @@ li:has(input[type="checkbox"]) {
                 }
             }
         }
-    }
-
-    @include media-breakpoint-down(xxl) {
-        position: inherit;
-        right: unset;
-        top: unset;
     }
 }
 
@@ -179,12 +192,27 @@ li:has(input[type="checkbox"]) {
 }
 
 .docs.td-main {
+    display: grid;
+    grid-template-columns: $sidebar-w 37fr;
+    grid-template-areas: "sidebar content";
+    gap: unset;
     padding-top: .6rem;
-    width: 100vw;
     flex-grow: unset;
     padding: unset;
+    div {
+        gap: unset;
+    }
     main {
         padding-bottom: unset;
+    }
+    aside, main {
+      padding-top: 2rem;
+    }
+    @include media-breakpoint-down(md) {
+        display: block;
+        .td-breadcrumbs {
+            color: $bg-color;
+        }
     }
 }
 
@@ -207,10 +235,19 @@ li:has(input[type="checkbox"]) {
 
 .td-content {
     width: 100%;
+    flex-grow: 1;
     display: grid;
     grid-template-columns: 37fr 13fr;
+    grid-template-areas: "main-content side-content";
     gap: 3rem !important;
     order: unset;
+
+    .side-content {
+        grid-area: side-content;
+    }
+    .main-content {
+        grid-area: main-content;
+    }
 
     ul > li > p {
         margin: 0 !important;

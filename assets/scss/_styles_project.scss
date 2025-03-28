@@ -295,16 +295,10 @@ h1 {
 
 ol.breadcrumb {
   padding: 1rem 0 0 2rem;
-}
-
-.docs.td-main {
-  display: grid;
-  grid-template-columns: $sidebar-w 37fr;
-  grid-template-areas: "sidebar content";
-  gap: unset;
-  &>* {
-    padding-top: 2rem;
+  @include media-breakpoint-down(md) {
+    padding: unset;
   }
+
 }
 
 .td-sidebar {
