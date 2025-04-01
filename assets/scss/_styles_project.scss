@@ -56,7 +56,7 @@ header .btn, footer .btn {
 
 footer {
   display: grid;
-  grid-template-columns: $sidebar-w 37fr;
+  grid-template-columns: $sidebar-w auto;
   background-color: $gray;
   color: $bg-color;
   z-index: 9999;
@@ -339,6 +339,10 @@ nav.navbar {
   grid-area: logo;
   background-color: $dark;
   margin-right: unset;
+
+
+
+
   padding: 3rem 3rem 1rem 3rem;
   @include media-breakpoint-down(md) {
     grid-column: 1/3;
@@ -351,6 +355,10 @@ nav.navbar {
       transition: background-color .5s ease;
       fill: $dark;
     }
+
+
+
+
   }
 }
 
