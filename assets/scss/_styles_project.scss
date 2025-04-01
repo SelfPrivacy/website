@@ -322,10 +322,18 @@ ol.breadcrumb {
   grid-area: sidebar;
 }
 
+.td-sidebar__inner form{
+  width: 100%;
+  background-color: $bg-color;
+}
+
 nav.navbar {
   display: grid;
-  grid-template-columns: $sidebar-w 37fr;
-  grid-template-areas: "logo nav";
+  grid-template-columns: 1fr;
+  @include media-breakpoint-up(md) {
+    grid-template-columns: $sidebar-w auto;
+    grid-template-areas: "logo nav";
+  }
   padding: unset;
   align-items: stretch;
 }

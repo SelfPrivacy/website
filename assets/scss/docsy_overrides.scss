@@ -71,7 +71,6 @@ h5.taxonomy-title {
 }
 
 .td-sidebar form {
-    margin: 0 2rem;
     & > .td-breadcrumbs > ol > li {
         color: $primary !important;
         &>a {
@@ -248,7 +247,7 @@ li:has(input[type="checkbox"]) {
     display: grid;
     grid-template-columns: 37fr 13fr;
     grid-template-areas: "main-content side-content";
-    gap: 3rem !important;
+    @include rfs(3rem !important, gap);
     order: unset;
 
     .side-content {
