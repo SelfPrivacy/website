@@ -225,6 +225,7 @@ li:has(input[type="checkbox"]) {
 }
 
 .td-page-meta {
+    display: flex;
     margin-top: 1rem;
     a {
         padding: 1rem 2rem 2rem;
@@ -302,4 +303,8 @@ li:has(input[type="checkbox"]) {
 
 .td-page-meta__lastmod {
     margin-bottom: 2rem;
+}
+
+.td-page-meta a {
+    height: unset;
 }

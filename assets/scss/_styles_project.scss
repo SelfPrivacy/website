@@ -65,9 +65,8 @@ footer {
   &>div {
     grid-column: 2;
     display: flex;
-    div {
-      flex-grow: 1;
-    }
+    gap: 1rem;
+    flex-wrap: wrap;
     @include media-breakpoint-down(md) {
       flex-direction: column;
       div {
