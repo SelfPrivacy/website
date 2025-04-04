@@ -286,7 +286,10 @@ li:has(input[type="checkbox"]) {
 
     .highlight {
         margin-bottom: 2rem;
-        max-width: 50ch;
+        max-width: 40ch;
+        @include media-breakpoint-up(lg) {
+            max-width: 50ch;
+        }
         pre {
             max-width: 100%;
             overflow-x: auto;
