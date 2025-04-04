@@ -71,10 +71,11 @@ h5.taxonomy-title {
 }
 
 .td-sidebar form {
+    padding: 0 2rem;
     & > .td-breadcrumbs > ol > li {
-        color: $primary !important;
+        color: $gray !important;
         &>a {
-            color: $bg-color !important;
+            color: $dark !important;
         }
     }
 }
@@ -218,7 +219,7 @@ li:has(input[type="checkbox"]) {
     @include media-breakpoint-down(md) {
         display: block;
         .td-breadcrumbs {
-            color: $bg-color;
+            color: $dark;
         }
     }
 }
