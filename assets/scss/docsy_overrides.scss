@@ -165,7 +165,9 @@ li:has(input[type="checkbox"]) {
 }
 
 .td-toc {
-    position: sticky;
+    @include media-breakpoint-up(md) {
+        position: sticky;
+    }
     top: 0;
     right: 0;
     text-align: left;
@@ -174,6 +176,7 @@ li:has(input[type="checkbox"]) {
     overflow-y: auto;
     #TableOfContents {
         ul {
+            margin-top: unset;
             border-left: 4px solid $primary;
             li {
                 list-style: none !important;
@@ -211,6 +214,7 @@ li:has(input[type="checkbox"]) {
         gap: unset;
     }
     main {
+        padding-bottom: unset;
         @include media-breakpoint-up(md) {
             padding-bottom: unset;
             padding-top: 2rem;
@@ -246,17 +250,31 @@ li:has(input[type="checkbox"]) {
     width: 100%;
     flex-grow: 1;
     display: grid;
-    grid-template-columns: 37fr 13fr;
-    grid-template-areas: "main-content side-content";
-    @include rfs(3rem !important, gap);
-    order: unset;
-
+    .sp-docs-header {
+        grid-area: header;
+    }
     .side-content {
         grid-area: side-content;
     }
     .main-content {
         grid-area: main-content;
     }
+
+    grid-template:  "1fr"
+                    "1fr";
+    grid-template-areas:    "header"
+                            "side-content"
+                            "main-content";
+
+    @include media-breakpoint-up(xxl) {
+        grid-template:  "1fr 1fr"
+                        "37fr 13fr";
+        grid-template-areas:    "header header"
+                                "main-content side-content";
+    }
+
+    @include rfs(3rem !important, gap);
+    order: unset;
 
     ul > li > p {
         margin: 0 !important;
