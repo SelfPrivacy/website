@@ -1,10 +1,10 @@
 ---
 title: "How SelfPrivacy automates server management"
 linkTitle: "How automation works"
-date: 2023-04-27T
+date: 2023-04-27
 weight: 2
 description: >
-    SelfPrivacy tries to automate all steps of the server setup and management so it does not take much time.
+    SelfPrivacy tries to automate all steps of the server setup and management so it does not take much time
 ---
 
 Self-hosted means "independent server hosting" or "hosting yourself". This is when IT people do not use popular services like Google, they install free (like freedom) alternatives on their own or rented servers (VPS). It turns out that you get the same service, but under your own control. Often, free analogues will be more functional, private and secure than free off-the-shelf options from big companies.
@@ -35,7 +35,7 @@ All you have to do is pay for the domain once a year at your registrar. Don't fo
 
 __*Full automation*__
 
-Security of communication with your server is ensured by TLS ≥ v.1.2, like in banks. For this purpose SelfPrivacy uses a certificate from Let's Ecncypt, the world's most popular provider trusted by millions of web portals.
+Security of communication with your server is ensured by TLS ≥ v.1.2, like in banks. For this purpose SelfPrivacy uses a certificate from Let's Encrypt, the world's most popular provider trusted by millions of web portals.
 
 ## Updating the operating system on your server
 

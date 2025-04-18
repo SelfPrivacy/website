@@ -97,13 +97,13 @@ description: >
 - [iOS](https://docs.nextcloud.com/server/latest/user_manual/ru/groupware/sync_ios.html#)
 - [macOS](https://docs.nextcloud.com/server/latest/user_manual/ru/groupware/sync_osx.html)
 - [Windows 10](https://docs.nextcloud.com/server/latest/user_manual/ru/groupware/sync_windows10.html)
+- [Рабочий стол GNOME](https://docs.nextcloud.com/server/latest/user_manual/ru/groupware/sync_gnome.html)
+- [Рабочий стол KDE](https://docs.nextcloud.com/server/latest/user_manual/ru/groupware/sync_kde.html)
 - Android — читайте ниже
 
 - [Thunderbird](https://docs.nextcloud.com/server/latest/user_manual/ru/groupware/sync_thunderbird.html)
-- [KDE Kontact](https://docs.nextcloud.com/server/latest/user_manual/ru/groupware/sync_kde.html)
-- [Рабочий стол GNOME](https://docs.nextcloud.com/server/latest/user_manual/ru/groupware/sync_gnome.html)
 
-# Как синхронизировать Nextcloud c Android смартфоном?
+## Как синхронизировать календарь Nextcloud c Android смартфоном?
 
 1. Скачайте приложение [DAVx⁵](https://www.davx5.com/download/) на ваше Android устройство, из [F-Droid](https://f-droid.org/de/packages/at.bitfire.davdroid/) или [Google Play Store](https://play.google.com/store/apps/details?id=at.bitfire.davdroid).
 

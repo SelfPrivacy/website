@@ -97,13 +97,13 @@ How to set up synchronization for contacts and calendar? Instructions for differ
 - [iOS](https://docs.nextcloud.com/server/latest/user_manual/en/groupware/sync_ios.html#)
 - [macOS](https://docs.nextcloud.com/server/latest/user_manual/en/groupware/sync_osx.html)
 - [Windows 10](https://docs.nextcloud.com/server/latest/user_manual/en/groupware/sync_windows10.html)
+- [GNOME Desktop](https://docs.nextcloud.com/server/latest/user_manual/en/groupware/sync_gnome.html)
+- [KDE Desktop](https://docs.nextcloud.com/server/latest/user_manual/en/groupware/sync_kde.html)
 - Android — see below
 
 - [Thunderbird](https://docs.nextcloud.com/server/latest/user_manual/en/groupware/sync_thunderbird.html)
-- [KDE Kontact](https://docs.nextcloud.com/server/latest/user_manual/en/groupware/sync_kde.html)
-- [GNOME Desktop](https://docs.nextcloud.com/server/latest/user_manual/en/groupware/sync_gnome.html)
 
-# How to Synchronize Nextcloud with an Android Smartphone?
+## How to Synchronize Nextcloud with an Android Smartphone?
 
 1. Download the [DAVx⁵ app](https://www.davx5.com/download/) on your Android device from [F-Droid](https://f-droid.org/de/packages/at.bitfire.davdroid/) or the [Google Play Store](https://play.google.com/store/apps/details?id=at.bitfire.davdroid).
 
@@ -121,6 +121,6 @@ How to set up synchronization for contacts and calendar? Instructions for differ
 
 7. In the "Contact group method" section, choose "Groups are categories of contacts".
 
-{{< imgproc nextcloud4 Fill "1200x573" />}}
+{{< imgproc nextcloud4 Fill "1405x638" />}}
 
 8. Select the data you want to synchronize.
