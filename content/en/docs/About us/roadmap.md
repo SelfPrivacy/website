@@ -16,25 +16,25 @@ Tasks in **bold** are sponsored, for example, by NlNet. Tasks in *italic* are in
 - [x] **Restructure the NixOS configuration to use Nix flakes and migrate to newer NixOS version** ([nixos-config#38](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-nixos-config/issues/38))
 - [x] Migrate to NixOS 23.05
 - [x] Package the SelfPrivacy API into a flake ([selfprivacy-api#63](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-rest-api/issues/63))
-- [ ] ***Develop the manifest format for packaging services to work with SelfPrivacy*** ([nixos-config#40](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-nixos-config/issues/40))
-- [ ] **Move existing services to SP Modules**
-  - [ ] Email server ([nixos-config#41](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-nixos-config/issues/41))
-  - [ ] Bitwarden ([nixos-config#42](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-nixos-config/issues/42))
-  - [ ] Gitea / Forgejo ([nixos-config#43](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-nixos-config/issues/43))
-  - [ ] Nextcloud ([nixos-config#44](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-nixos-config/issues/44))
-  - [ ] Pleroma ([nixos-config#45](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-nixos-config/issues/45))
-  - [ ] Jitsi ([nixos-config#46](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-nixos-config/issues/46))
-- [ ] **Adapt SelfPrivacy API to manage these modules** ([selfprivacy-api#65](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-rest-api/issues/65))
-- [ ] **Implement the support from the GUI side**
-- [ ] **Document the developed format of modules, write a user manual on creating a new one**
+- [x] ***Develop the manifest format for packaging services to work with SelfPrivacy*** ([nixos-config#40](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-nixos-config/issues/40))
+- [x] **Move existing services to SP Modules**
+  - [x] Email server ([nixos-config#41](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-nixos-config/issues/41))
+  - [x] Bitwarden ([nixos-config#42](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-nixos-config/issues/42))
+  - [x] Gitea / Forgejo ([nixos-config#43](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-nixos-config/issues/43))
+  - [x] Nextcloud ([nixos-config#44](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-nixos-config/issues/44))
+  - [x] Pleroma ([nixos-config#45](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-nixos-config/issues/45))
+  - [x] Jitsi ([nixos-config#46](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-nixos-config/issues/46))
+- [x] **Adapt SelfPrivacy API to manage these modules** ([selfprivacy-api#65](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-rest-api/issues/65))
+- [x] **Implement the support from the GUI side**
+- [x] **Document the developed format of modules, write a user manual on creating a new one**
 
 ## Single sign on (SSO)
 
-- [ ] **Analyze protocols supported by different services.** (LDAP, oAuth, OIDC, ...)
-- [ ] **Compare different SSO solutions, choose the most appropriate.**
-- [ ] **Implement Nix modules to integrate the selected SSO solution with the services we install.**
-- [ ] **Add support for the SSO administration on the SelfPrivacy API and app side.**
-- [ ] **Develop the self-service portal for the users.**
+- [x] **Analyze protocols supported by different services.** (LDAP, oAuth, OIDC, ...)
+- [x] **Compare different SSO solutions, choose the most appropriate.**
+- [x] **Implement Nix modules to integrate the selected SSO solution with the services we install.**
+- [x] **Add support for the SSO administration on the SelfPrivacy API and app side.**
+- [x] **Develop the self-service portal for the users.**
 
 ## Security
 
@@ -102,14 +102,14 @@ While cloud server providers offer APIs that allow us to perform almost fully au
 
 ## System management
 
-- [ ] Track the progress of system rebuilds
+- [x] Track the progress of system rebuilds
 - [ ] Allow deleting old system generations from GUI
-- [ ] API to read logs from the services
+- [x] API to read logs from the services
 
 ## App reactivity
 
 - [ ] Handle situations when the server is offline
-- [ ] Use websockets to keep information updated in real time
+- [x] Use websockets to keep information updated in real time
 
 ## Localization and accessibility
 
