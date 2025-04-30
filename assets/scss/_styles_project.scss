@@ -221,3 +221,40 @@ a, a.btn-link {
   padding: .5rem !important;
   text-transform: uppercase;
 }
+
+// podcast
+.phrase {
+  border-radius: 4px;
+  border-left: .5rem solid;
+  margin: .1rem 0;
+  padding: 1rem 1rem 1rem 0;
+  h5, p {
+    padding-left: 1rem;
+  }
+  p {
+    margin: .5rem 0 0 0;
+  }
+  h5 {
+    margin: 0;
+    font-size: small;
+    font-weight: bold;
+    color: $dark
+  }
+}
+
+.phrase.tessel {
+  border-color: $sp-blue;
+  background-color: color-mix(in srgb, $sp-blue 10%, transparent);
+}
+.phrase.inex {
+  border-color: $sp-green;
+  background-color: color-mix(in srgb, $sp-green 10%, transparent);
+}
+.phrase.ronnie {
+  border-color: $sp-red;
+  background-color: color-mix(in srgb, $sp-red 10%, transparent);
+}
+.phrase.kirill {
+  border-color: $sp-violet;
+  background-color: color-mix(in srgb, $sp-violet 10%, transparent);
+}

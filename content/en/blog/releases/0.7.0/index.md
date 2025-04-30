@@ -3,7 +3,7 @@ title: "Version 0.7.0 Release"
 linkTitle: "0.7.0"
 date: 2022-09-22
 description: >
-  Monitor disk space usage, move services between volumes, expand server capacity, and more.
+  Monitor disk space usage, move services between volumes, expand server capacity, and more
 ---
 
 ## Changes:

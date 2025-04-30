@@ -4,7 +4,7 @@ linkTitle: "FAQ"
 date: 2023-03-13
 weight: 8
 description: >
-    Frequently asked questions about our project.
+    Frequently asked questions about our project
 ---
 
 ## How to get help?
@@ -112,6 +112,6 @@ On the deployed server, the following components are responsible for sending, re
 
 You can read more about using email on the [service page](https://selfprivacy.org/docs/services/email/).
 
-## Sending Email dos not work
+## Sending Email does not work
 
 The issue is described on the [service page]({{< relref "/docs/services/email/#sending-email-does-not-work" >}}).

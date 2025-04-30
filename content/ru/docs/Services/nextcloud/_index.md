@@ -103,7 +103,7 @@ description: >
 
 - [Thunderbird](https://docs.nextcloud.com/server/latest/user_manual/ru/groupware/sync_thunderbird.html)
 
-# Как синхронизировать календарь Nextcloud c Android смартфоном?
+## Как синхронизировать календарь Nextcloud c Android смартфоном?
 
 1. Скачайте приложение [DAVx⁵](https://www.davx5.com/download/) на ваше Android устройство, из [F-Droid](https://f-droid.org/de/packages/at.bitfire.davdroid/) или [Google Play Store](https://play.google.com/store/apps/details?id=at.bitfire.davdroid).
 

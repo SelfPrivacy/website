@@ -4,7 +4,7 @@ linkTitle: "Architecture"
 weight: 5
 date: 2022-01-09
 description: >
-  How the project is organized and how it works.
+  How the project is organized and how it works
 ---
 
 Yes, you could use kubernetes. But why when immutability is ensured by NixOS?
@@ -13,7 +13,7 @@ Yes, you could use kubernetes. But why when immutability is ensured by NixOS?
 
 **Server side (backend):** [NixOS](https://nixos.org/) + [Python](https://www.python.org/). NixOS was chosen because of its reproducibility, python because of its versatility and popularity.
 
-# Service providers
+## Service providers
 **We do not get paid by any service providers!** We are not affiliated with them in any way. We chose them purely for professional reasons. But we do not exclude partnership in the future.
 
 ### Hosting

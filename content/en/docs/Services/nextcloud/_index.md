@@ -103,7 +103,7 @@ How to set up synchronization for contacts and calendar? Instructions for differ
 
 - [Thunderbird](https://docs.nextcloud.com/server/latest/user_manual/en/groupware/sync_thunderbird.html)
 
-# How to Synchronize Nextcloud with an Android Smartphone?
+## How to Synchronize Nextcloud with an Android Smartphone?
 
 1. Download the [DAVx⁵ app](https://www.davx5.com/download/) on your Android device from [F-Droid](https://f-droid.org/de/packages/at.bitfire.davdroid/) or the [Google Play Store](https://play.google.com/store/apps/details?id=at.bitfire.davdroid).
 
