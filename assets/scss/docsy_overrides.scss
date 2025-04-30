@@ -332,3 +332,8 @@ li:has(input[type="checkbox"]) {
 .td-page-meta a {
     height: unset;
 }
+
+.td-navbar .navbar-brand svg {
+    height: unset !important;
+    max-height: 30px;
+}
