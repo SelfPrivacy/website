@@ -364,6 +364,7 @@ nav.navbar {
     color: $gray;
     &.active {
       background-color: $bg-color;
+      font-weight: bold;
     }
     &:hover {
       background-color: $gray;
