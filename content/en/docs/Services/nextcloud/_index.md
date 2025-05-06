@@ -11,21 +11,14 @@ Collaboration means file storage, document management, video conferencing, share
 We choose [Nextcloud](https://nextcloud.com/) - free software for convenient scheduling and file storage.
 
 - [Official project website](https://nextcloud.com/)
+- [Documentation](https://nextcloud.com/support/)
+- [Source code (Github)](https://github.com/nextcloud)
 
-## Authentication
-
-When creating a server, `admin` Nextcloud user is created with the password you've used for
-your primary user.
-
-To add new users,
-
-1. go to the user administration panel, on the web interface of your Nextcloud.
-
-{{< imgproc nextcloud1 Fill "1275x853" />}}
-
-2. Click the New User button.
-
-{{< imgproc nextcloud2 Fill "1278x415" />}}
+<details>
+  <summary>For servers created before 25.04.2025</summary>
+  When creating a server, `admin` Nextcloud user is created with the password you've used for
+  your primary user.
+</details>
 
 ## About SSO integration
 
@@ -33,9 +26,11 @@ To add new users,
 - If you grant SSO account admin rights, it will have admin rights in Nextcloud
 - SSO users with usernames that didn’t exist in Nextcloud before, won’t have an option to set a password in Nextcloud. In other words, SSO will be the only possible login method for these accounts
 
+For details, [what is SSO and how to use it?](https://selfprivacy.org/blog/2025/04/25/version-0.13.0-release/)
+
 ## Recommended clients
 
-- WEB interface: available after [setting up the SelfPrivacy server]({{< ref "docs/Getting started/_index.md" >}}), at `https://cloud.YOUR.DOMAIN`
+- WEB-interface: available after [setting up the SelfPrivacy server]({{< ref "docs/Getting started/_index.md" >}}), at `https://cloud.YOUR.DOMAIN`
 - [Official application](https://nextcloud.com/install/#install-clients) (GNU/Linux, Windows, macOS, Android, iOS)
 
 ## FAQ

@@ -13,7 +13,8 @@ The best solution is to use **your** mail server for [Delta.Chat](https://delta.
 If your conversation partner doesn't use Delta.Chat, it will be just an ordinary email correspondence for him.
 
 - [Official project website](https://delta.chat)
-
+- [FAQ](https://delta.chat/en/help)
+- [Source code (Github)](https://github.com/deltachat/)
 
 ## Recommended clients
 - [Official client](https://delta.chat/en/download) (GNU/Linux, Android, Windows, macOS, iOS)

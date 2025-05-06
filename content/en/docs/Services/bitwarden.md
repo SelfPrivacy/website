@@ -11,6 +11,8 @@ Information security experts recommend using complex passwords and creating a un
 [Bitwarden](https://bitwarden.com/open-source/) can be downloaded and configured on your server, which is what we use as part of the SelfPrivacy project. Unlike other free (like freedom) password managers, Bitwarden provides easy synchronization of one database between all devices.
 
 - [Official project website](https://bitwarden.com/open-source/)
+- [Documentation](https://bitwarden.com/help/)
+- [Source code (Github)](https://github.com/bitwarden/)
 
 ## Recommended clients
 - WEB-interface: available after [setting up the SelfPrivacy server]({{< ref "docs/Getting started/_index.md" >}}), at `https://password.YOUR.DOMAIN`
