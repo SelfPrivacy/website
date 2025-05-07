@@ -1,6 +1,6 @@
 ---
 title: "E-mail"
-date: 2023-01-11T17:10:29+03:00
+date: 2025-05-03T20:00:00+04:00
 weight: 1
 description: >
   Self-hosted e-mail service
@@ -8,11 +8,14 @@ description: >
 
 E-mail is a time-tested protocol that needs no introduction. A personal mail server will provide special privacy for all correspondence and is useful for registering in online services and personal correspondence, especially for [Delta.Chat]({{< ref "delta-chat.md" >}}).
 
-## Authentication
+## About SSO integration
 
-Users from the "users" tab of your app are used.
+- E-mail passwords management, with a quick setup button for Delta Chat availeble at `https://api.YOUR.DOMAIN`. There will be a self-service portal for your users
+- To log in, use your full email address (including the domain) as your username
 
-### Connection configuration
+For details, [what is SSO and how to use it?](https://selfprivacy.org/blog/2025/04/25/version-0.13.0-release/)
+
+## Connection configuration
 
 Login must the username with the domain. For example, `user@domain.tld`.
 
