@@ -3,7 +3,7 @@ title: "Bitwarden"
 date: 2023-01-11T18:09:37+03:00
 weight: 7
 description: >
-  Your password manager
+  Password manager
 ---
 
 Information security experts recommend using complex passwords and creating a unique one for each account. Even three or four passwords are difficult to remember, so people often use the same password or similar ones. A password manager solves this problem: it generates complex passwords and stores them in a convenient form.
