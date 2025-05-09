@@ -3,7 +3,7 @@ title: "Forgejo"
 date: 2025-05-03T20:00:00+04:00
 weight: 3
 description: >
-  Forgejo is a self-hosted Git service forked from Gitea
+   Git service forked from Gitea
 ---
 
 In the age of computer technology, a lot of people deal with program code or configs. The version control system Git is widely used in order not to get confused with them. You can often find links to centralized git-hosting where the security (and sometimes privacy) of the code is questionable.
