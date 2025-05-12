@@ -1,6 +1,6 @@
 ---
 title: "Nextcloud"
-date: 2023-01-11T17:08:23+03:00
+date: 2025-05-03T20:00:00+04:00
 weight: 2
 description: >
   Swiss knife in the business of working together
@@ -11,38 +11,27 @@ Collaboration means file storage, document management, video conferencing, share
 We choose [Nextcloud](https://nextcloud.com/) - free software for convenient scheduling and file storage.
 
 - [Official project website](https://nextcloud.com/)
+- [Documentation](https://nextcloud.com/support/)
+- [Source code (Github)](https://github.com/nextcloud)
 
-## Authentication
+<details>
+  <summary>For servers created before 25.04.2025</summary>
+  When creating a server, `admin` Nextcloud user is created with the password you've used for
+  your primary user.
+</details>
 
-When creating a server, `admin` Nextcloud user is created with the password you've used for
-your primary user.
+## About SSO integration
 
-To add new users,
+- If the SSO account has the same username as an account previously created on Nextcloud, they will be merged. You will be able to log in using both SSO and old username/password. In other words, SSO becomes a secondary login method for these accounts.
+- If you grant SSO account admin rights, it will have admin rights in Nextcloud
+- SSO users with usernames that didn’t exist in Nextcloud before, won’t have an option to set a password in Nextcloud. In other words, SSO will be the only possible login method for these accounts
 
-1. go to the user administration panel, on the web interface of your Nextcloud.
-
-{{< imgproc nextcloud1 Fill "1275x853" />}}
-
-2. Click the New User button.
-
-{{< imgproc nextcloud2 Fill "1278x415" />}}
+For details, [what is SSO and how to use it?](https://selfprivacy.org/blog/2025/04/25/version-0.13.0-release/)
 
 ## Recommended clients
 
-- WEB interface: available after [setting up the SelfPrivacy server]({{< ref "docs/Getting started/_index.md" >}}), at `https://cloud.YOUR.DOMAIN`
+- WEB-interface: available after [setting up the SelfPrivacy server]({{< ref "docs/Getting started/_index.md" >}}), at `https://cloud.YOUR.DOMAIN`
 - [Official application](https://nextcloud.com/install/#install-clients) (GNU/Linux, Windows, macOS, Android, iOS)
-
-## How to reset the admin password
-
-To follow the steps below, you'll need to connect to the server via SSH with administrative rights. A basic understanding of the command line is beneficial ;)
-
-For detailed connection instructions, [click here](https://selfprivacy.org/docs/how-to-guides/root_ssh/).
-
-After connecting, enter the following command:
-
-```nextcloud-occ user:resetpassword admin```
-
-You will prompted for a new password, the characters will be hidden.
 
 ## FAQ
 
@@ -81,7 +70,7 @@ We do not recommend it. The encryption keys are stored on the server, which make
 3. You will be taken to the app store, go to the "Organization" category and find the "Calendar" app.
 
 4. Click "Download and enable".
-  
+
 {{< imgproc nextcloud_add_contact4 Fill "1275x1169" />}}
 
 5. You now have another new item in the menu.
