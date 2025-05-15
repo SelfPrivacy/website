@@ -18,10 +18,12 @@ In addition to core features like due-date reminders and recurring tasks, it pro
 - [Source code (Github)](https://github.com/go-vikunja)
 
 ## About SSO integration
+
 - Users can only log in via SSO
 
 For details, [what is SSO and how to use it?](https://selfprivacy.org/blog/2025/04/25/version-0.13.0-release)
 
 ## Recommended clients
+
 - **WEB-interface**: Accessible after installation at `https://vikunja.YOUR.DOMAIN`
 - **[Tasks.org](https://tasks.org)**: Android app that can sync with Vikunja via CalDAV
