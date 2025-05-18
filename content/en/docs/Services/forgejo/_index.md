@@ -3,15 +3,17 @@ title: "Forgejo"
 date: 2025-05-03T20:00:00+04:00
 weight: 3
 description: >
-  Forgejo is a self-hosted Git service forked from Gitea
+  Forgejo is a Git server with a web GUI, forked from Gitea
 ---
 
-In the age of computer technology, a lot of people deal with program code or configs. The version control system Git is widely used in order not to get confused with them. You can often find links to centralized git-hosting where the security (and sometimes privacy) of the code is questionable.
+**[Forgejo](https://forgejo.org/) is a collaboration platform for Git repositories with a web GUI.**
 
-Owning your own git hosting allows you to store personal files on a private server. One of the best free (as freedom) git-hosting sites is - [Forgejo](https://forgejo.org/). It has all the necessary functionality and a convenient web interface.
+Git is a feature-rich version control system that tracks changes in code and text files over time, widely used by programmers. For details, see [what is Git?](https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F)
+
+{{< imgproc forgejo Fill "1278x746" />}}
 
 - [Official project website](https://forgejo.org/)
-- [Demo](https://try.next.forgejo.org/)
+- [Demo (requires registration)](https://try.next.forgejo.org/)
 - [Documentation](https://forgejo.org/docs/latest/)
 - [Source code (Codeberg)](https://codeberg.org/forgejo/forgejo)
 

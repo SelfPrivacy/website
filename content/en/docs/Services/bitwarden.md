@@ -1,6 +1,6 @@
 ---
 title: "Bitwarden"
-date: 2023-01-11T18:09:37+03:00
+date: 2025-05-07T03:00:00+04:00
 weight: 7
 description: >
   Your password manager

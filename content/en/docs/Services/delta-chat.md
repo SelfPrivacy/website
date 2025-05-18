@@ -1,6 +1,6 @@
 ---
 title: "Delta.Chat"
-date: 2023-01-11T17:15:31+03:00
+date: 2025-05-07T03:00:00+04:00
 weight: 4
 description: >
   E-mail-based messenger with end-to-end encryption
