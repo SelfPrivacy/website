@@ -20,7 +20,7 @@ E-mail — проверенный временем протокол, не нуж
 
 SMTP Server: `ваш.домен`
 
-SMTP порт: `587`
+SMTP порт: `465`
 
 Тип подключения: `STARTLS`
 
@@ -30,7 +30,7 @@ SMTP порт: `587`
 
 IMAP Server: `ваш.домен`
 
-IMAP порт: `143`
+IMAP порт: `993`
 
 Тип подключения: `STARTLS`
 
@@ -38,7 +38,7 @@ IMAP порт: `143`
 
 ## Рекомендуемые E-mail клиенты
 
-- WEB-интерфейс "Roundcube": можно включить после [настройки сервера SelfPrivacy]({{< ref "docs/Getting started/_index.md" >}}). Он будет доступен по адресу `https://webmail.ВАШ.ДОМЕН`
+- WEB-интерфейс "Roundcube": можно включить после [настройки сервера SelfPrivacy]({{< ref "docs/Getting started/_index.md" >}}). Он будет доступен по адресу `https://roundcube.ВАШ.ДОМЕН`
 (В качестве логина используйте **полный** адрес электронной почты: ```ваш_юзернейм@ваш.домен```)
 - [FairEmail](https://f-droid.org/packages/eu.faircode.email/) (Android)
 - [Mozilla Thunderbird](https://www.thunderbird.net) (GNU/Linux, Windows, MacOS)
