@@ -362,13 +362,24 @@ nav.navbar {
   padding: 3rem 0rem 0rem;
   .nav-item .nav-link {
     color: $gray;
+    @include media-breakpoint-down(md) {
+      color: $gray-text;
+    }
     &.active {
       background-color: $bg-color;
       font-weight: bold;
+      @include media-breakpoint-down(md) {
+        background-color: $gray;
+        color: $primary;
+      }
     }
     &:hover {
       background-color: $gray;
       color: $primary;
+      @include media-breakpoint-down(md) {
+        background-color: $primary;
+        color: $gray;
+      }
     }
   }
   @include media-breakpoint-down(md) {
