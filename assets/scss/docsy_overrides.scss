@@ -3,8 +3,17 @@
 ul.ul-2>.td-sidebar-nav__section-title a {
     color: white !important;
     font-weight: 400;
-    padding-left: 5rem !important;
 
+    span {
+        margin-left: 5rem;
+        margin-right: 2rem;
+    }
+
+    @include media-breakpoint-down(xl) {
+        span {
+            margin-left: 2rem;
+        }
+    }
     &:hover {
         background-color: $gray;
         color: $primary !important;
@@ -25,7 +34,15 @@ ul.ul-2>.td-sidebar-nav__section-title a {
 }
 
 .td-sidebar-nav__section-title.td-sidebar-nav__section>a {
-    padding: .3rem 3rem !important;
+    padding: .3rem 0 !important;
+    span {
+        margin-left: 3rem
+    }
+    @include media-breakpoint-down(xl) {
+        span {
+            margin-left: 1rem;
+        }
+    }
 }
 
 ul.ul-0 li a.tree-root,
@@ -72,6 +89,9 @@ h5.taxonomy-title {
 
 .td-sidebar form {
     padding: 0 2rem;
+    @include media-breakpoint-down(md) {
+        padding: 1rem 2rem;
+    }
     & > .td-breadcrumbs > ol > li {
         color: $gray !important;
         &>a {
@@ -323,6 +343,9 @@ li:has(input[type="checkbox"]) {
     padding-inline-start: 2rem;
     background-color: $primary;
     width: 100%;
+    @include media-breakpoint-down(md) {
+        background-color: $dark;
+    }
 }
 
 .td-page-meta__lastmod {
