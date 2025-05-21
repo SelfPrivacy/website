@@ -3,16 +3,14 @@ title: "Bitwarden"
 date: 2025-05-07T03:00:00+04:00
 weight: 7
 description: >
-  Password manager
+  The password manager
 ---
 
 **[Bitwarden](https://bitwarden.com/open-source/) is a password manager with end-to-end encryption and multi-device access.**
 
 Information security experts recommend using complex passwords and creating a unique one for each account. Even three or four passwords are difficult to remember, so people often use the same password or similar ones. A password manager solves this problem: it generates complex passwords and stores them in a convenient form.
 
-Unlike other free (like freedom) password managers, Bitwarden provides easy synchronization of one database between all devices.
-
-{{< imgproc bitwarden Fill "1295x663" />}}
+Unlike [KeePass](https://keepassxc.org/) password manager, Bitwarden provides easy synchronization of one database between all devices.
 
 - [Official project website](https://bitwarden.com/open-source/)
 - [Documentation](https://bitwarden.com/help/)

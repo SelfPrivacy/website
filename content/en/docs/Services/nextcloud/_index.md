@@ -8,8 +8,6 @@ description: >
 
 **[Nextcloud](https://nextcloud.com/) is a file storage, calendar, task manager, contacts, notes, music, gallery, and a whole bunch of other features, all with collaborative work functionality.**
 
-{{< imgproc nextcloud Fill "1580x897" />}}
-
 - [Official project website](https://nextcloud.com/)
 - [Documentation](https://nextcloud.com/support/)
 - [Source code (Github)](https://github.com/nextcloud)

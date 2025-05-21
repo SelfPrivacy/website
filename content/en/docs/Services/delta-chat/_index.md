@@ -11,8 +11,6 @@ description: >
 Delta.Chat will use [your mail server set up](/docs/Services/email/) by SelfPrivacy.
 If your conversation partner doesn't use Delta.Chat, it will be just an ordinary email correspondence for him.
 
-{{< imgproc delta_chat Fill "1144x833" />}}
-
 - [Official project website](https://delta.chat)
 - [FAQ](https://delta.chat/en/help)
 - [Source code (Github)](https://github.com/deltachat/)
