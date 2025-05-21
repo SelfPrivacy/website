@@ -6,7 +6,7 @@ description: >
   Password manager
 ---
 
-[Bitwarden](https://bitwarden.com/open-source/) is a password manager with end-to-end encryption and multi-device access.
+**[Bitwarden](https://bitwarden.com/open-source/) is a password manager with end-to-end encryption and multi-device access.**
 
 Information security experts recommend using complex passwords and creating a unique one for each account. Even three or four passwords are difficult to remember, so people often use the same password or similar ones. A password manager solves this problem: it generates complex passwords and stores them in a convenient form.
 
