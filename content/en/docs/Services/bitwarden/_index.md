@@ -3,18 +3,23 @@ title: "Bitwarden"
 date: 2025-05-07T03:00:00+04:00
 weight: 7
 description: >
-  Your password manager
+  Password manager
 ---
+
+[Bitwarden](https://bitwarden.com/open-source/) is a password manager with end-to-end encryption and multi-device access.
 
 Information security experts recommend using complex passwords and creating a unique one for each account. Even three or four passwords are difficult to remember, so people often use the same password or similar ones. A password manager solves this problem: it generates complex passwords and stores them in a convenient form.
 
-[Bitwarden](https://bitwarden.com/open-source/) can be downloaded and configured on your server, which is what we use as part of the SelfPrivacy project. Unlike other free (like freedom) password managers, Bitwarden provides easy synchronization of one database between all devices.
+Unlike other free (like freedom) password managers, Bitwarden provides easy synchronization of one database between all devices.
+
+{{< imgproc bitwarden Fill "1295x663" />}}
 
 - [Official project website](https://bitwarden.com/open-source/)
 - [Documentation](https://bitwarden.com/help/)
 - [Source code (Github)](https://github.com/bitwarden/)
 
 ## Recommended clients
+
 - WEB-interface: available after [setting up the SelfPrivacy server]({{< ref "docs/Getting started/_index.md" >}}), at `https://password.YOUR.DOMAIN`
 - [Official client](https://bitwarden.com/download/) (GNU/Linux, Windows, macOS, Android, iOS)
 

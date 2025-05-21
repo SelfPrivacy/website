@@ -22,8 +22,8 @@ Git is a feature-rich version control system that tracks changes in code and tex
     Be careful, the first account registered on your instance, gets admin rights.
 </details>
 
-
 ## About SSO integration
+
 - Users can only log in via SSO
 - Old accounts can still be accessed if you create a SSO user with the same username
 - If an SSO account is granted admin rights, it will also have admin rights in Forgejo
@@ -31,6 +31,7 @@ Git is a feature-rich version control system that tracks changes in code and tex
 For details, [what is SSO and how to use it?](https://selfprivacy.org/blog/2025/04/25/version-0.13.0-release/)
 
 ## Recommended clients
+
 - WEB-interface: available after [setting up the SelfPrivacy server]({{< ref "docs/Getting started/_index.md" >}}), at `https://git.YOUR.DOMAIN`
 - [Official console git client](https://git-scm.com/downloads) (GNU/Linux, Windows, macOS, *unix)
 

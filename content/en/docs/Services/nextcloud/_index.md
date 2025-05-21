@@ -3,12 +3,12 @@ title: "Nextcloud"
 date: 2025-05-03T20:00:00+04:00
 weight: 2
 description: >
-  Swiss knife in the business of working together
+  Cloud file storage, swiss knife in the business of working together
 ---
 
-Collaboration means file storage, document management, video conferencing, shared event calendars, and things like that. As a rule, people tend to trust personal life and business to third-party services. However, there is an option to keep it all on your own server.
+**[Nextcloud](https://nextcloud.com/) is a file storage, calendar, task manager, contacts, notes, music, gallery, and a whole bunch of other features, all with collaborative work functionality.**
 
-We choose [Nextcloud](https://nextcloud.com/) - free software for convenient scheduling and file storage.
+{{< imgproc nextcloud Fill "1580x897" />}}
 
 - [Official project website](https://nextcloud.com/)
 - [Documentation](https://nextcloud.com/support/)

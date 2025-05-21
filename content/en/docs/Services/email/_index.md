@@ -8,6 +8,8 @@ description: >
 
 E-mail is a time-tested protocol that needs no introduction. A personal mail server will provide special privacy for all correspondence and is useful for registering in online services and personal correspondence, especially for [Delta.Chat]({{< ref "delta-chat.md" >}}).
 
+{{< imgproc roundcube Fill "1170x653" />}}
+
 ## About SSO integration
 
 - E-mail passwords management, with a quick setup button for Delta Chat availeble at `https://api.YOUR.DOMAIN`. There will be a self-service portal for your users
