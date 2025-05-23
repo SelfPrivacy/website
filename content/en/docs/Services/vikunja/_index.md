@@ -12,8 +12,6 @@ Vikunja supports hierarchical organization of projects with subprojects and offe
 
 In addition to core features like due-date reminders and recurring tasks, it provides the ability to split tasks into subtasks, assign labels, save filters, link tasks via relations, and CalDAV integration for calendar synchronization.
 
-{{< imgproc vikunja Fill "1149x488" />}}
-
 - [Official project website](https://vikunja.io/)
 - [Demo without sign-up](https://try.vikunja.io/demo-account-create/)
 - [Documentation](https://vikunja.io/docs/)

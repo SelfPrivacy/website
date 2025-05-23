@@ -1,25 +1,40 @@
 ---
-title: "Bitwarden"
+title: "Vaultwarden"
 date: 2025-05-07T03:00:00+04:00
 weight: 7
 description: >
-  The password manager
+  The password manager, compatible with Bitwarden clients
 ---
 
-**[Bitwarden](https://bitwarden.com/open-source/) is a password manager with end-to-end encryption and multi-device access.**
+**[Vaultwarden](https://github.com/dani-garcia/vaultwarden) is a password manager with end-to-end encryption and multi-device synchronization. Written as a free (as freedom) alternative backend server for Bitwarden clients.**
 
-Information security experts recommend using complex passwords and creating a unique one for each account. Even three or four passwords are difficult to remember, so people often use the same password or similar ones. A password manager solves this problem: it generates complex passwords and stores them in a convenient form.
+#### Why you need to use password manager?
+Information security experts recommend using complex passwords and creating a unique one for each account. Even three or four passwords are difficult to remember, so people often use the same password or similar ones. A password manager solves this problem: it generates complex passwords and stores them in a convenient form. It can also be used with automatic password filling via a browser extension.
 
-Unlike [KeePass](https://keepassxc.org/) password manager, Bitwarden provides easy synchronization of one database between all devices.
+#### Why Vaultwarden server and Bitwarden clients?
+There is a popular password manager called Bitwarden. The Bitwarden team develops the server and clients.
+Bitwarden’s server code is not free software; its source is available. [What the difference?](https://www.geeksforgeeks.org/difference-between-free-software-and-open-source-software).
+Moreover, many useful features such as item sharing with more than two users, advanced two-factor authentication options, and organization management are only available on the paid tiers.
 
-- [Official project website](https://bitwarden.com/open-source/)
-- [Documentation](https://bitwarden.com/help/)
-- [Source code (Github)](https://github.com/bitwarden/)
+That's why we use an alternative server implementation called Vaultwarden. You can use Bitwarden clients with Vaultwarden server without any issues.
+
+```
+Vaultwarden                          Bitwarden
+    ||                                   ||
+    \/                                   \/
+  Server (SelfPrivacy instance) <--> Clients (Mobile app, Desktop)
+```
+
+- [Bitwarden clients documentation](https://bitwarden.com/help/)
+- [Bitwarden clients source code (Github)](https://github.com/bitwarden)
+
+- [Vaultwarden server documentation](https://github.com/dani-garcia/vaultwarden/wiki)
+- [Vaultwarden server source code (Github)](https://github.com/dani-garcia/vaultwarden)
 
 ## Recommended clients
 
 - WEB-interface: available after [setting up the SelfPrivacy server]({{< ref "docs/Getting started/_index.md" >}}), at `https://password.YOUR.DOMAIN`
-- [Official client](https://bitwarden.com/download/) (GNU/Linux, Windows, macOS, Android, iOS)
+- [Official Bitwarden clients](https://bitwarden.com/download/) (GNU/Linux, Windows, macOS, Android, iOS)
 
 ## Setting an admin token manually
 
