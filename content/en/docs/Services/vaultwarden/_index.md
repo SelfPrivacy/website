@@ -9,9 +9,11 @@ description: >
 **[Vaultwarden](https://github.com/dani-garcia/vaultwarden) is a password manager with end-to-end encryption and multi-device synchronization. Written as a free (as freedom) alternative backend server for Bitwarden clients.**
 
 #### Why you need to use password manager?
+
 Information security experts recommend using complex passwords and creating a unique one for each account. Even three or four passwords are difficult to remember, so people often use the same password or similar ones. A password manager solves this problem: it generates complex passwords and stores them in a convenient form. It can also be used with automatic password filling via a browser extension.
 
 #### Why Vaultwarden server and Bitwarden clients?
+
 There is a popular password manager called Bitwarden. The Bitwarden team develops the server and clients.
 Bitwarden’s server code is not free software; its source is available. [What the difference?](https://www.geeksforgeeks.org/difference-between-free-software-and-open-source-software).
 Moreover, many useful features such as item sharing with more than two users, advanced two-factor authentication options, and organization management are only available on the paid tiers.
