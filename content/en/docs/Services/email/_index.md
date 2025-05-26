@@ -21,6 +21,8 @@ For details, [what is SSO and how to use it?](https://selfprivacy.org/blog/2025/
 
 Login must the username with the domain. For example, `user@domain.tld`.
 
+**The email account password must be set separately on the following page: `https://api.YOUR.DOMAIN`.**
+
 #### Incoming server: IMAP
 
 Protocol: `IMAP`
