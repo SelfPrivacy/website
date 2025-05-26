@@ -8,6 +8,8 @@ description: >
 
 E-mail is a time-tested protocol that needs no introduction. A personal mail server will provide special privacy for all correspondence and is useful for registering in online services and personal correspondence, especially for [Delta.Chat]({{< ref "delta-chat.md" >}}).
 
+**Important!** [**Provider may be blocking email sending.**](#sending-email-does-not-work)
+
 ## About SSO integration
 
 - E-mail passwords management, with a quick setup button for Delta Chat availeble at `https://api.YOUR.DOMAIN`. There will be a self-service portal for your users
@@ -19,29 +21,35 @@ For details, [what is SSO and how to use it?](https://selfprivacy.org/blog/2025/
 
 Login must the username with the domain. For example, `user@domain.tld`.
 
-#### SMTP
+#### Incoming server: IMAP
 
-SMTP Server: `your.domain`
+Protocol: `IMAP`
 
-SMTP Port: `587`
+Hostname / IMAP Server: `your.domain`
 
-Authentication: `STARTLS`
+Port / IMAP Port: `993`
+
+Connection security: `SSL/TLS`
+
+Authentication method: `Normal password`
 
 Username: `your_username@your.domain` (your full email address)
 
-#### IMAP
+#### Outgoing server: SMTP
 
-IMAP Server: `your.domain`
+Hostname / SMTP Server: `your.domain`
 
-IMAP Port: `143`
+Port / SMTP Port: `465`
 
-Authentication: `STARTLS`
+Connection security: `SSL/TLS`
+
+Authentication method: `Normal password`
 
 Username: `your_username@your.domain` (your full email address)
 
 ## Recommended E-mail Clients
 
-- WEB-interface "Roundcube": can be enabled after [setting up the SelfPrivacy server]({{< ref "docs/Getting started/_index.md" >}}). It will be accessible at `https://webmail.YOUR.DOMAIN`
+- WEB-interface "Roundcube": can be enabled after [setting up the SelfPrivacy server]({{< ref "docs/Getting started/_index.md" >}}). It will be accessible at `https://roundcube.YOUR.DOMAIN`
 (Use **full** email address as login: ```your_username@your.domain```)
 - [FairEmail](https://f-droid.org/packages/eu.faircode.email/) (Android)
 - [Mozilla Thunderbird](https://www.thunderbird.net) (GNU/Linux, Windows, MacOS)
