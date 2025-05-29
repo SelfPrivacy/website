@@ -3,7 +3,7 @@ title: "Forgejo"
 date: 2025-05-03T20:00:00+04:00
 weight: 3
 description: >
-  Forgejo is a Git server with a web GUI, forked from Gitea
+  Git service forked from Gitea
 ---
 
 **[Forgejo](https://forgejo.org/) is a collaboration platform for Git repositories with a web GUI.**
