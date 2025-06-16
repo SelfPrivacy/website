@@ -184,7 +184,7 @@ We do not need a token for your domain registrar. But we need a DNS provider tok
 ### If you have chosen deSEC: How to get a token
 
 1. Log in [here](https://desec.io/login).
-  
+
 2. Go to the [Domains page](https://desec.io/domains).
 
 3. Go to the **Token management** tab.
@@ -257,13 +257,19 @@ The instructions for obtaining a token for DigitalOcean DNS are similar to those
 
 {{< video src="do" muted="true" autoplay="true" loop="true" >}}
 
-1. Go to [this link](https://cloud.digitalocean.com/account/) and log in to the previously created account.
+1. Go to [this link](https://cloud.digitalocean.com/projects) and log in to the previously created account.
 
 2. In the left menu, go to the **API** page - the last item at the very bottom.
 
 3. Click **Generate New Token** in the **Personal Access Tokens** menu.
 
-4. **Copy the token**.
+4. Set **Expiration** to **No expire**.
+
+5. Set **Scopes** to **Full Access**.
+
+6. Click **Generate Token**.
+
+7. **Copy the token**.
 
 {{% /tab %}}
 
