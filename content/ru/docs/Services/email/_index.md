@@ -56,8 +56,8 @@ E-mail — проверенный временем протокол, не нуж
 - [FairEmail](https://f-droid.org/packages/eu.faircode.email/) (Android)
 - [Mozilla Thunderbird](https://www.thunderbird.net) (GNU/Linux, Windows, MacOS)
 
-Пример конфигурации для [Mozilla Thunderbird](https://www.thunderbird.net)
-{{< imgproc thunderbird Fill "1000x950" />}}
+Пример конфигурации для [Mozilla Thunderbird](https://www.thunderbird.net). Не забудьте нажать кнопку "re-test" после ввода правильной конфигурации.
+{{< imgproc thunderbird Fill "1004x1183" />}}
 
 ## Что используем для электронной почты?
 
