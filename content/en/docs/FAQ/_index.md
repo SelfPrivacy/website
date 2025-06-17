@@ -47,7 +47,7 @@ No, we do not make money from users. We have no agreements with ISPs, nor do we 
 
 We are a non-profit project and do not make money from our users. Our main sponsor is the European fund [NLnet](https://nlnet.nl). Here is [our project page on the fund's website](https://nlnet.nl/project/SelfPrivacy/).
 
-We are also supported by the fund [Privacy Accelerator](https://privacyaccelerator.org/) and your [donations]({{< relref "/docs/About us/donations" >}}).
+We are also supported by the fund [Privacy Accelerator](https://privacyaccelerator.org/) and your [donations]({{< ref "/about/donations" >}}).
 
 ## What's the point of a non-profit project?
 

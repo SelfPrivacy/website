@@ -1,4 +1,5 @@
 ---
+type: "docs"
 title: "Donations"
 date: 2023-04-23
 weight: 4

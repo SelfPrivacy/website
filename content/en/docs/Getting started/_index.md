@@ -9,47 +9,45 @@ aliases:
 ---
 
 ## How it works
-Self-hosting is "independent server hosting" or "hosting yourself". This is when you install free alternatives on your own or rented servers (VPS) instead of using something like Google. This software is often more functional, private and secure.
+Self-hosting is when you install free alternatives on your own or rented servers (VPS) instead of using something like Google. This software is often more functional, private and secure.
 
 Self-hosting can be troublesome even for experienced users.
 
 The SelfPrivacy application is, roughly speaking, a set of instructions that change something in the server.
 <!-- сюда бы инфографику -->
-SelfPrivacy consists of two parts:
+### SelfPrivacy consists of two parts:
 - [a backend daemon running on your server](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-rest-api)
 - [app interface](https://git.selfprivacy.org/SelfPrivacy/selfprivacy.org.app)
 
-SelfPrivacy tries to simplify self-hosting by automating some steps:
 
-- Setting up a domain for the applications
+### SelfPrivacy automates these steps:
+
+#### Setting up a domain for the applications
 
   Once you have configured your domain and copied the API key into the SelfPrivacy application — your domain is managed completely automatically:
 
   - Records are created for all services;
   - Updated if necessary;
 
-- Configuring a TLS certificate;
+#### Configuring a TLS certificate
 
-  Security of communication with your server is ensured by TLS ≥ v.1.2, like in banks. For this purpose SelfPrivacy uses a certificate from [Let's Encrypt](https://letsencrypt.org/), the world's most popular provider trusted by millions of web portals.
+  SelfPrivacy uses a certificate from [Let's Encrypt](https://letsencrypt.org/), the world's most popular provider trusted by millions of web portals. Security of communication with your server is ensured by TLS ≥ v.1.2, like in banks.
 
-- Not missing critical security updates;
+#### Not missing critical security updates
 
-  A once-configured server is not completely secure. Over time, bugs may appear in the services, and the server becomes susceptible to hacking. Unfortunately, this is not such a rare occurrence. That's why responsible IT professionals regularly update their servers. SelfPrivacy does it for you.
-
-  - System updates;
-  - Major NixOS releases;
+  A once-configured server is not completely secure. Over time, bugs may appear in the services, and the server becomes susceptible to hacking. Responsible people regularly update their servers. SelfPrivacy updates the server too. This includes system updates and major NixOS releases.
 
   SelfPrivacy server daemon also needs to be updated when we add new functionality or fix bugs. Updating often happens automatically, but sometimes you have to manually confirm a system configuration update to make the new features work.
 
   Application installed from the repository (such as F-Droid or Google Play) updates automatically.
 
-- Making regular backups;
+#### Making regular backups
 
   Backups allow you to both repair broken servers and migrate from one server to another. All backups are encrypted, under the hood we use Restic. Each service's data is backed up individually.
 
   Backups can also be done automatically at user-defined intervals.
 
-- Making sure there is enough free disk space and other resources;
+#### Making sure there is enough free disk space and other resources
 
   The application keeps track of the free space on the server disks and allows you to transfer data between them. If the partition is expandable, the app can automatically order more space after user confirmation.
 
@@ -57,7 +55,7 @@ SelfPrivacy tries to simplify self-hosting by automating some steps:
 
   Through the application you can monitor the current resource consumption, and soon it will be possible to order an upgrade of the virtual machine.
 
-- Managing service users;
+#### Managing service users
 
   Each service has its own administrator interface that allows you to manage users. However, we are working to integrate this functionality into the application and automatically create users from a common list.
 
@@ -70,7 +68,7 @@ For security reasons, access to SelfPrivacy server administration via SSH is dis
 
 We are working to ensure that the general configuration of SelfPrivacy can be extended with your own Nix files, which will not interfere with automatic updates.
 
-## The system is very complex, why is it private?
+### The system is very complex, why is it private?
 - All transactions take place between your application, your server, and your service providers without SelfPrivacy being involved.
 - Your copy of SelfPrivacy App is completely autonomous and independent in managing your infrastructure. No information about your interactions with your infrastructure reaches SelfPrivacy.
 - All backups of your services leave your server in a fully encrypted form. You can read more about this in our [privacy policy]({{< ref "/privacy-policy/" >}}).
@@ -137,7 +135,6 @@ There is no clear answer to this question, because at the request of law enforce
 
 ### Hosting provider
 
-### Hosting
 Currently we only support [Hetzner](https://www.hetzner.com/) and [Digital Ocean](https://www.digitalocean.com/).
 
 Reasons we chose them:
@@ -400,7 +397,7 @@ The instructions for obtaining a token for DigitalOcean DNS are similar to those
 {{< /tabpane >}}
 
  ### Hosting provider
- ### How to get server provider token
+ #### How to get server provider token
 
 {{< tabpane text=true >}}
   {{% tab "Hetzner" %}}

@@ -1,4 +1,5 @@
 ---
+type: "docs"
 title: "Roadmap"
 linkTitle: "Roadmap"
 weight: 3
