@@ -56,8 +56,8 @@ Username: `your_username@your.domain` (your full email address)
 - [FairEmail](https://f-droid.org/packages/eu.faircode.email/) (Android)
 - [Mozilla Thunderbird](https://www.thunderbird.net) (GNU/Linux, Windows, MacOS)
 
-Configuration example for [Mozilla Thunderbird](https://www.thunderbird.net)
-{{< imgproc thunderbird Fill "1000x950" />}}
+Configuration example for [Mozilla Thunderbird](https://www.thunderbird.net). Don't forget to click the "re-test" button after you have entered the correct configuration.
+{{< imgproc thunderbird Fill "1004x1183" />}}
 
 ## What do we use as our email server?
 
