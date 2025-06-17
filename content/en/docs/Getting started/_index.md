@@ -1,35 +1,30 @@
 ---
-title: "Getting Started"
-linkTitle: "Getting Started"
+title: "Installation"
+linkTitle: "Installation"
 weight: 1
 description: >
   How do you deploy and set up SelfPrivacy server?
 aliases:
 - /en/second
+- /en/getting-started
 ---
 
-The SelfPrivacy server is created step by step within an hour. Sounds scary, but believe me,
-you don't need a PhD to do it. It's as easy as shopping in an e-shop.
 
-* Finding a passport and card with a balance of $10-15 and $5 per month
-* Registration of accounts
-* Domain purchasing
-* Connecting Domain to DNS Server
-* Generating tokens
-* Installation
-* Connecting to the services
+- блоки
+- сделать меньше блоков, убрать регистрацию
+- сделать сп овервью
+- оглавление
 
-**If you delegate this process to someone else, you will lose your privacy.**
-For 100% independence and control we recommend doing everything yourself.
+## Overview
 
-## Accounts registration
+The SelfPrivacy server is created step by step within an hour. It avalible only in cloud hosting.
 
-For stability, SelfPrivacy needs many accounts. We don't want to trust all the data to one company,
-so we'd rather distribute parts of the system to different places.
+To start you need this things:
+* Money on the card: $15 for start and ~ 5$ per month
+* Passport (optional): for provider KYC bypass. [Why?]()
 
-{{% alert title="Protecting accounts" color="warning" %}}
-**Systems are hacked through the weakest link.** To prevent accounts from being such a link, passwords must be different
-for each account and must be complex. `Qwerty123` or `VerySecurePassw0rd` are very bad passwords.
+{{% alert title="Use password managers" color="warning" %}}
+**Systems are hacked through the weakest link.** To prevent accounts from being such a link, passwords must be different for each account and must be complex. `Qwerty123` or `VerySecurePassw0rd` are very bad passwords.
 An example of a good password is a passphrase:
 
 ```expert repose postwar anytime glimpse freestyle liability effects```
@@ -45,43 +40,75 @@ However, you'll need to remember at least one — password from the password man
 
 {{% /alert %}}
 
+{{% alert title="Enable second factor" color="warning" %}}
+**Be sure to enable additional account protection — the second factor (MFA, 2FA).**
+Without this simple step, your data will not be safe.
+{{% /alert %}}
+
+## Guide steps
+
+1. **Domain**: purchasing and connecting it to DNS Server
+2. **Generate Tokens**: selfprivacy app use access tokens to manage your server
+3. **Aplication installation**
+
+**If you delegate this process to someone else, you can lose your privacy.**
+For independence and control we recommend doing everything yourself.
+
+---
+
+
 ### Accounts to create
 
-* [Hetzner](https://www.hetzner.com) or [DigitalOcean](https://www.digitalocean.com) — virtual hosting servers.
-Whichever one you choose, your data and SelfPrivacy services will live on it.
-* Any domain registrar, such as [Porkbun](https://porkbun.com) (cryptocurrency payments accepted), to purchase your personal address on the Internet — the domain that will point to the server.
 * For DNS server where your domain operates, choose from: [deSEC](https://desec.io/), [DigitalOcean DNS](https://docs.digitalocean.com/products/networking/dns/), or [CloudFlare](https://cloudflare.com) (not recommended).
 * [Backblaze](https://www.backblaze.com/) — an IaaS provider, for storing your encrypted backups.
 
 Registration is trivial, but sometimes account activation can take up to several days or require additional documents. Therefore, use real documents and fill everything out carefully.
 Providers protect themselves from spam this way, nothing personal :)
 
-**Be sure to enable additional account protection — the second factor (MFA, 2FA).**
-Without this simple step, your data will not be safe.
 
-I know it was hard, but now your data is better protected than 95% of users.
-You should be proud of yourself! I'm proud of you 🤗
+# Step 1: Domain
 
-## Purchasing a Domain
+**Domain — is a registered text name that points to a server hosting.** Wikipedia.org or SelfPrivacy.org is a domain.
 
-Enabled 2FA? Seriously! Let's move on to the interesting part!
+## 1.1: Purchasing a Domain
 
-**_Domain_ — it's a piece of the Internet that you can name.**
-The potential for creativity is enormous, you're allowed up to 63 characters +  several hundred variations of domain extension such as .com, .org, .icu, etc.
 
-Visit your domain registrar. As an example, we will use [Porkbun](https://porkbun.com).
 
-Select a domain. You could opt for something simple like your surname, such as _smith.live_ or _doe.health_, or go for something more creative like _oops-happens.shop_.
+### Chose a domain register
 
-### Recommendations
+Here are privacy first domain registers that **accepts crypto**. You can chose one from this list or find any another one.
+
+
+| Registrar | Jurisdiction | WHOIS Proxy* | Starting Price** | About Data Collection |
+|-----------|---------------|----------------|------------------------------|-----------------------------------------|
+| [Njalla](https://njal.la/) | 🇨🇷 Costa Rica entity (operated from 🇸🇪 Sweden / 🇰🇳 Nevis) | [**Yes**](https://njal.la/about/) | **$15-30** | Collects only an e-mail + payment TX-ID. [TOS](https://njal.la/tos/) |
+| [OrangeWebsite](https://orangewebsite.com/) | 🇮🇸 Iceland | **No** | **$15** | “We collect the **minimum amount of information**” and disclose only on Icelandic-court order. [Privacy Policy](https://orangewebsite.com/docs/privacy-policy.php) |
+| [Porkbun](https://porkbun.com/) | 🇺🇸 USA | **No** | **$1**  | Collects standard [ICANN](https://www.icann.org/resources/pages/welcome-2012-02-25-en) set + anti-fraud logs; **“we do _not_ sell or trade personal data”**. [Privacy Policy](https://porkbun.com/legal/agreement/privacy_policy) |
+| [Epik](https://epik.com/) | 🇺🇸 USA | **No** | **$10-15** | States limited collection. [Privacy Policy](https://www.epik.com/privacy/). In 2021 breach leaked 180 GB of customer data [Breach report](https://en.wikipedia.org/wiki/2021_Epik_data_breach) |
+
+*WHOIS proxy use provider’s contact details not your personal info.
+
+On most providers, when registering a domain, you must provide a real email and phone number, otherwise, your registration could be revoked.
+> [Njalla](https://njal.la/about/): For instance, when you register a domain name in our system, we can register with our own data. We will be the actual registrant of the domain -- it's not an ownership by proxy as found with all other providers. However, you will still have the full control over the domain name.
+
+**Always check the annual renewal price.
+
+As an example for guide, we will use [Porkbun](https://porkbun.com).
+
+
+### Chose a domain
+
+You're allowed up to create domain with 63 characters + several hundred variations of domain extension such as .com, .me, .love, .rocks etc. You could opt for something simple like your surname, such as _smith.me_, or go for something more creative like _science.lab_ or _inter.net_.
 
 * **Always check the annual renewal price,** as it can significantly exceed the initial purchase cost.
-* **A normal domain price is $8-10 per year.**
-* **When registering a domain, you must provide a real email and phone number, otherwise, your registration could be revoked.** If you can't renew the domain, the system will not function as intended.
+* **A normal domain price is $8-15 per year.**
 * **Choose a name that's easy to dictate over the phone and to put on a business card.**
-* **Did I mention 2FA?**
 
-## Connecting Domain to DNS Server
+
+
+## 1.2: Chose DNS server
+
+## 1.3: Connecting Domain to DNS Server
 
 {{< tabpane text=true >}}
   {{% tab "deSEC" %}}
@@ -150,7 +177,7 @@ You will get the nameservers, which will be needed in the next step.
 {{% /tab %}}
 {{< /tabpane >}}
 
-## Use the obtained nameservers with your registrar
+## 1.3 Use the obtained nameservers with your registrar
 
 DigitalOcean has a [good guide](https://docs.digitalocean.com/products/networking/dns/getting-started/dns-registrars/#instructions) for many popular registrars. Even if you are not using DigitalOcean for DNS, this guide can help you!
 
@@ -171,12 +198,18 @@ Here are the instructions for [Porkbun](https://porkbun.com), but you can use yo
 
 Within a few minutes or, in the worst case, up to two days, the settings will take effect.
 
-## Generating tokens
+---
+
+# Step 2: Generating tokens
 
 **_API tokens_ are almost the same as login and password, only for a program, not a person.**
 SelfPrivacy application uses them to manage services in all accounts instead of you. Convenient!
 
-We do not need a token for your domain registrar. But we need a DNS provider token to manage the domain.
+
+
+## 2.1: Generate DNS provider token
+
+To manage the domain. we need a DNS provider token not a domain registrar.
 
 {{< tabpane text=true >}}
   {{% tab "deSEC" %}}
@@ -271,6 +304,9 @@ The instructions for obtaining a token for DigitalOcean DNS are similar to those
 
 ### How to get server provider token
 
+* [Hetzner](https://www.hetzner.com) or [DigitalOcean](https://www.digitalocean.com) — virtual hosting servers.
+Whichever one you choose, your data and SelfPrivacy services will live on it.
+
 {{< tabpane text=true >}}
 
   {{% tab "Hetzner" %}}
@@ -324,15 +360,16 @@ We need the **API Tokens**. Click on it.
 
 {{< video src="Backblaze" muted="true" autoplay="true" autoplay="true" loop="true" >}}
 
-1. Visit the following [link](https://secure.backblaze.com/user_overview.htm) and log in to the previously created account.
+1. Visit the following [link](https://secure.backblaze.com/app_keys.htm) and log in to the previously created account. (Страница дает вам только залогинется в существующий аккаунт, не создать,)
 
-2. On the left side of the interface, select **App Keys** in the **B2 Cloud Storage** subcategory.
+2. Click on the blue **Generate New Master Application Key** button.
 
-3. Click on the blue **Generate New Master Application Key** button.
+3. Copy **keyID** and **applicationKey**.
 
-4. In the appeared pop-up window confirm the generation.
+**keyID**: 17bd5c965c64         **<-- Like this one**
 
-5. Copy **keyID** and **applicationKey**.
+**applicationKey**: 0047342ef1ab5da253d3e8fd **<-- And like this one**
+
 
 ---
 
