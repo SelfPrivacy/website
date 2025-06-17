@@ -169,8 +169,6 @@ You can choose any domain registrar you like to purchase your personal address o
 | [Njalla](https://njal.la/)                  | 🇨🇷 Costa Rica entity (operated from 🇸🇪 Sweden / 🇰🇳 Nevis) | [**Yes**](https://njal.la/about/) | **$15-30**         | Collects only an e-mail + payment TX-ID. [TOS](https://njal.la/tos/)                                                                                                                                                              |
 | [OrangeWebsite](https://orangewebsite.com/) | 🇮🇸 Iceland                                                | **No**                            | **$15**            | “We collect the **minimum amount of information**” and disclose only on Icelandic-court order. [Privacy Policy](https://orangewebsite.com/docs/privacy-policy.php)                                                                |
 | [Porkbun](https://porkbun.com/)             | 🇺🇸 USA                                                    | **No**                            | **$1**             | Collects standard [ICANN](https://www.icann.org/resources/pages/welcome-2012-02-25-en) set + anti-fraud logs; **“we do _not_ sell or trade personal data”**. [Privacy Policy](https://porkbun.com/legal/agreement/privacy_policy) |
-| [Epik](https://epik.com/)                   | 🇺🇸 USA                                                    | **No**                            | **$10-15**         | States limited collection. [Privacy Policy](https://www.epik.com/privacy/). In 2021 breach leaked 180 GB of customer data [Breach report](https://en.wikipedia.org/wiki/2021_Epik_data_breach)
-
 
 #### DNS provider
 
