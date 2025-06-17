@@ -123,8 +123,6 @@ Choose a name that's easy to dictate over the phone and to put on a business car
 
 <!-- ссылку -->
 
-## Service providers
-
 ### Pick the service providers
 **We do not get paid by any service providers!** We are not affiliated with them in any way. We chose them purely for professional reasons. But we do not exclude partnership in the future.
 
@@ -166,9 +164,15 @@ You can choose any domain registrar you like to purchase your personal address o
 
 - [Compare Prices of All Top-Level Domains](https://tld-list.com/)
 
-#### DNS provider
+| Registrar                                   | Jurisdiction                                              | WHOIS Proxy\*                     | Starting Price\*\* | About Data Collection                                                                                                                                                                                                             |
+| ------------------------------------------- | --------------------------------------------------------- | --------------------------------- | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Njalla](https://njal.la/)                  | 🇨🇷 Costa Rica entity (operated from 🇸🇪 Sweden / 🇰🇳 Nevis) | [**Yes**](https://njal.la/about/) | **$15-30**         | Collects only an e-mail + payment TX-ID. [TOS](https://njal.la/tos/)                                                                                                                                                              |
+| [OrangeWebsite](https://orangewebsite.com/) | 🇮🇸 Iceland                                                | **No**                            | **$15**            | “We collect the **minimum amount of information**” and disclose only on Icelandic-court order. [Privacy Policy](https://orangewebsite.com/docs/privacy-policy.php)                                                                |
+| [Porkbun](https://porkbun.com/)             | 🇺🇸 USA                                                    | **No**                            | **$1**             | Collects standard [ICANN](https://www.icann.org/resources/pages/welcome-2012-02-25-en) set + anti-fraud logs; **“we do _not_ sell or trade personal data”**. [Privacy Policy](https://porkbun.com/legal/agreement/privacy_policy) |
+| [Epik](https://epik.com/)                   | 🇺🇸 USA                                                    | **No**                            | **$10-15**         | States limited collection. [Privacy Policy](https://www.epik.com/privacy/). In 2021 breach leaked 180 GB of customer data [Breach report](https://en.wikipedia.org/wiki/2021_Epik_data_breach)
 
-<!-- таблица сравнение -->
+
+#### DNS provider
 
 Сhoose from:
 - [deSEC](https://desec.io/)
