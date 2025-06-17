@@ -8,13 +8,79 @@ aliases:
 - /en/second
 ---
 
-**Don't delegate this process to anyone else**. For more independence and control do everything yourself.
+## How it works
+Self-hosting is "independent server hosting" or "hosting yourself". This is when you install free alternatives on your own or rented servers (VPS) instead of using something like Google. This software is often more functional, private and secure.
+
+Self-hosting can be troublesome even for experienced users.
+
+The SelfPrivacy application is, roughly speaking, a set of instructions that change something in the server.
+<!-- сюда бы инфографику -->
+SelfPrivacy consists of two parts:
+- [a backend daemon running on your server](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-rest-api)
+- [app interface](https://git.selfprivacy.org/SelfPrivacy/selfprivacy.org.app)
+
+SelfPrivacy tries to simplify self-hosting by automating some steps:
+
+- Setting up a domain for the applications
+
+  Once you have configured your domain and copied the API key into the SelfPrivacy application — your domain is managed completely automatically:
+
+  - Records are created for all services;
+  - Updated if necessary;
+
+- Configuring a TLS certificate;
+
+  Security of communication with your server is ensured by TLS ≥ v.1.2, like in banks. For this purpose SelfPrivacy uses a certificate from [Let's Encrypt](https://letsencrypt.org/), the world's most popular provider trusted by millions of web portals.
+
+- Not missing critical security updates;
+
+  A once-configured server is not completely secure. Over time, bugs may appear in the services, and the server becomes susceptible to hacking. Unfortunately, this is not such a rare occurrence. That's why responsible IT professionals regularly update their servers. SelfPrivacy does it for you.
+
+  - System updates;
+  - Major NixOS releases;
+
+  SelfPrivacy server daemon also needs to be updated when we add new functionality or fix bugs. Updating often happens automatically, but sometimes you have to manually confirm a system configuration update to make the new features work.
+
+  Application installed from the repository (such as F-Droid or Google Play) updates automatically.
+
+- Making regular backups;
+
+  Backups allow you to both repair broken servers and migrate from one server to another. All backups are encrypted, under the hood we use Restic. Each service's data is backed up individually.
+
+  Backups can also be done automatically at user-defined intervals.
+
+- Making sure there is enough free disk space and other resources;
+
+  The application keeps track of the free space on the server disks and allows you to transfer data between them. If the partition is expandable, the app can automatically order more space after user confirmation.
+
+  When there are a lot of users or services, the server can start to slow down.
+
+  Through the application you can monitor the current resource consumption, and soon it will be possible to order an upgrade of the virtual machine.
+
+- Managing service users;
+
+  Each service has its own administrator interface that allows you to manage users. However, we are working to integrate this functionality into the application and automatically create users from a common list.
+
+Console access via SSH is needed only in exceptional cases:
+
+- Fixing upgrade errors or unexpected bugs,
+- Server tuning for experienced NixOS users.
+
+For security reasons, access to SelfPrivacy server administration via SSH is disabled by default. It's usually not needed.
+
+We are working to ensure that the general configuration of SelfPrivacy can be extended with your own Nix files, which will not interfere with automatic updates.
+
+## The system is very complex, why is it private?
+- All transactions take place between your application, your server, and your service providers without SelfPrivacy being involved.
+- Your copy of SelfPrivacy App is completely autonomous and independent in managing your infrastructure. No information about your interactions with your infrastructure reaches SelfPrivacy.
+- All backups of your services leave your server in a fully encrypted form. You can read more about this in our [privacy policy]({{< ref "/privacy-policy/" >}}).
 
 ## Before you start:
+
 ### Find a card with money
 
-The app itself is free, but hosting and domain name providers are not.
-<!-- зачем деньги? почему карточка? а криптой можно? сколько стоит? а бесплатный домен можно? -->
+The app itself is free, but hosting and domain name registrars are not.
+<!-- зачем деньги? почему карточка? а криптой можно? сколько стоит? почему нельзя бесплатный домен? -->
 
 ### Find your passport
 
@@ -25,7 +91,6 @@ In addition, the European jurisdiction requires to [know your customer](https://
 Providing photos or photocopies of documents to anyone online is a bad practice that we condemn. We are looking for solutions to this problem.
 
 <!-- зачем паспорт? почему то что тут просят паспорт это ок? приложение ничего не знает про паспорт -->
-
 
 ### Prepare a password manager
 You will register many different accounts, each with unique and complex password. `Qwerty123` or `VerySecurePassw0rd` are very bad passwords. A good password is a passphrase: `expert repose postwar anytime glimpse freestyle liability effects` or strings like `}Rj;EtG:,M!bc4/|`.
@@ -58,7 +123,11 @@ Choose a name that's easy to dictate over the phone and to put on a business car
 
 <!-- ссылку -->
 
+## Service providers
+
 ### Pick the service providers
+**We do not get paid by any service providers!** We are not affiliated with them in any way. We chose them purely for professional reasons. But we do not exclude partnership in the future.
+
 <!-- как выбрать провайдера? из каких можно выбрать? -->
 > Can I trust my hosting provider?
 
@@ -70,12 +139,22 @@ There is no clear answer to this question, because at the request of law enforce
 
 ### Hosting provider
 
+### Hosting
 Currently we only support [Hetzner](https://www.hetzner.com/) and [Digital Ocean](https://www.digitalocean.com/).
 
-<!-- хочу другого провайдера а у вас нет -->
+Reasons we chose them:
+- low price,
+- acceptable level of service,
+- quality REST API.
 
+We're looking forward to support other options:
+- Personal home server
+- [OVH](https://www.ovhcloud.com/)
+- [Scaleway](https://www.scaleway.com/)
+
+[Suggest another hosting provider](https://forum.selfprivacy.org/c/feature-requests/provider-suggestions/6)
 <!-- https://git.selfprivacy.org/SelfPrivacy/selfprivacy.org.app/issues/574 -->
-<!-- https://forum.selfprivacy.org/c/feature-requests/provider-suggestions/6 -->
+<!-- какая ссылка лучше? -->
 
 
 #### Domain name provider
@@ -89,13 +168,27 @@ You can choose any domain registrar you like to purchase your personal address o
 
 #### DNS provider
 
+<!-- таблица сравнение -->
+
 Сhoose from:
 - [deSEC](https://desec.io/)
 - [DigitalOcean DNS](https://docs.digitalocean.com/products/networking/dns/)
 - [CloudFlare](https://cloudflare.com)
 
+[deSEC](https://desec.io/) is a more private option and is recommended by default.
+
+[Cloudflare](https://cloudflare.com) likely collects data in proxy traffic mode, otherwise it's hard to explain why they would offer such services for free. **We don't proxy anything and use it only as a DNS server.**
+
 #### Backup provider
 Currently, we only support [Backblaze](https://www.backblaze.com/) for storing encrypted backups.
+
+- The first 20GB are free and significantly cheaper than AWS.
+- [Backblaze](https://www.backblaze.com/) publishes its hardware developments in open source.
+- [Backblaze shares statistics on disk failures](https://www.backblaze.com/b2/hard-drive-test-data.html), which can help you choose the most reliable and tested option.
+- Backblaze only sees the IP address of your server, not the device with the application.
+
+In the future, we might replace Backblaze with a self-hosted solution or a peer-to-peer one.
+<!-- сюда бы ссылку на беклог или ишуй или форум -->
 
 ### Install the app
 Make sure it's the latest version.
@@ -107,6 +200,7 @@ We don't want to trust all data to one company, so we'd rather distribute parts 
 Sometimes account activation can take up to several days or require additional documents. Use real documents and fill everything out carefully.
 
 ### Domain provider
+
 Visit your domain registrar. As an example, we will use [Porkbun](https://porkbun.com).
 
 **When registering a domain, you must provide a real email and phone number, otherwise, your registration could be revoked.** If you can't renew the domain, the system will not function as intended.
@@ -115,7 +209,8 @@ Visit your domain registrar. As an example, we will use [Porkbun](https://porkbu
 Without this simple step, your data will not be safe.
 
  ### DNS provider
- #### Connecting Domain to DNS Server
+
+#### Connecting Domain to DNS Server
 {{< tabpane text=true >}}
   {{% tab "deSEC" %}}
 
@@ -136,7 +231,7 @@ For the example domain cat-meowmeow.corp, we obtained the nameservers: **ns1.des
 {{% /tab %}}
   {{% tab "Cloudflare" %}}
 
-### If you chose Cloudflare: How to add a domain
+### How to add a domain on Cloudflare
 
 1. Go to [this link](https://dash.cloudflare.com) and log in to your account.
 
@@ -160,7 +255,7 @@ Just now we selected the free plan and obtained the nameservers: **alberto.ns.cl
 {{% /tab %}}
   {{% tab "DigitalOcean DNS " %}}
 
-### If you chose DigitalOcean DNS: How to add a domain
+### How to add a domain on DigitalOcean DNS
 
 If you plan to use DigitalOcean for both the server and DNS (which we do not recommend), you **will need to create a separate project (in the DigitalOcean interface) for DNS records**.
 
@@ -204,8 +299,6 @@ Here are the instructions for [Porkbun](https://porkbun.com), but the steps shou
 5. Enter the nameservers obtained in the previous step.
 
 Within a few minutes or, in the worst case, up to two days, the settings will take effect.
-
-- token!
 
 {{< tabpane text=true >}}
   {{% tab "deSEC" %}}
@@ -303,7 +396,6 @@ The instructions for obtaining a token for DigitalOcean DNS are similar to those
 {{% /tab %}}
 
 {{< /tabpane >}}
-
 
  ### Hosting provider
  ### How to get server provider token
