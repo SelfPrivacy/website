@@ -121,8 +121,8 @@ We support 3 providers:
 | Provider                                                                   | Privacy Law     | Analytics | Jurisdiction |
 | -------------------------------------------------------------------------- | --------------- | --------- | ------------ |
 | [deSEC](https://desec.io/)                                                 | GDPR            | No        | Germany      |
-| [DigitalOcean DNS](https://docs.digitalocean.com/products/networking/dns/) | GDPR, CLOUD Act | Yes       | USA      |
-| [CloudFlare](https://cloudflare.com)                                       | GDPR, CLOUD Act | Yes       | USA      |
+| [DigitalOcean DNS](https://docs.digitalocean.com/products/networking/dns/) | GDPR, CLOUD Act | Yes       | USA          |
+| [CloudFlare](https://cloudflare.com)                                       | GDPR, CLOUD Act | Yes       | USA          |
 
 ### Backup provider
 
