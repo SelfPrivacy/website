@@ -90,8 +90,6 @@ To access your server's root shell you will have to generate your SSH key and ad
 
 {{< imgproc more-superuser Fill "1001x808" />}}
 
-
-
 ## How to access your server's root shell via SSH
 
 1. Open the terminal or Command Prompt.

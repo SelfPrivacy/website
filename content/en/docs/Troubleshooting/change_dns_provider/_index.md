@@ -4,17 +4,16 @@ linkTitle: "Changing DNS provider to deSEC"
 weight: 2
 date: 2023-10-21
 description: >
-    For those who want to change their DNS provider after server installation
+  This article is for you if you have tied your domain to CloudFlare and now want to change providers.
 ---
 
+The process is quite complicated, and if you feel that something goes wrong, you can feel free to write us in the chat.
 
-We recommend using [deSEC](https://desec.io/) instead of [CloudFlare](https://cloudflare.com/). DeSEC is dedicated to privacy.
+During this process, your services will be temporarily unavailable.
 
-If you have first tied your domain to CloudFlare and now you want to change providers, this article is for you.
+Write down the IP address of your server, as you will not be able to access it by domain name.
 
-Attention, the process is quite complicated, and if you feel that something goes wrong, you can feel free to write us in the chat.
-
-During this process, your services will be temporarily unavailable. Also, write down the IP address of your server, as you will not be able to access it by domain name.
+Basic understanding of the command line is recommended.
 
 ## Transferring the nameserver
 
@@ -24,16 +23,13 @@ A nameserver is a server that translates your domain (letters) into a server IP 
 
 2. On [the "domains" page](https://desec.io/domains), click on the “plus” button.
 
-
 {{< imgproc desec1 Fill "626x287" />}}
-
 
 3. Enter your domain.
 
 4. Copy "nameservers".
 
 {{< imgproc desec2 Fill "626x287" />}}
-
 
 Now go to the website of the domain registrar from whom you purchased the domain.
 The actions will be similar for all providers, we will show using [Porkbun](https://porkbun.com/) as an example.
@@ -74,14 +70,11 @@ The actions will be similar for all providers, we will show using [Porkbun](http
 
 8. Now you can safely **close** the dialogue.
 
-
 ---
 
 ## Migrating records
 
-
 Log into both [CloudFlare](https://cloudflare.com/) and [deSEC](https://desec.io/).
-
 
 ### On the deSEC website
 
@@ -92,7 +85,6 @@ Follow [the link](https://desec.io/) in the “Domain Management” panel, click
 Now you can add new entries to it using the “Plus” button.
 
 {{< imgproc howtodesec2 Fill "600x350" />}}
-
 
 ### On the CloudFlare website
 
@@ -105,7 +97,6 @@ Select your domain.
 Now go to "DNS", then "Records".
 
 {{< imgproc howcloudflare Fill "363x442" />}}
-
 
 ### First record: api
 
@@ -125,12 +116,9 @@ Create a new record of type "A", in the "IPv4 address" field, enter your server 
 
 ---
 
-
 ## Connecting to the server
 
-To perform the following actions, you will need to connect to the server via SSH with administrator privileges. Basic understanding of the command line is recommended ;)
-
-You can find instructions on how to connect [here](/docs/how-to-guides/root_ssh/).
+Now you will need to [connect to the server via SSH](/docs/troubleshooting/root_ssh/) with administrator privileges.
 
 After connecting to the server, enter the following command:
 
@@ -154,11 +142,11 @@ Find the following lines in the file:
 
 Replace:
 
-```"provider": "CLOUDFLARE",```
+`"provider": "CLOUDFLARE",`
 
 with
 
-```"provider": "DESEC",```
+`"provider": "DESEC",`
 
 Now press CTRL+X, and then key Y.
 
@@ -180,7 +168,7 @@ Find the following:
 Remove your old token from CloudFlare and paste the copied token from deSEC.
 (If CTRL+V doesn't work, try SHIFT+CTRL+V)
 
-```"apiKey": "Your deSEC token",```
+`"apiKey": "Your deSEC token",`
 
 It should now look like this:
 
@@ -200,7 +188,6 @@ systemctl start sp-nixos-rebuild.service
 
 It will start the rebuild of your system with new options. You may close the console now.
 
-
 ---
 
 ## Reconfiguring the application
@@ -213,11 +200,9 @@ Go to Application Settings.
 
 {{< imgproc app1 Fill "590x1221" />}}
 
-
 Press "Reset application config".
 
 {{< imgproc app2 Fill "585x700" />}}
-
 
 Now go to the "Setup Wizard" section where you configured your server when you first launched the application.
 
@@ -235,9 +220,6 @@ After installation, you will see some problems with Domain and DNS. The applicat
 
 {{< imgproc app5 Fill "590x1221" />}}
 
-
 {{< imgproc app6 Fill "590x500" />}}
-
-
 
 **Congratulations! You have successfully changed your domain provider. We recommend you to check that all services are working correctly.**

@@ -4,9 +4,8 @@ linkTitle: "Manual space cleanup"
 weight: 2
 date: 2023-03-14
 description: >
-    Manual cleanup might be required if you need more space on system volume
+  Manual cleanup might be required if you need more space on system volume
 ---
-
 
 {{% alert color="info" %}}
 All commands in this guide are executed as root over SSH.
@@ -87,9 +86,9 @@ The output will look something like this:
 Here, `/var/log/journal` are the system logs where all apps usually write their logs. As you can see in this example,
 they respect the 500MiB limit.
 
-If you want to clear *all* system logs, run the following command:
+If you want to clear _all_ system logs, run the following command:
 
-```bash 
+```bash
 journalctl --rotate && journalctl --vacuum-time=1s
 ```
 
