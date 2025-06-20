@@ -82,6 +82,16 @@ Reasons we chose them:
 - acceptable level of service,
 - quality REST API.
 
+|                     | Hetzner                                                       | Digital Ocean                                                      |
+| ------------------- | ------------------------------------------------------------- | ------------------------------------------------------------------ |
+| Passport needed     | Yes                                                           | No                                                                 |
+| Jurisdiction        | GDPR, European Law                                            | GDPR, USA                                                          |
+| Logs                | System logs                                                   | Website analytics                                                  |
+| Lowest price        | 8$?                                                           | 17$?                                                               |
+| Payment methods     | Banking card, Paypal, SWIFT transfer, SEPA                    | Banking card, Paypal, Google Pay                                   |
+| Available locations | Germany, USA, Finland                                         | Germany, USA, Netherlands, Singapore, UK, Canada, India, Australia |
+| Email               | Available after 1 month of usage and first successful payment | Unavailable                                                        |
+
 We're looking forward to support other options:
 
 - Personal home server
