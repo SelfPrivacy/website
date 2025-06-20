@@ -163,7 +163,7 @@ Without this simple step, your data will not be safe.
 {{< tabpane text=true >}}
 {{% tab "deSEC" %}}
 
-### If you chose deSEC: How to add a domain
+### How to add a domain on deSEC
 
 1. [Log in to your account](https://desec.io/domains).
 
@@ -182,7 +182,7 @@ For the example domain cat-meowmeow.corp, we obtained the nameservers: **ns1.des
 
 ### How to add a domain on Cloudflare
 
-1. Go to [this link](https://dash.cloudflare.com) and log in to your account.
+1. [Log in to your account](https://dash.cloudflare.com).
 
 2. On the left menu, click **Websites**, then the blue **Get started** button.
    {{< imgproc dns_add_domain_cloudflare Fill "626x287" />}}
@@ -253,11 +253,11 @@ Within a few minutes or, in the worst case, up to two days, the settings will ta
 {{< tabpane text=true >}}
 {{% tab "deSEC" %}}
 
-### If you have chosen deSEC: How to get a token
+### How to get a token on deSEC
 
-1. Log in [here](https://desec.io/login).
+1. [Log into deSEC](https://desec.io/login).
 
-2. Go to the [Domains page](https://desec.io/domains).
+2. [Go to the Domains page](https://desec.io/domains).
 
 3. Go to the **Token management** tab.
 
@@ -280,7 +280,7 @@ Within a few minutes or, in the worst case, up to two days, the settings will ta
 
 {{< video src="Cloudflare" muted="true" autoplay="true" autoplay="true" loop="true" >}}
 
-1. Visit the following [link](https://dash.cloudflare.com/) and log in to the account you created earlier.
+1. [Log in to Cloudflare](https://dash.cloudflare.com/).
 
 2. Click on the profile icon in the upper right corner (for the mobile version of the site:
    click on the **menu** button with three horizontal bars in the upper left corner).
@@ -329,7 +329,7 @@ The instructions for obtaining a token for DigitalOcean DNS are similar to those
 
 {{< video src="do" muted="true" autoplay="true" loop="true" >}}
 
-1. [Log in to the previously created account](https://cloud.digitalocean.com/projects).
+1. [Log in to Digital Ocean](https://cloud.digitalocean.com/projects).
 
 2. In the left menu, go to the **API** page - the last item at the very bottom.
 
@@ -356,7 +356,7 @@ The instructions for obtaining a token for DigitalOcean DNS are similar to those
 
 ### Hetzner
 
-1. [Log in into account you created earlier](https://console.hetzner.cloud/).
+1. [Log in to Hetzner](https://console.hetzner.cloud/).
 
 2. Open the project you created. If none exists, create one.
 
@@ -387,7 +387,7 @@ The instructions for obtaining a token for DigitalOcean DNS are similar to those
 
 {{< video src="do" muted="true" autoplay="true" loop="true" >}}
 
-1. [Log in to the previously created account](https://cloud.digitalocean.com/account/).
+1. [Log in to Digital Ocean](https://cloud.digitalocean.com/account/).
 
 2. In the left menu, go to the **API** page - the last item at the very bottom.
 
@@ -405,7 +405,7 @@ The instructions for obtaining a token for DigitalOcean DNS are similar to those
 
 {{< video src="Backblaze" muted="true" autoplay="true" autoplay="true" loop="true" >}}
 
-1. [Log in to the previously created account](https://secure.backblaze.com/user_overview.htm).
+1. [Log in to Backblaze](https://secure.backblaze.com/user_overview.htm).
 
 2. On the left side of the interface, select **App Keys** in the **B2 Cloud Storage** subcategory.
 
