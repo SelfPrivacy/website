@@ -1,14 +1,14 @@
 ---
 title: "Jitsi"
-date: 2023-01-11T17:15:31+03:00
+date: 2025-05-07T03:00:00+04:00
 weight: 6
 description: >
   Video conference
 ---
 
-Zoom and Google Meet are proprietary software that have limitations in their free versions and do not provide access to their clients' source code.
+**[Jitsi](https://jitsi.org/) is an open source videoconferencing service.**
 
-But there is an alternative — [Jitsi](https://jitsi.org/), which is an open source videoconferencing service with similar functionality to its proprietary counterparts.
+It is similar to proprietary services like Google Meet or Zoom, but unlike them, it does not have limitations in its free version.
 
 - [Official project website](https://jitsi.org/)
 - [Documentation](https://jitsi.github.io/handbook/docs/intro)

@@ -1,15 +1,14 @@
 ---
 title: "Delta.Chat"
-date: 2023-01-11T17:15:31+03:00
+date: 2025-05-07T03:00:00+04:00
 weight: 4
 description: >
   E-mail-based messenger with end-to-end encryption
 ---
 
-Messengers like Telegram, Signal, Whatsapp cannot be private due to the peculiarity of their architecture - centralization. And peer-to-peer (p2p) services like [Tox](https://tox.chat/) consume too many resources and are inconvenient to use on a mobile device.
+**[Delta.Chat](https://delta.chat) is a messenger based on the email protocol.**
 
-The best solution is to use **your** mail server for [Delta.Chat](https://delta.chat). Delta.Chat is a messenger based on the email protocol.
-
+Delta.Chat will use [your mail server set up](/docs/Services/email/) by SelfPrivacy.
 If your conversation partner doesn't use Delta.Chat, it will be just an ordinary email correspondence for him.
 
 - [Official project website](https://delta.chat)
