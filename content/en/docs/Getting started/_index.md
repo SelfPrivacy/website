@@ -28,8 +28,6 @@ Providing photos or photocopies of documents to anyone online is a bad practice 
 
 You will register many different accounts, each with unique and complex password. `Qwerty123` or `VerySecurePassw0rd` are very bad passwords. A good password is a passphrase: `expert repose postwar anytime glimpse freestyle liability effects` or strings like `}Rj;EtG:,M!bc4/|`.
 
-SelfPrivacy uses API tokens to manage services in accounts like you would. _API tokens_ are almost the same as login and password, only for a program, not a person.
-
 <!-- как выглядит апи токен? -->
 
 We will generate 3 tokens:

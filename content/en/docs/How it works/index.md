@@ -4,71 +4,54 @@ linkTitle: "How it works"
 weight: 1
 description: >
   The SelfPrivacy application is, roughly speaking, a set of instructions that change something on the server.
-aliases:
-  - /en/second
 ---
 
 Self-hosting is when you install free alternatives on your own or rented servers (VPS) instead of using something like Google. This software is often more functional, private and secure.
 
 Self-hosting can be troublesome even for experienced users.
 
-<!-- сюда бы инфографику -->
-
-## SelfPrivacy consists of two parts:
-
-- [A backend daemon running on your server](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-rest-api)
-- [App interface](https://git.selfprivacy.org/SelfPrivacy/selfprivacy.org.app)
-
-## SelfPrivacy automates these steps:
+## SelfPrivacy simplifies self-hosting
 
 ### Setting up a domain for the applications
 
-Once you have configured your domain and copied the API key into the SelfPrivacy application — your domain is managed completely automatically:
-
-- Records are created for all services;
-- Updated if necessary;
-
-### Configuring a TLS certificate
-
-SelfPrivacy uses a certificate from [Let's Encrypt](https://letsencrypt.org/), the world's most popular provider trusted by millions of web portals. Security of communication with your server is ensured by TLS ≥ v.1.2, like in banks.
+Once you have configured your domain and copied the API key into the application your domain is managed completely automatically. Records are created for all services and updated if necessary.
 
 ### Not missing critical security updates
 
-A once-configured server is not completely secure. Over time, bugs may appear in the services, and the server becomes susceptible to hacking. Responsible people regularly update their servers. SelfPrivacy updates the server too. This includes system updates and major NixOS releases.
+A once-configured server is not completely secure. Over time, bugs may appear in the services, and the server becomes susceptible to hacking. Responsible people regularly update their servers.
 
-SelfPrivacy server daemon also needs to be updated when we add new functionality or fix bugs. Updating often happens automatically, but sometimes you have to manually confirm a system configuration update to make the new features work.
+SelfPrivacy updates the server automatically. This includes system updates and major NixOS releases.
+
+SelfPrivacy server daemon usually updates automatically, but sometimes you have to manually confirm a system configuration update.
 
 Application installed from the repository (such as F-Droid or Google Play) updates automatically.
 
 ### Making regular backups
 
-Backups allow you to both repair broken servers and migrate from one server to another. All backups are encrypted, under the hood we use Restic. Each service's data is backed up individually.
+Each service's data is backed up individually. Backups allow you to repair broken servers and migrate from one server to another. All backups are encrypted, under the hood we use Restic.
 
-Backups can also be done automatically at user-defined intervals.
+Backups can be scheduled.
 
-### Making sure there is enough free disk space and other resources
+### Resource monitoring
+
+You can monitor the current resource consumption through the app.
 
 The application keeps track of the free space on the server disks and allows you to transfer data between them. If the partition is expandable, the app can automatically order more space after user confirmation.
 
-When there are a lot of users or services, the server can start to slow down.
-
-Through the application you can monitor the current resource consumption, and soon it will be possible to order an upgrade of the virtual machine.
-
 ### Managing service users
 
-Each service has its own administrator interface that allows you to manage users. However, we are working to integrate this functionality into the application and automatically create users from a common list.
+Each service has its own administrator interface that allows you to manage users.
 
-Console access via SSH is needed only in exceptional cases:
+## Why is it private?
 
-- Fixing upgrade errors or unexpected bugs,
-- Server tuning for experienced NixOS users.
-
-For security reasons, access to SelfPrivacy server administration via SSH is disabled by default. It's usually not needed.
-
-We are working to ensure that the general configuration of SelfPrivacy can be extended with your own Nix files, which will not interfere with automatic updates.
-
-## The system is very complex, why is it private?
-
-- All transactions take place between your application, your server, and your service providers without SelfPrivacy being involved.
-- Your copy of SelfPrivacy App is completely autonomous and independent in managing your infrastructure. No information about your interactions with your infrastructure reaches SelfPrivacy.
+- All transactions take place between your copy of application, your server, and your service providers. SelfPrivacy isn't involved. We don't know which providers you use, which server you've picked and which services do you use.
+- All data is encrypted
 - All backups of your services leave your server in a fully encrypted form. You can read more about this in our [privacy policy]({{< ref "/privacy-policy/" >}}).
+
+## SelfPrivacy is made up of several parts
+
+[The app](https://git.selfprivacy.org/SelfPrivacy/selfprivacy.org.app) interacts with hosting, DNS and backup providers using API tokens you enter and store in the app. _API tokens_ are almost the same as login and password, only for a program, not a person.
+
+Hosting providers' servers come with some preinstalled Linux distribution. [We turn it into NixOS](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-nixos-infect) and [install our own API](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-rest-api).
+
+SelfPrivacy API then gives you ability to interact with your server from the SelfPrivacy app. Normally you would run some commands in the server's console to install new services and create new accounts, but now you can do so with click on the button.
