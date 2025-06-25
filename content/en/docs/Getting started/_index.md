@@ -26,49 +26,34 @@ Providing photos or photocopies of documents to anyone online is a bad practice 
 
 ## Prepare a password manager
 
-You will register many different accounts, each with unique and complex password. `Qwerty123` or `VerySecurePassw0rd` are very bad passwords. A good password is a passphrase: `expert repose postwar anytime glimpse freestyle liability effects` or strings like `}Rj;EtG:,M!bc4/|`.
 
-<!-- как выглядит апи токен? -->
+You will register 3 different accounts on different service providers, each with unique and complex password. For each service provider you will generate 3 different API tokens. After the installation, you will also have to create a server recovery key. It's too much to remember.
 
-We will generate 3 tokens:
+It's better to store these passwords and API tokens in a password manager. This way, you have to remember only the password manager's password.
 
-- Hosting provider token
-- DNS provider token
-- Backup provider token
-
-We will also create a server recovery key token after installation.
-
-It's too much to remember.
-
-It's better to store passwords and API tokens in a password manager. This way, you have to remember only the password manager's password.
-
-### How to pick a password manager
-
-- [KeePassXC](https://keepassxc.org/download/)
+- [Choosing a Password Manager](https://ssd.eff.org/module/choosing-the-password-manager-that-s-right-for-you)
 
 ## Choose a domain name
 
-<!-- как выбрать? надо чтобы хорошо на почтовом адресе смотрелось? из чего состоит домен? все доменые зоны ок? -->
+The potential for creativity is enormous, you're allowed up to 63 characters + several hundred variations of domain extension such as `.com`, `.org`, `.icu`, etc.
 
-The potential for creativity is enormous, you're allowed up to 63 characters + several hundred variations of domain extension such as `.com`, `.org`, `.icu`, etc. You could opt for something simple like your surname, such as `smith.live` or `doe.health`, or go for something more creative like `oops-happens.shop`.
-
-Choose a name that's easy to dictate over the phone and to put on a business card.
-
-<!-- ссылку -->
+- [Choosing a Domain](https://www.namecheap.com/guru-guides/category/getting-started-online/choosing-domain/)
 
 ## Pick the service providers
 
 **We do not get paid by any service providers!** We are not affiliated with them in any way. We chose them purely for professional reasons. But we do not exclude partnership in the future.
 
-<!-- как выбрать провайдера? из каких можно выбрать? -->
-
 > Can I trust my hosting provider?
 
-We have all experienced being disconnected from the Internet due to overdue payments, or having our home power cut off due to technical problems somewhere in the house or city. Therefore, in order to provide a stable online service, they turn to hosting providers - special companies that provide computer facilities for rent and undertake to do everything possible for their stable operation: backup power supply schemes of equipment in case of emergency, backup highways to connect to the Internet, as well as protection against earthquakes, fires and floods according to the latest science and technology.
+You can get disconnected from the Internet due to overdue payments, or due to a power outage in your house on in the whole city. In order to provide a stable online service, we turn to hosting providers. Hosting providers are special companies that provide computer facilities for rent. To ensure stability, hosting providers take care of:
+<!-- я не понимаю что дальше написано -->
+- backup power supply schemes of equipment in case of emergency
+- backup highways to connect to the Internet
+- protection against earthquakes, fires and floods according to the latest science and technology.
 
-A reasonable question: can you trust these services, since all the data stored on your leased server is, after all, the data stored on the disc provider's discs.
+All the data stored on your leased server is, after all, stored on the hosting provider's drives. Can you trust them?
 
-There is no clear answer to this question, because at the request of law enforcement agencies from the provider's jurisdiction, your data will surely be handed over without too many questions. But... do you often have problems with the foreign law?
+There is no clear answer to this question. At the request of law enforcement agencies from the provider's jurisdiction, your data will surely be handed over without too many questions. How often do you have problems with the foreign law, though?
 
 ## Hosting provider
 
@@ -90,27 +75,18 @@ Reasons we chose them:
 | Available locations | Germany, USA, Finland                                         | Germany, USA, Netherlands, Singapore, UK, Canada, India, Australia |
 | Email               | Available after 1 month of usage and first successful payment | Unavailable                                                        |
 
-We're looking forward to support other options:
-
-- Personal home server
-- [OVH](https://www.ovhcloud.com/)
-- [Scaleway](https://www.scaleway.com/)
-
-[Suggest another hosting provider](https://forum.selfprivacy.org/c/feature-requests/provider-suggestions/6)
-
-<!-- https://git.selfprivacy.org/SelfPrivacy/selfprivacy.org.app/issues/574 -->
-<!-- какая ссылка лучше? -->
+- [Other options we plan to support](../Contributing/roadmap.md)
+- [Suggest another hosting provider](https://forum.selfprivacy.org/c/feature-requests/provider-suggestions/6)
 
 ### Domain name provider
 
-- [CloudFlare: How to choose the best domain name registrar](https://www.cloudflare.com/learning/dns/glossary/choose-the-best-domain-name-registrar/)
-
 You can choose any domain registrar you like to purchase your personal address on the Internet — the domain. It's a text string that will point to the server.
 
-- **Сheck the annual renewal price,** it can significantly exceed the initial purchase cost.
-- **A normal domain price is $8-10 per year.**
+**Сheck the annual renewal price,** can be significantly higher the initial price. A normal domain price is **$11-15 per year**.
 
-* [Compare Prices of All Top-Level Domains](https://tld-list.com/)
+- [Compare Prices of All Top-Level Domains](https://tld-list.com/)
+- [CloudFlare: How to choose the best domain name registrar](https://www.cloudflare.com/learning/dns/glossary/choose-the-best-domain-name-registrar/)
+
 
 ### DNS provider
 
