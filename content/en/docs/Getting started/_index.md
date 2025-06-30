@@ -400,7 +400,6 @@ this is tab bug
 If you're using DigitalOcean as your DNS provider: do not use a previously created token.
 
 We will generate tokens with different permissions for security reasons.
-
 {{% /alert %}}
 
 1. Go to [DigitalOcean **API** menu](https://cloud.digitalocean.com/account/api/tokens). Click **Generate New Token**
