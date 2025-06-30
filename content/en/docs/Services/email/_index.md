@@ -3,7 +3,7 @@ title: "E-mail"
 date: 2025-05-03T20:00:00+04:00
 weight: 1
 description: >
-  Self-hosted e-mail service
+  E-mail service with roundcube WEB-interface
 ---
 
 E-mail is a time-tested protocol that needs no introduction. A personal mail server will provide special privacy for all correspondence and is useful for registering in online services and personal correspondence, especially for [Delta.Chat]({{< ref "delta-chat.md" >}}).
