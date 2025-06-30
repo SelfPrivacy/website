@@ -54,7 +54,9 @@ We will generate three tokens:
 - [Hosting provider token](#generate-hosting-provider-token)
 - [Backup provider token](#generate-backup-provider-token)
 
-Final step: [Installation](#installation)
+[Step 3: Installation](#step-3-installation)
+
+Launch the SelfPrivacy application and begin the installation process using the accounts and tokens you’ve prepared.
 
 ---
 
@@ -462,9 +464,9 @@ applicationKey: 0047342ef1ab5da253d3e8fd   <-- And like this one
 
 ---
 
-## Installation
+## Step 3: Installation
 
-Enter the setup wizard. It's time to use the tokens we obtained earlier.
+Open the SelfPrivacy app. Enter the setup wizard. It's time to use the tokens we obtained earlier.
 
 The application will prompt you to choose the server location and specifications. We recommend selecting a server closer to your current location.
 If you have around 5 users, a server with minimal specifications will be sufficient.
@@ -474,12 +476,6 @@ The application will prompt you to create a master account that will act as the 
 At the end, click "Create Server", the process may take up to 30 minutes.
 
 If something goes wrong, contact the [support chats]({{< relref "/docs/FAQ/_index.md#how-to-get-help" >}}).
-
----
-
-🎉 Congratulations! You are now ready to use private services.
-
----
 
 ### After installation, we recommend creating a server recovery key
 
