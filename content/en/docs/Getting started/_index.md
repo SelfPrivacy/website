@@ -1,6 +1,6 @@
 ---
-title: "Before installation"
-linkTitle: "Before installation"
+title: "Installation"
+linkTitle: "Installation"
 weight: 1
 description: >
   Prepare for installation: buy a domain, register accounts, generate access tokens
@@ -12,8 +12,6 @@ aliases:
 ## Overview
 
 The SelfPrivacy server is created within an hour. **It is available only in cloud hosting.**
-
-- [How it works?]({{< relref "/docs/how-it-works" >}})
 
 Delegating installation risks your privacy and security.
 
@@ -56,7 +54,7 @@ We will generate three tokens:
 - [Hosting provider token](#generate-hosting-provider-token)
 - [Backup provider token](#generate-backup-provider-token)
 
-Final step: [Installation]()
+Final step: [Installation](#installation)
 
 ---
 
@@ -464,4 +462,32 @@ applicationKey: 0047342ef1ab5da253d3e8fd   <-- And like this one
 
 ---
 
-### -> [Next step: Installation]()
+## Installation
+
+Enter the setup wizard. It's time to use the tokens we obtained earlier.
+
+The application will prompt you to choose the server location and specifications. We recommend selecting a server closer to your current location.
+If you have around 5 users, a server with minimal specifications will be sufficient.
+
+The application will prompt you to create a master account that will act as the administrator. Save the account password in a password manager, such as [KeePassXC](https://keepassxc.org/download/).
+
+At the end, click "Create Server", the process may take up to 30 minutes.
+
+If something goes wrong, contact the [support chats]({{< relref "/docs/FAQ/_index.md#how-to-get-help" >}}).
+
+---
+
+🎉 Congratulations! You are now ready to use private services.
+
+---
+
+### After installation, we recommend creating a server recovery key
+
+If something happens to your device, with the recovery key, you can seamlessly connect to the old server.
+
+In the app, go to the "More" menu, then "Recovery Key". Click "Generate Key".
+
+You will see a list of words — this will be your key. Save it in a password manager, such as [KeePassXC](https://keepassxc.org/download/).
+For security reasons, the application does not allow copying the key.
+
+**Remember, possessing this key gives an attacker full access to your server.**
