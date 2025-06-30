@@ -10,6 +10,8 @@ E-mail is a time-tested protocol that needs no introduction. A personal mail ser
 
 **Important!** [**Provider may be blocking email sending.**](#sending-email-does-not-work)
 
+{{< imgproc roundcube Fill "782x897" />}}
+
 ## About SSO integration
 
 - E-mail passwords management, with a quick setup button for Delta Chat availeble at `https://api.YOUR.DOMAIN`. There will be a self-service portal for your users
