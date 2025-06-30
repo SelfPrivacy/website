@@ -56,7 +56,7 @@ We will generate three tokens:
 
 [Step 3: Installation](#step-3-installation)
 
-Launch the SelfPrivacy application and begin the installation process using the accounts and tokens you’ve prepared.
+Launch the SelfPrivacy application and begin the installation process using the accounts and tokens you've prepared.
 
 ---
 
@@ -74,6 +74,7 @@ SelfPrivacy.org  -->  135.181.45.111
 ## Purchasing a Domain
 
 ### Choose a Domain Registrar
+
 - [SelfPrivacy Forum: How to choose domain name registrar](https://forum.selfprivacy.org/t/how-to-chose-dns-provider/99)
 
 As an example for the guide, we will use [Porkbun](https://porkbun.com).
@@ -393,6 +394,7 @@ Once you select **Specific Zone**, another field will appear on the right. Here 
 ### **If you chose DigitalOcean:** How to get a token
 
 {{% alert title="Do not reuse tokens!" color="warning" %}}
+
 this is tab bug
 
 If you're using DigitalOcean as your DNS provider: do not use a previously created token.
