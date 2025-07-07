@@ -7,10 +7,15 @@ description: >
     If you need to manually perform some tasks, you can get root access via SSH
 ---
 
+Console access via SSH is needed only in exceptional cases:
+- Fixing upgrade errors or unexpected bugs,
+- Server tuning for experienced NixOS users.
+
+For security reasons, access to SelfPrivacy server administration via SSH is disabled by default.
+
 To access your server's root shell you will have to generate your SSH key and add it to your server's authorized keys.
 
 ## How to generate SSH key
-
 
 {{< tabpane text=true >}}
   {{% tab "Unix-like systems (PC)" %}}
@@ -89,8 +94,6 @@ To access your server's root shell you will have to generate your SSH key and ad
 8. In a few minutes, you will be able to access your server's root shell via SSH.
 
 {{< imgproc more-superuser Fill "1001x808" />}}
-
-
 
 ## How to access your server's root shell via SSH
 

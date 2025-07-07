@@ -1,133 +1,184 @@
 ---
-title: "Getting Started"
-linkTitle: "Getting Started"
-weight: 1
+title: "Before installing"
+linkTitle: "Before installing"
+weight: 2
 description: >
-  How do you deploy and set up SelfPrivacy server?
+  Pick providers, register needed accounts and acquire access tokens
 aliases:
-- /en/second
+  - /en/second
 ---
 
-The SelfPrivacy server is created step by step within an hour. Sounds scary, but believe me,
-you don't need a PhD to do it. It's as easy as shopping in an e-shop.
+## Find a card with money
 
-* Finding a passport and card with a balance of $10-15 and $5 per month
-* Registration of accounts
-* Domain purchasing
-* Connecting Domain to DNS Server
-* Generating tokens
-* Installation
-* Connecting to the services
+The app itself is free, but hosting and domain name registrars are not.
 
-**If you delegate this process to someone else, you will lose your privacy.**
-For 100% independence and control we recommend doing everything yourself.
+<!-- зачем деньги? почему карточка? а криптой можно? сколько стоит? почему нельзя бесплатный домен? -->
 
-## Accounts registration
+## Find your passport
 
-For stability, SelfPrivacy needs many accounts. We don't want to trust all the data to one company,
-so we'd rather distribute parts of the system to different places.
+The hosting provider may ask for proof of identity when you sign up.
 
-{{% alert title="Protecting accounts" color="warning" %}}
-**Systems are hacked through the weakest link.** To prevent accounts from being such a link, passwords must be different
-for each account and must be complex. `Qwerty123` or `VerySecurePassw0rd` are very bad passwords.
-An example of a good password is a passphrase:
+In addition, the European jurisdiction requires to [know your customer](https://en.wikipedia.org/wiki/Know_your_customer).
 
-```expert repose postwar anytime glimpse freestyle liability effects```
+Providing photos or photocopies of documents to anyone online is a bad practice that we condemn. We are looking for solutions to this problem.
 
-or
+<!-- зачем паспорт? почему то что тут просят паспорт это ок? приложение ничего не знает про паспорт -->
 
-```}Rj;EtG:,M!bc4/|```
+## Prepare a password manager
 
-How can you remember such a complicated password? Absolutely not!
-Passwords do not need to be remembered, they need to be created and
-stored in a password manager, such as [KeePassXC](https://keepassxc.org/download/).
-However, you'll need to remember at least one — password from the password manager.
 
-{{% /alert %}}
+You will register 3 different accounts on different service providers, each with unique and complex password. For each service provider you will generate 3 different API tokens. After the installation, you will also have to create a server recovery key. It's too much to remember.
 
-### Accounts to create
+It's better to store these passwords and API tokens in a password manager. This way, you have to remember only the password manager's password.
 
-* [Hetzner](https://www.hetzner.com) or [DigitalOcean](https://www.digitalocean.com) — virtual hosting servers.
-Whichever one you choose, your data and SelfPrivacy services will live on it.
-* Any domain registrar, such as [Porkbun](https://porkbun.com) (cryptocurrency payments accepted), to purchase your personal address on the Internet — the domain that will point to the server.
-* For DNS server where your domain operates, choose from: [deSEC](https://desec.io/), [DigitalOcean DNS](https://docs.digitalocean.com/products/networking/dns/), or [CloudFlare](https://cloudflare.com) (not recommended).
-* [Backblaze](https://www.backblaze.com/) — an IaaS provider, for storing your encrypted backups.
+- [Choosing a Password Manager](https://ssd.eff.org/module/choosing-the-password-manager-that-s-right-for-you)
 
-Registration is trivial, but sometimes account activation can take up to several days or require additional documents. Therefore, use real documents and fill everything out carefully.
-Providers protect themselves from spam this way, nothing personal :)
+## Choose a domain name
+
+The potential for creativity is enormous, you're allowed up to 63 characters + several hundred variations of domain extension such as `.com`, `.org`, `.icu`, etc.
+
+- [Choosing a Domain](https://www.namecheap.com/guru-guides/category/getting-started-online/choosing-domain/)
+
+## Pick the service providers
+
+**We do not get paid by any service providers!** We are not affiliated with them in any way. We chose them purely for professional reasons. But we do not exclude partnership in the future.
+
+> Can I trust my hosting provider?
+
+You can get disconnected from the Internet due to overdue payments, or due to a power outage in your house on in the whole city. In order to provide a stable online service, we turn to hosting providers. Hosting providers are special companies that provide computer facilities for rent. To ensure stability, hosting providers take care of:
+<!-- я не понимаю что дальше написано -->
+- backup power supply schemes of equipment in case of emergency
+- backup highways to connect to the Internet
+- protection against earthquakes, fires and floods according to the latest science and technology.
+
+All the data stored on your leased server is, after all, stored on the hosting provider's drives. Can you trust them?
+
+There is no clear answer to this question. At the request of law enforcement agencies from the provider's jurisdiction, your data will surely be handed over without too many questions. How often do you have problems with the foreign law, though?
+
+## Hosting provider
+
+Currently we only support [Hetzner](https://www.hetzner.com/) and [Digital Ocean](https://www.digitalocean.com/).
+
+Reasons we chose them:
+
+- low price,
+- acceptable level of service,
+- quality REST API.
+
+|                     | Hetzner                                                       | Digital Ocean                                                      |
+| ------------------- | ------------------------------------------------------------- | ------------------------------------------------------------------ |
+| Passport needed     | Yes                                                           | No                                                                 |
+| Jurisdiction        | GDPR, European Law                                            | GDPR, USA                                                          |
+| Logs                | System logs                                                   | Website analytics                                                  |
+| Lowest price        | 8$?                                                           | 17$?                                                               |
+| Payment methods     | Banking card, Paypal, SWIFT transfer, SEPA                    | Banking card, Paypal, Google Pay                                   |
+| Available locations | Germany, USA, Finland                                         | Germany, USA, Netherlands, Singapore, UK, Canada, India, Australia |
+| Email               | Available after 1 month of usage and first successful payment | Unavailable                                                        |
+
+- [Other options we plan to support](../Contributing/roadmap.md)
+- [Suggest another hosting provider](https://forum.selfprivacy.org/c/feature-requests/provider-suggestions/6)
+
+### Domain name provider
+
+You can choose any domain registrar you like to purchase your personal address on the Internet — the domain. It's a text string that will point to the server.
+
+**Сheck the annual renewal price,** can be significantly higher the initial price. A normal domain price is **$11-15 per year**.
+
+- [Compare Prices of All Top-Level Domains](https://tld-list.com/)
+- [CloudFlare: How to choose the best domain name registrar](https://www.cloudflare.com/learning/dns/glossary/choose-the-best-domain-name-registrar/)
+
+
+### DNS provider
+
+We support 3 providers:
+
+| Provider                                                                   | Privacy Law     | Analytics | Jurisdiction |
+| -------------------------------------------------------------------------- | --------------- | --------- | ------------ |
+| [deSEC](https://desec.io/)                                                 | GDPR            | No        | Germany      |
+| [DigitalOcean DNS](https://docs.digitalocean.com/products/networking/dns/) | GDPR, CLOUD Act | Yes       | USA          |
+| [CloudFlare](https://cloudflare.com)                                       | GDPR, CLOUD Act | Yes       | USA          |
+
+### Backup provider
+
+Currently, we only support [Backblaze](https://www.backblaze.com/) for storing encrypted backups.
+
+- The first 20GB are free and significantly cheaper than AWS.
+- [Backblaze](https://www.backblaze.com/) publishes its hardware developments in open source.
+- [Backblaze shares statistics on disk failures](https://www.backblaze.com/b2/hard-drive-test-data.html), which can help you choose the most reliable and tested option.
+- Backblaze only sees the IP address of your server, not the device with the application.
+
+In the future, we might replace Backblaze with a self-hosted solution or a peer-to-peer one.
+
+<!-- сюда бы ссылку на беклог или ишуй или форум -->
+
+### Install the app
+
+Make sure it's the latest version.
+
+## Register needed accounts
+
+We don't want to trust all data to one company, so we'd rather distribute parts of the system to different places. That's why we use different providers for everything.
+
+Sometimes account activation can take up to several days or require additional documents. Use real documents and fill everything out carefully.
+
+### Domain provider
+
+Visit your domain registrar. As an example, we will use [Porkbun](https://porkbun.com).
+
+**When registering a domain, you must provide a real email and phone number, otherwise, your registration could be revoked.** If you can't renew the domain, the system will not function as intended.
 
 **Be sure to enable additional account protection — the second factor (MFA, 2FA).**
 Without this simple step, your data will not be safe.
 
-I know it was hard, but now your data is better protected than 95% of users.
-You should be proud of yourself! I'm proud of you 🤗
+### DNS provider
 
-## Purchasing a Domain
-
-Enabled 2FA? Seriously! Let's move on to the interesting part!
-
-**_Domain_ — it's a piece of the Internet that you can name.**
-The potential for creativity is enormous, you're allowed up to 63 characters +  several hundred variations of domain extension such as .com, .org, .icu, etc.
-
-Visit your domain registrar. As an example, we will use [Porkbun](https://porkbun.com).
-
-Select a domain. You could opt for something simple like your surname, such as _smith.live_ or _doe.health_, or go for something more creative like _oops-happens.shop_.
-
-### Recommendations
-
-* **Always check the annual renewal price,** as it can significantly exceed the initial purchase cost.
-* **A normal domain price is $8-10 per year.**
-* **When registering a domain, you must provide a real email and phone number, otherwise, your registration could be revoked.** If you can't renew the domain, the system will not function as intended.
-* **Choose a name that's easy to dictate over the phone and to put on a business card.**
-* **Did I mention 2FA?**
-
-## Connecting Domain to DNS Server
+#### Connecting Domain to DNS Server
 
 {{< tabpane text=true >}}
-  {{% tab "deSEC" %}}
+{{% tab "deSEC" %}}
 
-### If you chose deSEC: How to add a domain
+### How to add a domain on deSEC
 
-1. Go to [this link](https://desec.io/domains) and log in to your account.
+1. [Log in to your account](https://desec.io/domains).
 
 2. Click on the **plus** button.
-{{< imgproc dns_add_domain Fill "626x287" />}}
+   {{< imgproc dns_add_domain Fill "626x287" />}}
 
 3. Enter your domain name. Click **Save**.
 
 4. Copy the names obtained in the **Nameservers** field.
-{{< imgproc dns_add_domain2 Fill "626x287" />}}
+   {{< imgproc dns_add_domain2 Fill "626x287" />}}
 
 For the example domain cat-meowmeow.corp, we obtained the nameservers: **ns1.desec.io** and **ns2.desec.org**. The nameservers you receive might be different.
 
 {{% /tab %}}
-  {{% tab "Cloudflare" %}}
+{{% tab "Cloudflare" %}}
 
-### If you chose Cloudflare: How to add a domain
+### How to add a domain on Cloudflare
 
-1. Go to [this link](https://dash.cloudflare.com) and log in to your account.
+1. [Log in to your account](https://dash.cloudflare.com).
 
 2. On the left menu, click **Websites**, then the blue **Get started** button.
-{{< imgproc dns_add_domain_cloudflare Fill "626x287" />}}
+   {{< imgproc dns_add_domain_cloudflare Fill "626x287" />}}
 
 3. Select the **Free** plan and click **Continue**.
-{{< imgproc dns_add_domain_cloudflare2 Fill "626x287" />}}
+   {{< imgproc dns_add_domain_cloudflare2 Fill "626x287" />}}
 
 4. On the **Review DNS records** tab, don't change anything. Click **Continue**.
-{{< imgproc dns_add_domain_cloudflare3 Fill "626x287" />}}
+   {{< imgproc dns_add_domain_cloudflare3 Fill "626x287" />}}
 
 5. In step 3, copy the **nameservers**. Then click **Continue**.
-{{< imgproc dns_add_domain_cloudflare4 Fill "626x287" />}}
+   {{< imgproc dns_add_domain_cloudflare4 Fill "626x287" />}}
 
 6. On the final page, click **Finish later**.
-{{< imgproc dns_add_domain_cloudflare5 Fill "626x287" />}}
+   {{< imgproc dns_add_domain_cloudflare5 Fill "626x287" />}}
 
 Just now we selected the free plan and obtained the nameservers: **alberto.ns.cloudflare.com** and **michelle.ns.cloudflare.com**. The nameservers you receive might be different.
 
 {{% /tab %}}
-  {{% tab "DigitalOcean DNS (not recommended)" %}}
+{{% tab "DigitalOcean DNS " %}}
 
-### If you chose DigitalOcean DNS: How to add a domain
+### How to add a domain on DigitalOcean DNS
 
 If you plan to use DigitalOcean for both the server and DNS (which we do not recommend), you **will need to create a separate project (in the DigitalOcean interface) for DNS records**.
 
@@ -138,10 +189,10 @@ If the DNS token has access to the server itself, in the event of a breach, the 
 1. Create a new project, then go to manage the new project.
 
 2. Click the **Create** button at the top, and select **Domain/DNS**.
-{{< imgproc docean_create_domain Fill "626x287" />}}
+   {{< imgproc docean_create_domain Fill "626x287" />}}
 
 3. Enter your domain name and select the project created for domain management.
-{{< imgproc docean_project Fill "626x287" />}}
+   {{< imgproc docean_project Fill "626x287" />}}
 
 4. Click **Add Domain**.
 
@@ -152,18 +203,20 @@ You will get the nameservers, which will be needed in the next step.
 
 ## Use the obtained nameservers with your registrar
 
-DigitalOcean has a [good guide](https://docs.digitalocean.com/products/networking/dns/getting-started/dns-registrars/#instructions) for many popular registrars. Even if you are not using DigitalOcean for DNS, this guide can help you!
+DigitalOcean has a good guide for many popular registrars. Even if you have picked another DNS provider, this guide can help you:
 
-Here are the instructions for [Porkbun](https://porkbun.com), but you can use your domain registrar; the steps should be roughly similar.
+- [Point to DigitalOcean Name Servers From Common Domain Registrars](https://docs.digitalocean.com/products/networking/dns/getting-started/dns-registrars/#instructions)
+
+Here are the instructions for [Porkbun](https://porkbun.com), but the steps should be roughly similar for any domain registar.
 
 1. Go to the domain management panel.
-{{< imgproc porkbun Fill "626x287" />}}
+   {{< imgproc porkbun Fill "626x287" />}}
 
 2. Hover over the purchased domain and click **DNS**.
-{{< imgproc porkbun2 Fill "626x287" />}}
+   {{< imgproc porkbun2 Fill "626x287" />}}
 
 3. In the domain management panel, find the **Authoritative nameservers** setting.
-{{< imgproc porkbun3 Fill "626x287" />}}
+   {{< imgproc porkbun3 Fill "626x287" />}}
 
 4. Click **Edit**.
 
@@ -171,93 +224,86 @@ Here are the instructions for [Porkbun](https://porkbun.com), but you can use yo
 
 Within a few minutes or, in the worst case, up to two days, the settings will take effect.
 
-## Generating tokens
-
-**_API tokens_ are almost the same as login and password, only for a program, not a person.**
-SelfPrivacy application uses them to manage services in all accounts instead of you. Convenient!
-
-We do not need a token for your domain registrar. But we need a DNS provider token to manage the domain.
-
 {{< tabpane text=true >}}
-  {{% tab "deSEC" %}}
+{{% tab "deSEC" %}}
 
-### If you have chosen deSEC: How to get a token
+### How to get a token on deSEC
 
-1. Log in [here](https://desec.io/login).
+1. [Log into deSEC](https://desec.io/login).
 
-2. Go to the [Domains page](https://desec.io/domains).
+2. [Go to the Domains page](https://desec.io/domains).
 
 3. Go to the **Token management** tab.
 
 4. Click on the round "plus" button in the upper right corner.
-{{< imgproc desec-tokenmanagment Fill "626x287" />}}
+   {{< imgproc desec-tokenmanagment Fill "626x287" />}}
 
 5. "**Generate New Token**" dialogue must be displayed. Enter any **Token name** you wish. Advanced settings are not required, so do not touch anything there.
 
 6. Click on **Save**.
 
 7. Make sure you save the token's "**secret value**" as it will only be displayed once.
-{{< imgproc dncsec-copy Fill "626x287" />}}
+   {{< imgproc dncsec-copy Fill "626x287" />}}
 
 8. Now you can safely **close** the dialogue.
 
 {{% /tab %}}
-  {{% tab "Cloudflare" %}}
+{{% tab "Cloudflare" %}}
 
-### If you have chosen Cloudflare: How to get a token
+### How to get a token on Cloudflare
 
 {{< video src="Cloudflare" muted="true" autoplay="true" autoplay="true" loop="true" >}}
 
-1. Visit the following [link](https://dash.cloudflare.com/) and log in to the account you created earlier.
+1. [Log in to Cloudflare](https://dash.cloudflare.com/).
 
 2. Click on the profile icon in the upper right corner (for the mobile version of the site:
-click on the **menu** button with three horizontal bars in the upper left corner).
-From the menu that appears, click **My Profile**.
-{{< imgproc cloudflare-my-profile Fill "626x287" />}}
+   click on the **menu** button with three horizontal bars in the upper left corner).
+   From the menu that appears, click **My Profile**.
+   {{< imgproc cloudflare-my-profile Fill "626x287" />}}
 
 3. We have four configuration categories to choose from: **Preferences**, **Authentication**,
-**API Tokens** and **Sessions**. Select **API Tokens**.
+   **API Tokens** and **Sessions**. Select **API Tokens**.
 
 4. The first item we see is the **Create Token** button. Click it.
 
 5. Scroll down until you see the **Create Custom Token** field and the **Get Started** button on the right side.
-Press it.
+   Press it.
 
 6. In the **Token Name** field, give your token a name. You can create your own name and treat it like a pet name :)
 
 7. Next, we have **Permissions**. In the first field, choose **Zone**.
-In the second field, in the middle, select **DNS**. In the last field, select **Edit**.
+   In the second field, in the middle, select **DNS**. In the last field, select **Edit**.
 
 8. Click on the blue label at the bottom **+ Add more** (just below the left field that we filled in earlier).
-Voila, we have new fields. Let's fill them in the same way as in the previous section, in the first field
-we choose **Zone**, in the second one also **Zone**. And in the third one we press **Read**. Let's check what we have:
+   Voila, we have new fields. Let's fill them in the same way as in the previous section, in the first field
+   we choose **Zone**, in the second one also **Zone**. And in the third one we press **Read**. Let's check what we have:
 
 {{< imgproc cloudflare-permissions Fill "628x203" />}}
 Your selection must look like this.
 
 9. Next, look at **Zone Resources**. Below this heading there is a line with two fields.
-The first should be **Include**, and the second should be **Specific Zone**.
-Once you select **Specific Zone**, another field will appear on the right. Here you select our domain.
+   The first should be **Include**, and the second should be **Specific Zone**.
+   Once you select **Specific Zone**, another field will appear on the right. Here you select our domain.
 
 10. Scroll to the bottom and click the blue button **Continue to Summary**.
 
 11. Check that you have selected everything correctly. You should see a line like this:
-your.domain - **DNS:Edit, Zone:Read**.
+    your.domain - **DNS:Edit, Zone:Read**.
 
 12. Press **Create Token**.
 
 13. Copy the created token.
 
 {{% /tab %}}
-  {{% tab "DigitalOcean DNS" %}}
+{{% tab "DigitalOcean DNS" %}}
 
-### If you chose DigitalOcean DNS: How to get a token
+### How to get a token on DigitalOcean DNS
 
 The instructions for obtaining a token for DigitalOcean DNS are similar to those used for DigitalOcean hosting servers. However, for managing DNS, you need to create a separate project. Be careful in the project selection menu to avoid confusion. Tokens from different projects should not be the same.
 
 {{< video src="do" muted="true" autoplay="true" loop="true" >}}
 
-1. Go to [this link](https://cloud.digitalocean.com/projects) and log in to the previously created account.
+1. [Log in to Digital Ocean](https://cloud.digitalocean.com/projects).
 
 2. In the left menu, go to the **API** page - the last item at the very bottom.
 
@@ -275,27 +321,28 @@ The instructions for obtaining a token for DigitalOcean DNS are similar to those
 
 {{< /tabpane >}}
 
-### How to get server provider token
+### Hosting provider
+
+#### How to get server provider token
 
 {{< tabpane text=true >}}
+{{% tab "Hetzner" %}}
 
-  {{% tab "Hetzner" %}}
+### Hetzner
 
-### If you chose Hetzner
-
-1. Visit the following [link](https://console.hetzner.cloud/). Authorize the account you created earlier.
+1. [Log in to Hetzner](https://console.hetzner.cloud/).
 
 2. Open the project you created. If none exists, create one.
 
 3. _Point the mouse at the side panel._ It should open and show you menu items. We are interested in the last one — **Security** (with a key icon).
-{{< imgproc hetzner Fill "626x287" />}}
+   {{< imgproc hetzner Fill "626x287" />}}
 
 4. Next, at the top of the interface we see something like the following list:
-**SSH Keys, API Tokens, Certificates, Members.**
-We need the **API Tokens**. Click on it.
+   **SSH Keys, API Tokens, Certificates, Members.**
+   We need the **API Tokens**. Click on it.
 
 5. On the right side of the interface you will see the **Generate API token** button. Press it.
-{{< imgproc hetzner2 Fill "626x287" />}}
+   {{< imgproc hetzner2 Fill "626x287" />}}
 
 6. In the **Description** field, give your token a name (this can be any name that you like, it does not change anything in essence).
 
@@ -304,17 +351,17 @@ We need the **API Tokens**. Click on it.
 8. Click **Generate API Token.**
 
 9. A window with your token will appear, save it.
-{{< imgproc hetzner3 Fill "626x287" />}}
+   {{< imgproc hetzner3 Fill "626x287" />}}
 
 {{% /tab %}}
 
-  {{% tab "DigitalOcean" %}}
+{{% tab "DigitalOcean" %}}
 
-### If you chose DigitalOcean
+### DigitalOcean
 
 {{< video src="do" muted="true" autoplay="true" loop="true" >}}
 
-1. Go to [this link](https://cloud.digitalocean.com/account/) and log in to the previously created account.
+1. [Log in to Digital Ocean](https://cloud.digitalocean.com/account/).
 
 2. In the left menu, go to the **API** page - the last item at the very bottom.
 
@@ -326,11 +373,13 @@ We need the **API Tokens**. Click on it.
 
 {{< /tabpane >}}
 
-## How to get Backblaze token
+### Backup provider
+
+#### How to get Backblaze token
 
 {{< video src="Backblaze" muted="true" autoplay="true" autoplay="true" loop="true" >}}
 
-1. Visit the following [link](https://secure.backblaze.com/user_overview.htm) and log in to the previously created account.
+1. [Log in to Backblaze](https://secure.backblaze.com/user_overview.htm).
 
 2. On the left side of the interface, select **App Keys** in the **B2 Cloud Storage** subcategory.
 
@@ -339,35 +388,3 @@ We need the **API Tokens**. Click on it.
 4. In the appeared pop-up window confirm the generation.
 
 5. Copy **keyID** and **applicationKey**.
-
----
-
-## Open the Application
-
-Enter the setup wizard. It's time to use the tokens we obtained earlier.
-
-The application will prompt you to choose the server location and specifications. We recommend selecting a server closer to your current location.
-If you have around 5 users, a server with minimal specifications will be sufficient.
-
-The application will prompt you to create a master account that will act as the administrator. Save the account password in a password manager, such as [KeePassXC](https://keepassxc.org/download/).
-
-At the end, click "Create Server", the process may take up to 30 minutes.
-
-If something goes wrong, contact the [support chats]({{< relref "/docs/FAQ/_index.md#how-to-get-help" >}}).
-
----
-
-🎉 Congratulations! You are now ready to use private services.
-
----
-
-### After installation, we recommend creating a server recovery key
-
-If something happens to your device, with the recovery key, you can seamlessly connect to the old server.
-
-In the app, go to the "More" menu, then "Recovery Key". Click "Generate Key".
-
-You will see a list of words — this will be your key. Save it in a password manager, such as [KeePassXC](https://keepassxc.org/download/).
-For security reasons, the application does not allow copying the key.
-
-**Remember, possessing this key gives an attacker full access to your server.**

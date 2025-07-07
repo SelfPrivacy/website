@@ -31,20 +31,6 @@ Why does a company need its own email and messenger? The answer is simple: to ke
 
 If you want flexible self-host tools that you can customise, or you just don't trust big companies and want to keep your data under your own control, self-hosting is for you.
 
-## Can I trust my hosting provider?
-
-We have all experienced being disconnected from the Internet due to overdue payments, or having our home power cut off due to technical problems somewhere in the house or city. Therefore, in order to provide a stable online service, they turn to hosting providers - special companies that provide computer facilities for rent and undertake to do everything possible for their stable operation: backup power supply schemes of equipment in case of emergency, backup highways to connect to the Internet, as well as protection against earthquakes, fires and floods according to the latest science and technology.
-
-A reasonable question: can you trust these services, since all the data stored on your leased server is, after all, the data stored on the disc provider's discs.
-
-There is no clear answer to this question, because at the request of law enforcement agencies from the provider's jurisdiction, your data will surely be handed over without too many questions. But... do you often have problems with the foreign law?
-
-## The hoster is asking for my passport, what should I do?
-
-The SelfPrivacy infrastructure currently relies on the hosting capabilities of Hetzner and DigitalOcean. Sometimes the hosting provider may ask for proof of identity when you sign up. This protects them from spammers. In addition, the European jurisdiction requires to know your customer ([KYC](https://en.wikipedia.org/wiki/Know_your_customer)). We apologise for the fact that Hetzner is not involved in the collection of unnecessary data and the disclosure of information about users.
-
-Providing photos or photocopies of documents to anyone online is a bad practice that we condemn. But thousands of users and we can vouch for the reliability of Hetzner, which is more privacy oriented. They have been around for many years and have a good reputation. For our part, however, we are looking for alternative solutions to this problem.
-
 ## Will this protect me from the FBI, FSB, Mi6, ...?
 
 We do our best to keep your data technically intact. But your hosting has to comply with the laws of its jurisdiction. We choose to host in as legal a jurisdiction as possible. So unless you are involved in criminal activities such as drug dealing, illegal porn, terrorism, and the like, your data is unlikely to be threatened.
@@ -61,11 +47,9 @@ No, we do not make money from users. We have no agreements with ISPs, nor do we 
 
 We are a non-profit project and do not make money from our users. Our main sponsor is the European fund [NLnet](https://nlnet.nl). Here is [our project page on the fund's website](https://nlnet.nl/project/SelfPrivacy/).
 
-We are also supported by the fund [Privacy Accelerator](https://privacyaccelerator.org/) and your [donations]({{< relref "/docs/About us/donations" >}}).
+We are also supported by the fund [Privacy Accelerator](https://privacyaccelerator.org/) and your [donations]({{< ref "/about/donations" >}}).
 
 ## What's the point of a non-profit project?
-
-In a climate of aggressive consumerism, where only stories about effective business sell like hot cakes, non-profit projects are cautious.
 
 The main motive behind SelfPrivacy that runs through our team is to make using the internet a little more comfortable, a little easier and - most importantly - a little more private.
 

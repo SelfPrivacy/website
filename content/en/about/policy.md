@@ -1,4 +1,5 @@
 ---
+type: "docs"
 title: "Privacy Policy"
 date: 2023-05-15
 weight: 5
