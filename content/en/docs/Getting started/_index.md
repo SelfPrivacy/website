@@ -15,20 +15,20 @@ The SelfPrivacy server is created within an hour. **It is available only in clou
 
 Delegating installation risks your privacy and security.
 
-#### To start, you need these things:
+### To start, you need these things:
 
-##### Money on the card: $15 to start and ~ $5 per month
+#### Money on the card: $15 to start and ~ $5 per month
 
 SelfPrivacy app is free, but hosting and domain name registrars are not.
 
-##### Passport (optional)
+#### Passport (optional)
 
 The hosting provider may ask for proof of identity when you sign up.
 
 In addition, European jurisdiction requires to [know your customer](https://en.wikipedia.org/wiki/Know_your_customer).
 Providing photos or photocopies of documents to anyone online is a bad practice that we condemn.
 
-##### Prepare a password manager
+### Prepare a password manager
 
 You will register many different accounts. `Qwerty123` or `VerySecurePassw0rd` are very bad passwords. A good password is a passphrase:
 
@@ -44,7 +44,7 @@ It's a good security practice to store passwords in a password manager such as [
 
 [Step 1: Domain](#step-1-domain)
 
-We will be [purchasing a domain](#purchasing-a-domain), then [connecting it to the DNS provider](#chose-dns-provider).
+We will be [purchasing a domain](#purchasing-a-domain), then [connecting it to the DNS provider](#choose-dns-provider).
 
 [Step 2: Generating API access tokens](#step-2-generating-api-tokens)
 
@@ -81,7 +81,7 @@ As an example for the guide, we will use [Porkbun](https://porkbun.com).
 
 ### Choose a domain
 
-Domains support hundreds of extensions such as `.com`, `.me`, `.love`, `.rock`, etc.
+Domains support hundreds of extensions such as `.com`, `.me`, `.love`, `.rocks`, etc.
 
 - Always check the annual renewal price, as it can significantly exceed the initial purchase cost
 - A normal domain price is $8-15 per year
@@ -98,7 +98,7 @@ For example, it can configure links such as:
 - `cloud.your.domain` -> your **file-cloud service**
 - `password.your.domain` -> your **password manager service**
 
-##### **We support three DNS providers:** pick one from the list below
+**We support three DNS providers:** pick one from the list below
 
 | Provider                                                                   | Privacy Law                                                                                  | Tracking | Jurisdiction |
 | -------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------- | ------------ |
@@ -285,9 +285,9 @@ Press it.
 
 7. In the **Token Name** field, give your token any name
 
-9. In **Permissions**. Click on the blue label at the bottom **+ Add more**
+8. In **Permissions**. Click on the blue label at the bottom **+ Add more**
 
-10. Copy the settings shown in the screenshot below
+9. Copy the settings shown in the screenshot below
 
 <details>
    <summary>Text settings description</summary>
@@ -301,19 +301,19 @@ Second line: **Zone**, **Zone**, **Read**
 {{< imgproc cloudflare-permissions Fill "628x203" />}}
 Your selection must look like this.
 
-11. Next, look at **Zone Resources**. Below this heading there is a line with two fields.
+10. Next, look at **Zone Resources**. Below this heading there is a line with two fields.
 The first should be **Include**, and the second should be **Specific Zone**.
 Once you select **Specific Zone**, another field will appear on the right. Here you select your domain.
 
-12. Scroll to the bottom and click the blue button **Continue to Summary**.
+11. Scroll to the bottom and click the blue button **Continue to Summary**.
 
-13. Check that you have selected everything correctly. You should see a line like this:
+12. Check that you have selected everything correctly. You should see a line like this:
 
 ```your.domain - DNS:Edit, Zone:Read```
 
-14. Press **Create Token**
+13. Press **Create Token**
 
-15. Copy the created token
+14. Copy the created token
 
 {{% /tab %}}
   {{% tab "DigitalOcean DNS" %}}
@@ -324,20 +324,20 @@ Once you select **Specific Zone**, another field will appear on the right. Here 
 
 {{< imgproc do_dns_create_token Fill "1039x492" />}}
 
-4. Set **Expiration** to **No expire**.
+2. Set **Expiration** to **No expire**.
 **Scopes** to **Custom Scopes**.
 
 {{< imgproc do_dns_create_token2 Fill "1037x736" />}}
 
-5. In the Custom Scopes token rights menu, select only **domain**
+3. In the Custom Scopes token rights menu, select only **domain**
 
 {{< imgproc do_dns_create_token3 Fill "688x988" />}}
 
-6. Click **Generate Token**.
+4. Click **Generate Token**.
 
 {{< imgproc do_dns_create_token4 Fill "636x290" />}}
 
-7. **Copy the token**.
+5. **Copy the token**.
 
 {{% /tab %}}
 
@@ -368,23 +368,23 @@ Once you select **Specific Zone**, another field will appear on the right. Here 
 
 2. Visit the [hetzner console page](https://console.hetzner.cloud/)
 
-2. Create a project
+3. Create a project
 
-3. **Point the mouse at the side panel.** It should open and show you menu items. Click on **Security** (with a key icon).
+4. **Point the mouse at the side panel.** It should open and show you menu items. Click on **Security** (with a key icon).
 {{< imgproc hetzner Fill "1185x571" />}}
 
-4. At the top of the interface click on **API Tokens**
+5. At the top of the interface click on **API Tokens**
 
-5. On the right side press the **Generate API token** button
+6. On the right side press the **Generate API token** button
 
-6. Enter any name in the **Description** field
+7. Enter any name in the **Description** field
 
-7. In **Permissions** select **Read & Write**
+8. In **Permissions** select **Read & Write**
 {{< imgproc hetzner2 Fill "558x382" />}}
 
-8. Click **Generate API Token**
+9. Click **Generate API Token**
 
-9. Save the token
+10. Save the token
 {{< imgproc hetzner3 Fill "556x235" />}}
 
 {{% /tab %}}
@@ -406,12 +406,12 @@ We will generate tokens with different permissions for security reasons.
 
 {{< imgproc do_dns_create_token Fill "1039x492" />}}
 
-4. Set **Expiration** to **No expire**.
+2. Set **Expiration** to **No expire**.
 **Scopes** to **Custom Scopes**.
 
 {{< imgproc do_dns_create_token2 Fill "1037x736" />}}
 
-5. In the Custom Scopes token rights menu, select:
+3. In the Custom Scopes token rights menu, select:
 
 - `account`
 - `block_storage`
@@ -427,9 +427,9 @@ We will generate tokens with different permissions for security reasons.
 
 **Double check that you select the correct rights! Total Custom Scopes must be 25.**
 
-6. Click **Generate Token**.
+4. Click **Generate Token**.
 
-7. **Copy the token**.
+5. **Copy the token**.
 
 {{% /tab %}}
 
