@@ -94,8 +94,8 @@ On the deployed server, the following components are responsible for sending, re
 - Dovecot 2 — IMAP server;
 - Rspamd — SPAM filter.
 
-You can read more about using email on the [service page](https://selfprivacy.org/docs/services/email/).
+You can read more about using email on the [service page](https://selfprivacy.org/docs/After installation/services/email/).
 
 ## Sending Email does not work
 
-The issue is described on the [service page]({{< relref "/docs/services/email/#sending-email-does-not-work" >}}).
+The issue is described on the [service page]({{< relref "/docs/After installation/services/email/#sending-email-does-not-work" >}}).

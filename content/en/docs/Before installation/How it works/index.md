@@ -46,7 +46,7 @@ Each service has its own administrator interface that allows you to manage users
 
 - All transactions take place between your copy of application, your server, and your service providers. SelfPrivacy isn't involved. We don't know which providers you use, which server you've picked and which services do you use.
 - All data is encrypted
-- All backups of your services leave your server in a fully encrypted form. You can read more about this in our [privacy policy]({{< ref "/privacy-policy/" >}}).
+- All backups of your services leave your server in a fully encrypted form. You can read more about this in our [privacy policy]({{< ref "about/policy.md/" >}}).
 
 ## SelfPrivacy is made up of several parts
 

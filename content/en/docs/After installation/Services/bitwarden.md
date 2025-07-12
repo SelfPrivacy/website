@@ -15,7 +15,7 @@ Information security experts recommend using complex passwords and creating a un
 - [Source code (Github)](https://github.com/bitwarden/)
 
 ## Recommended clients
-- WEB-interface: available after [setting up the SelfPrivacy server]({{< ref "docs/Getting started/_index.md" >}}), at `https://password.YOUR.DOMAIN`
+- WEB-interface: available after [setting up the SelfPrivacy server]({{< ref "docs/Before installation/Getting started/_index.md" >}}), at `https://password.YOUR.DOMAIN`
 - [Official client](https://bitwarden.com/download/) (GNU/Linux, Windows, macOS, Android, iOS)
 
 ## Setting an admin token manually

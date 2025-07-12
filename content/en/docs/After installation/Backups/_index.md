@@ -5,6 +5,8 @@ date: 2023-07-31
 weight: 5
 description: >
     Backing up your services so that they are not lost
+aliases:
+  - /en/docs/backups
 ---
 
 ## Why backing up

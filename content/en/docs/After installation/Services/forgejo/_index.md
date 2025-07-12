@@ -32,7 +32,7 @@ For details, [what is SSO and how to use it?](https://selfprivacy.org/blog/2025/
 
 ## Recommended clients
 
-- WEB-interface: available after [setting up the SelfPrivacy server]({{< ref "docs/Getting started/_index.md" >}}), at `https://git.YOUR.DOMAIN`
+- WEB-interface: available after [setting up the SelfPrivacy server]({{< ref "docs/Before installation/Getting started/_index.md" >}}), at `https://git.YOUR.DOMAIN`
 - [Official console git client](https://git-scm.com/downloads) (GNU/Linux, Windows, macOS, *unix)
 
 If you want a client with a graphical interface, you can choose it from [list of recommendations on the official website.](https://git-scm.com/download/gui/linux)

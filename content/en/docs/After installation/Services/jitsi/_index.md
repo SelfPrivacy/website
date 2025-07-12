@@ -16,7 +16,7 @@ It is similar to proprietary services like Google Meet or Zoom, but unlike them,
 
 ## Recommended official clients
 
-- WEB-interface: available after [setting up the SelfPrivacy server]({{< ref "docs/Getting started/_index.md" >}}), at `https://meet.YOUR.DOMAIN`.
+- WEB-interface: available after [setting up the SelfPrivacy server]({{< ref "docs/Before installation/Getting started/_index.md" >}}), at `https://meet.YOUR.DOMAIN`.
 - [Android](https://f-droid.org/en/packages/org.jitsi.meet/)
 - [iOS](https://apps.apple.com/us/app/jitsi-meet/id1165103905)
 - [Flatpak](https://flathub.org/apps/org.jitsi.jitsi-meet)

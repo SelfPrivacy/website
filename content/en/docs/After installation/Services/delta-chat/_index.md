@@ -8,7 +8,7 @@ description: >
 
 **[Delta.Chat](https://delta.chat) is a messenger based on the email protocol.**
 
-Delta.Chat will use [your mail server set up](/docs/Services/email/) by SelfPrivacy.
+Delta.Chat will use [your mail server set up](/docs/After installation/Services/email/) by SelfPrivacy.
 If your conversation partner doesn't use Delta.Chat, it will be just an ordinary email correspondence for him.
 
 - [Official project website](https://delta.chat)
