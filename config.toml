@@ -50,14 +50,14 @@ languageName ="English"
 weight = 1
 [languages.en.params]
 description = "SelfPrivacy app allows you to set up self-hosted services and manage them."
-[languages.ru]
-title = "SelfPrivacy"
-languageName ="Русский"
-contentDir = "content/ru"
-[languages.ru.params]
-description = "Приложение SelfPrivacy поможет настроить селфхост-сервисы и управлять ими"
-time_format_default = "02.01.2006"
-time_format_blog = "02.01.2006"
+# [languages.ru]
+# title = "SelfPrivacy"
+# languageName ="Русский"
+# contentDir = "content/ru"
+# [languages.ru.params]
+# description = "Приложение SelfPrivacy поможет настроить селфхост-сервисы и управлять ими"
+# time_format_default = "02.01.2006"
+# time_format_blog = "02.01.2006"
 
 [markup]
   [markup.tableOfContents]
