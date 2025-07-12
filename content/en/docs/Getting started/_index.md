@@ -320,6 +320,12 @@ Once you select **Specific Zone**, another field will appear on the right. Here 
 
 ### **If you chose DigitalOcean DNS:** How to get a token
 
+{{% alert title="Do not reuse tokens!" color="warning" %}}
+  If you're using DigitalOcean as your DNS provider: do not use a previously created token.
+
+  We will generate tokens with different permissions for security reasons.
+{{% /alert %}}
+
 1. Go to [DigitalOcean **API** menu](https://cloud.digitalocean.com/account/api/tokens). Click **Generate New Token**
 
 {{< imgproc do_dns_create_token Fill "1039x492" />}}
@@ -389,18 +395,9 @@ Once you select **Specific Zone**, another field will appear on the right. Here 
 
 {{% /tab %}}
 
-  {{% tab "DigitalOcean" %}}
+{{% tab "DigitalOcean" %}}
 
-### **If you chose DigitalOcean:** How to get a token
-
-{{% alert title="Do not reuse tokens!" color="warning" %}}
-
-this is tab bug
-
-If you're using DigitalOcean as your DNS provider: do not use a previously created token.
-
-We will generate tokens with different permissions for security reasons.
-{{% /alert %}}
+  ### **If you chose DigitalOcean:** How to get a token
 
 1. Go to [DigitalOcean **API** menu](https://cloud.digitalocean.com/account/api/tokens). Click **Generate New Token**
 
