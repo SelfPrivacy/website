@@ -1,0 +1,8 @@
+{{ $style := .Get 0 }}
+{{ $icon := .Get 1 }}
+
+<span>
+    <svg>
+        <use {{ printf "xlink:href=\"images/icons/%s.svg#%s\"" $style $icon | safeHTMLAttr }}></use>
+    </svg>
+</span>
