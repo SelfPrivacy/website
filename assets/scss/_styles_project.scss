@@ -64,15 +64,19 @@
       align-items: center;
       border-radius: .1rem;
       padding: .5rem;
-      svg {
-        height: 1rem;
-        fill: currentColor;
-      }
     }
   }
   span i {
     margin: auto;
   }
+}
+
+.td-page-meta a span svg,
+.sp-footer .nav-link span svg {
+  display: inline-flex;
+  height: 1rem;
+  width: 1rem;
+  fill: currentColor;
 }
 
 .sp-service-icon {
