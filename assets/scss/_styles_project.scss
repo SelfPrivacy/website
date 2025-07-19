@@ -64,6 +64,10 @@
       align-items: center;
       border-radius: .1rem;
       padding: .5rem;
+      svg {
+        height: 1rem;
+        fill: currentColor;
+      }
     }
   }
   span i {
