@@ -10,6 +10,8 @@ description: >
 
 It is similar to proprietary services like Google Meet or Zoom, but unlike them, it does not have limitations in its free version.
 
+{{< imgproc jitsi Fill "1656x1293" />}}
+
 - [Official project website](https://jitsi.org/)
 - [Documentation](https://jitsi.github.io/handbook/docs/intro)
 - [Source code (Github)](https://github.com/jitsi)
