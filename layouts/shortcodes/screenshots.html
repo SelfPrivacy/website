@@ -1,26 +1,12 @@
 {{ $lang := .Page.Lang }}
 {{ $srcFiles := (resources.Match (printf "images/screenshots/%s/*" $lang)) }}
 
-{{ $tinyw := default "500" }}
-{{ $smallw := default "800" }}
-{{ $mediumw := default "1200" }}
-{{ $largew := default "2400" }}
+{{ $tinyw := default "300" }}
+{{ $smallw := default "400" }}
+{{ $mediumw := default "800" }}
+{{ $largew := default "1200" }}
 
-<div id="screenshotsCarouselControls" class="carousel slide" data-bs-ride="false">
-  <div class="carousel-indicators">
-    {{ range $i, $src := $srcFiles }}
-      <button type="button" data-bs-target="#screenshotsCarouselControls" data-bs-slide-to="{{ $i }}" {{ if eq $i 0 }} class="active" aria-current="true" {{ end }}></button>
-    {{ end }}
-  </div>
-  <button class="carousel-control-prev" type="button" data-bs-target="#screenshotsCarouselControls" data-bs-slide="prev">
-    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Previous</span>
-  </button>
-  <button class="carousel-control-next" type="button" data-bs-target="#screenshotsCarouselControls" data-bs-slide="next">
-    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Next</span>
-  </button>
-  <div class="carousel-inner rounded">
+<div class="screenshots">
     {{ range $i, $src := $srcFiles }}
 
       {{ $tiny := $src.Resize (printf "%sx" $tinyw) }}
@@ -28,9 +14,8 @@
       {{ $medium:= $src.Resize (printf "%sx" $mediumw) }}
       {{ $large := $src.Resize (printf "%sx" $largew) }}
 
-      <div class="carousel-item {{ if eq $i 0 }} active {{ end }}">
         <img
-          class = "d-block w-100"
+          class = "screenshot"
           srcset='
             {{ with $tiny.RelPermalink }} {{.}} {{(printf "%sw" $tinyw)}} {{ end }},
             {{ with $small.RelPermalink }} {{.}} {{(printf "%sw" $smallw)}} {{ end }},
@@ -45,7 +30,5 @@
             100%
           '
         >
-      </div>
     {{ end }}
-  </div>
 </div>
