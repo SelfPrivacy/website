@@ -46,7 +46,7 @@ menu:
       url: "https://git.selfprivacy.org"
       weight: 3
     - name: "Blog"
-      pageRef: "/blog"
+      pageRef: "/posts"
       weight: 3
 
   # before: []
