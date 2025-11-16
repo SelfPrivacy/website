@@ -4,7 +4,7 @@
 # hugo server --printPathWarnings --disableFastRender --cleanDestinationDir=true --logLevel=debug \
 # --gc -M -s exampleSite --themesDir ../.. -b http://127.0.0.1/
 
-baseURL: http://0.0.0.0:1313/
+baseURL: selfprivacy.org
 title: SelfPrivacy
 theme: hugo-book
 
@@ -50,13 +50,13 @@ menu:
       weight: 3
 
   # before: []
-  after:
-    - name: "Github"
-      url: "https://github.com/alex-shpak/hugo-book"
-      weight: 10
-    - name: "Hugo Themes"
-      url: "https://themes.gohugo.io/themes/hugo-book/"
-      weight: 20
+  # after:
+  #   - name: "Github"
+  #     url: "https://github.com/alex-shpak/hugo-book"
+  #     weight: 10
+  #   - name: "Hugo Themes"
+  #     url: "https://themes.gohugo.io/themes/hugo-book/"
+  #     weight: 20
 
 params:
   # (Optional, default light) Sets color theme: light, dark or auto.

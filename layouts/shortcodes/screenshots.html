@@ -7,28 +7,28 @@
 {{ $largew := default "1200" }}
 
 <div class="screenshots">
-    {{ range $i, $src := $srcFiles }}
+  {{ range $i, $src := $srcFiles }}
 
-      {{ $tiny := $src.Resize (printf "%sx" $tinyw) }}
-      {{ $small := $src.Resize (printf "%sx" $smallw) }}
-      {{ $medium:= $src.Resize (printf "%sx" $mediumw) }}
-      {{ $large := $src.Resize (printf "%sx" $largew) }}
+    {{ $tiny := $src.Resize (printf "%sx" $tinyw) }}
+    {{ $small := $src.Resize (printf "%sx" $smallw) }}
+    {{ $medium:= $src.Resize (printf "%sx" $mediumw) }}
+    {{ $large := $src.Resize (printf "%sx" $largew) }}
 
-        <img
-          class = "screenshot"
-          srcset='
-            {{ with $tiny.RelPermalink }} {{.}} {{(printf "%sw" $tinyw)}} {{ end }},
-            {{ with $small.RelPermalink }} {{.}} {{(printf "%sw" $smallw)}} {{ end }},
-            {{ with $medium.RelPermalink }} {{.}} {{(printf "%sw" $mediumw)}} {{ end }},
-            {{ with $large.RelPermalink }} {{.}} {{(printf "%sw" $largew)}} {{ end }}
-          '
-          sizes='
-            (max-width: {{(printf "%spx" $tinyw)}}) {{(printf "%spx" $tinyw)}},
-            (max-width: {{(printf "%spx" $smallw)}}) {{(printf "%spx" $smallw)}},
-            (max-width: {{(printf "%spx" $mediumw)}}) {{(printf "%spx" $mediumw)}},
-            (max-width: {{(printf "%spx" $largew)}}) {{(printf "%spx" $largew)}},
-            100%
-          '
-        >
-    {{ end }}
+      <img
+        class = "screenshot"
+        srcset='
+          {{ with $tiny.RelPermalink }} {{.}} {{(printf "%sw" $tinyw)}} {{ end }},
+          {{ with $small.RelPermalink }} {{.}} {{(printf "%sw" $smallw)}} {{ end }},
+          {{ with $medium.RelPermalink }} {{.}} {{(printf "%sw" $mediumw)}} {{ end }},
+          {{ with $large.RelPermalink }} {{.}} {{(printf "%sw" $largew)}} {{ end }}
+        '
+        sizes='
+          (max-width: {{(printf "%spx" $tinyw)}}) {{(printf "%spx" $tinyw)}},
+          (max-width: {{(printf "%spx" $smallw)}}) {{(printf "%spx" $smallw)}},
+          (max-width: {{(printf "%spx" $mediumw)}}) {{(printf "%spx" $mediumw)}},
+          (max-width: {{(printf "%spx" $largew)}}) {{(printf "%spx" $largew)}},
+          100%
+        '
+      >
+  {{ end }}
 </div>
