@@ -40,7 +40,7 @@ menu:
       pageRef: "/docs/"
       weight: 1
     - name: "Downloads"
-      pageRef: "/Downloads/"
+      pageRef: "/download"
       weight: 2
     - name: "Source"
       url: "https://git.selfprivacy.org"
