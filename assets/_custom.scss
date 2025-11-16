@@ -1,0 +1,48 @@
+html {
+  font-family: Barlow, sans-serif;
+  // todo
+  // improve font fallback shift by creating a custom @font-face with similar font-metrics
+  // see: https://developer.chrome.com/blog/font-fallbacks
+}
+
+h1 {
+  font-size: 3rem !important;
+}
+
+.cta {
+  font-size: 2rem !important;
+  line-height: 3rem !important;
+}
+
+h1, h2, h3, strong {
+  font-weight: 600 !important;
+}
+
+h1, h2, h3 {
+  margin-bottom: 0.5rem !important;
+}
+
+section {
+  margin: 4rem 0 8rem 0;
+}
+.screenshots {
+  display: flex;
+  flex-direction: row;
+  height: 24rem;
+  margin: 4rem 0px;
+}
+
+.screenshot {
+  max-height: 60vh;
+  width: auto
+}
+
+object {
+  mix-blend-mode: multiply;
+  max-width: 40ch;
+}
+
+.book-btn:hover {
+  background-color: var(--color-link) !important;
+  color: var(--body-background) !important;
+}
