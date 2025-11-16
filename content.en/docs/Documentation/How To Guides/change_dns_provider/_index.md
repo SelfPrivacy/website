@@ -25,14 +25,14 @@ A nameserver is a server that translates your domain (letters) into a server IP 
 2. On [the "domains" page](https://desec.io/domains), click on the “plus” button.
 
 
-{{< image src="desec1" >}}
+{{< image src="desec1.png" >}}
 
 
 3. Enter your domain.
 
 4. Copy "nameservers".
 
-{{< image src="desec2" >}}
+{{< image src="desec2.png" >}}
 
 
 Now go to the website of the domain registrar from whom you purchased the domain.
@@ -42,13 +42,13 @@ The actions will be similar for all providers, we will show using [Porkbun](http
 
 2. Find there the “Authoritative nameservers” parameter.
 
-{{< image src="namechip1" >}}
+{{< image src="namechip1.png" >}}
 
 3. Replace the current addresses with those that we copied from deSEC in the instructions earlier.
 
 4. Save the changes.
 
-{{< image src="namechip3" >}}
+{{< image src="namechip3.png" >}}
 
 ---
 
@@ -62,7 +62,7 @@ The actions will be similar for all providers, we will show using [Porkbun](http
 
 4. Click on the round "plus" button in the upper right corner.
 
-{{< image src="desec" >}}
+{{< image src="desec.png" >}}
 
 5. "**Generate New Token**" dialogue must be displayed. Enter any **Token name** you wish. Advanced settings are not required, so do not touch anything there.
 
@@ -70,7 +70,7 @@ The actions will be similar for all providers, we will show using [Porkbun](http
 
 7. Make sure you save the token's "**secret value**" as it will only be displayed once.
 
-{{< image src="dncsec" >}}
+{{< image src="dncsec.png" >}}
 
 8. Now you can safely **close** the dialogue.
 
@@ -87,11 +87,11 @@ Log into both [CloudFlare](https://cloudflare.com/) and [deSEC](https://desec.io
 
 Follow [the link](https://desec.io/) in the “Domain Management” panel, click on your domain.
 
-{{< image src="howtodesec1" >}}
+{{< image src="howtodesec1.png" >}}
 
 Now you can add new entries to it using the “Plus” button.
 
-{{< image src="howtodesec2" >}}
+{{< image src="howtodesec2.png" >}}
 
 
 ### On the CloudFlare website
@@ -100,18 +100,18 @@ Follow [this link](https://cloudflare.com/) and go to the settings of your domai
 
 Select your domain.
 
-{{< image src="howcloudflare2" >}}
+{{< image src="howcloudflare2.png" >}}
 
 Now go to "DNS", then "Records".
 
-{{< image src="howcloudflare" >}}
+{{< image src="howcloudflare.png" >}}
 
 
 ### First record: api
 
 Based on the example in the screenshot, transfer the parameters of your "api" record (look at the "Name" column) according to their colors.
 
-{{< image src="replace1" >}}
+{{< image src="replace1.png" >}}
 
 On the left side of the screenshot is deSEC, and on the right side is Cloudflare. You need to sequentially transfer each parameter of this record.
 
@@ -121,7 +121,7 @@ Create a new record of type "A", in the "IPv4 address" field, enter your server 
 
 **You don't need to transfer all the records!** You have created two records, and the third one has already been created for you.
 
-{{< image src="replace2" >}}
+{{< image src="replace2.png" >}}
 
 ---
 
@@ -211,32 +211,32 @@ How to reset the application:
 
 Go to Application Settings.
 
-{{< image src="app1" >}}
+{{< image src="app1.png" >}}
 
 
 Press "Reset application config".
 
-{{< image src="app2" >}}
+{{< image src="app2.png" >}}
 
 
 Now go to the "Setup Wizard" section where you configured your server when you first launched the application.
 
-{{< image src="app3" >}}
+{{< image src="app3.png" >}}
 
 Tap "I already have a SelfPrivacy server!".
 
 (In the old version it might be called "Connect to an existing server").
 
-{{< image src="app4" >}}
+{{< image src="app4.png" >}}
 
 Next, follow the instructions in the app and enter the recovery key or code from another device where the SelfPrivacy app is installed.
 
 After installation, you will see some problems with Domain and DNS. The application will offer you to fix them. Accept the fixes.
 
-{{< image src="app5" >}}
+{{< image src="app5.png" >}}
 
 
-{{< image src="app6" >}}
+{{< image src="app6.png" >}}
 
 
 

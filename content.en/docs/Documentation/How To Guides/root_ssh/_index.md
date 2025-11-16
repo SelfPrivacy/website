@@ -88,7 +88,7 @@ To access your server's root shell you will have to generate your SSH key and ad
 7. Tap on the "Start" button.
 8. In a few minutes, you will be able to access your server's root shell via SSH.
 
-{{< image src="more" >}}
+{{< image src="more.png" >}}
 
 
 

@@ -35,7 +35,7 @@ Vaultwarden                          Bitwarden
 
 ## Recommended clients
 
-- WEB-interface: available after [setting up the SelfPrivacy server]({{< ref "docs/Getting started/_index.md" >}}), at `https://password.YOUR.DOMAIN`
+- WEB-interface: available after [setting up the SelfPrivacy server]({{< ref "docs/_index.md" >}}), at `https://password.YOUR.DOMAIN`
 - [Official Bitwarden clients](https://bitwarden.com/download/) (GNU/Linux, Windows, macOS, Android, iOS)
 
 ## Setting an admin token manually

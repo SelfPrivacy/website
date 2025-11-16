@@ -10,7 +10,7 @@ description: >
 
 Git is a feature-rich version control system that tracks changes in code and text files over time, widely used by programmers. For details, see [what is Git?](https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F)
 
-{{< image src="forgejo" >}}
+{{< image src="forgejo.png" >}}
 
 - [Official project website](https://forgejo.org/)
 - [Demo (requires registration)](https://try.next.forgejo.org/)
@@ -32,7 +32,7 @@ For details, [what is SSO and how to use it?](https://selfprivacy.org/blog/2025/
 
 ## Recommended clients
 
-- WEB-interface: available after [setting up the SelfPrivacy server]({{< ref "docs/Getting started/_index.md" >}}), at `https://git.YOUR.DOMAIN`
+- WEB-interface: available after [setting up the SelfPrivacy server]({{< ref "docs/_index.md" >}}), at `https://git.YOUR.DOMAIN`
 - [Official console git client](https://git-scm.com/downloads) (GNU/Linux, Windows, macOS, *unix)
 
 If you want a client with a graphical interface, you can choose it from [list of recommendations on the official website.](https://git-scm.com/download/gui/linux)

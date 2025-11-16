@@ -519,13 +519,13 @@ nixos-rebuild switch --flake .#default
 
 After system rebuild, open your SelfPrivacy app. You will see a Syncplay service appear in your Services list. It is disabled right now, so go ahead and enable it. You can also change the MOTD or disable chat function from the app now.
 
-{{< image src="deactivated_syncplay" >}}
-{{< image src="syncplay_settings" >}}
+{{< image src="deactivated_syncplay.png" >}}
+{{< image src="syncplay_settings.png" >}}
 
 
 You can now try it out by connecting a Syncplay client to your server, using `your.domain:8999`
 
-{{< image src="syncplay_client" >}}
+{{< image src="syncplay_client.png" >}}
 
 That's it! Now, you can read the reference below for more advanced topics.
 

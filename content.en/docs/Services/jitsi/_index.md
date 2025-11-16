@@ -10,7 +10,7 @@ description: >
 
 It is similar to proprietary services like Google Meet or Zoom, but unlike them, it does not have limitations in its free version.
 
-{{< image src="jitsi" >}}
+{{< image src="jitsi.png" >}}
 
 - [Official project website](https://jitsi.org/)
 - [Documentation](https://jitsi.github.io/handbook/docs/intro)
@@ -18,7 +18,7 @@ It is similar to proprietary services like Google Meet or Zoom, but unlike them,
 
 ## Recommended official clients
 
-- WEB-interface: available after [setting up the SelfPrivacy server]({{< ref "docs/Getting started/_index.md" >}}), at `https://meet.YOUR.DOMAIN`.
+- WEB-interface: available after [setting up the SelfPrivacy server]({{< ref "docs/_index.md" >}}), at `https://meet.YOUR.DOMAIN`.
 - [Android](https://f-droid.org/en/packages/org.jitsi.meet/)
 - [iOS](https://apps.apple.com/us/app/jitsi-meet/id1165103905)
 - [Flatpak](https://flathub.org/apps/org.jitsi.jitsi-meet)

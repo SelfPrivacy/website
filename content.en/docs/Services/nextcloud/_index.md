@@ -28,7 +28,7 @@ For details, [what is SSO and how to use it?](https://selfprivacy.org/blog/2025/
 
 ## Recommended clients
 
-- WEB-interface: available after [setting up the SelfPrivacy server]({{< ref "docs/Getting started/_index.md" >}}), at `https://cloud.YOUR.DOMAIN`
+- WEB-interface: available after [setting up the SelfPrivacy server]({{< ref "docs/_index.md" >}}), at `https://cloud.YOUR.DOMAIN`
 - [Official application](https://nextcloud.com/install/#install-clients) (GNU/Linux, Windows, macOS, Android, iOS)
 
 ## FAQ
@@ -49,15 +49,15 @@ We do not recommend it. The encryption keys are stored on the server, which make
 
 1. Open your Nextcloud, click on the contacts icon in the top right corner. Then click on "Install the Contacts app".
 
-{{< image src="nextcloud_add_contact" >}}
+{{< image src="nextcloud_add_contact.png" >}}
 
 2. Click "Download and enable".
 
-{{< image src="nextcloud_add_contact2" >}}
+{{< image src="nextcloud_add_contact2.png" >}}
 
 3. Now you have a new item in the menu.
 
-{{< image src="nextcloud_add_contact3" >}}
+{{< image src="nextcloud_add_contact3.png" >}}
 
 ### Adding Calendar
 
@@ -69,11 +69,11 @@ We do not recommend it. The encryption keys are stored on the server, which make
 
 4. Click "Download and enable".
 
-{{< image src="nextcloud_add_contact4" >}}
+{{< image src="nextcloud_add_contact4.png" >}}
 
 5. You now have another new item in the menu.
 
-{{< image src="nextcloud_add_contact5" >}}
+{{< image src="nextcloud_add_contact5.png" >}}
 
 ## Synchronizing Nextcloud Across Different Devices
 
@@ -102,12 +102,12 @@ How to set up synchronization for contacts and calendar? Instructions for differ
 
 5. A browser will open. You need to log into your Nextcloud account and grant access.
 
-{{< image src="nextcloud3" >}}
+{{< image src="nextcloud3.png" >}}
 
 6. Return to the DAVx⁵ app. For the name, enter the email address registered in your Nextcloud account settings.
 
 7. In the "Contact group method" section, choose "Groups are categories of contacts".
 
-{{< image src="nextcloud4" >}}
+{{< image src="nextcloud4.png" >}}
 
 8. Select the data you want to synchronize.

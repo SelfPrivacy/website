@@ -10,7 +10,7 @@ E-mail is a time-tested protocol that needs no introduction. A personal mail ser
 
 **Important!** [**Provider may be blocking email sending.**](#sending-email-does-not-work)
 
-{{< image src="roundcube" >}}
+{{< image src="roundcube.png" >}}
 
 ## About SSO integration
 
@@ -53,13 +53,13 @@ Username: `your_username@your.domain` (your full email address)
 
 ## Recommended E-mail Clients
 
-- WEB-interface "Roundcube": can be enabled after [setting up the SelfPrivacy server]({{< ref "docs/Getting started/_index.md" >}}). It will be accessible at `https://roundcube.YOUR.DOMAIN`
+- WEB-interface "Roundcube": can be enabled after [setting up the SelfPrivacy server]({{< ref "docs/_index.md" >}}). It will be accessible at `https://roundcube.YOUR.DOMAIN`
 (Use **full** email address as login: ```your_username@your.domain```)
 - [FairEmail](https://f-droid.org/packages/eu.faircode.email/) (Android)
 - [Mozilla Thunderbird](https://www.thunderbird.net) (GNU/Linux, Windows, MacOS)
 
 Configuration example for [Mozilla Thunderbird](https://www.thunderbird.net). Don't forget to click the "re-test" button after you have entered the correct configuration.
-{{< image src="thunderbird" >}}
+{{< image src="thunderbird.png" >}}
 
 ## What do we use as our email server?
 
