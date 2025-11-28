@@ -1,5 +1,13 @@
 @import "docsy_overrides";
 
+.sp-lead-img {
+  border-radius: .5rem;
+  max-width: 100%;
+  max-height: 80vh;
+  display: block;
+  margin: auto;
+}
+
 .sp-footer h2,
 .sp-footer h3,
 .sp-footer a.nav-link {
