@@ -230,6 +230,27 @@ a, a.btn-link {
   text-transform: uppercase;
 }
 
+.sp-screenshot-gallery {
+  padding: 2rem;
+  display: grid;
+  gap: 1rem;
+  &>img {
+    border: solid 1px gainsboro;
+    border-radius: .5rem;
+    grid-row: 1;
+    max-width: 100%;
+  }
+
+  @include media-breakpoint-down(xl) {
+    display: grid;
+    gap: 16px;
+    grid-template-columns: repeat(auto-fill, 30vh);
+    overflow-x: auto;
+    grid-auto-flow: column;
+    grid-auto-columns: 30vh;
+  }
+}
+
 // podcast
 .phrase {
   border-radius: 4px;
