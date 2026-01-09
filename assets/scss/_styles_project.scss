@@ -1,5 +1,13 @@
 @import "docsy_overrides";
 
+.sp-lead-img {
+  border-radius: .5rem;
+  max-width: 100%;
+  max-height: 80vh;
+  display: block;
+  margin: auto;
+}
+
 .sp-footer h2,
 .sp-footer h3,
 .sp-footer a.nav-link {
@@ -220,6 +228,27 @@ a, a.btn-link {
 .lang-selector > ul > .nav-item > .nav-link {
   padding: .5rem !important;
   text-transform: uppercase;
+}
+
+.sp-screenshot-gallery {
+  padding: 2rem;
+  display: grid;
+  gap: 1rem;
+  &>img {
+    border: solid 1px gainsboro;
+    border-radius: .5rem;
+    grid-row: 1;
+    max-width: 100%;
+  }
+
+  @include media-breakpoint-down(xl) {
+    display: grid;
+    gap: 16px;
+    grid-template-columns: repeat(auto-fill, 30vh);
+    overflow-x: auto;
+    grid-auto-flow: column;
+    grid-auto-columns: 30vh;
+  }
 }
 
 // podcast
