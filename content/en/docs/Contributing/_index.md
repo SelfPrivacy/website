@@ -1,18 +1,18 @@
 ---
-title: "How to contribute"
+title: "Contributing to SelfPrivacy"
 linkTitle: "Contributing"
 weight: 7
 date: 2026-04-23
 description: >
-    SelfPrivacy is an open-source project focused on **digital autonomy, privacy, and user-controlled infrastructure**.
+  You do not need to be a developer to help the project. 
+  There are many ways to contribute.
 ---
+
+SelfPrivacy is an open-source project focused on **digital autonomy, privacy, and user-controlled infrastructure**.
 
 We believe the internet should not require users to trust centralized platforms with their data. Instead, people should be able to run and control their own services.
 
-The project is built by a small distributed team, and contributions from the community are essential for its growth.
-
-You do not need to be a developer to help the project.  
-There are many ways to contribute.
+The project is built by a [small distributed team](https://selfprivacy.org/docs/about-us/team), and contributions from the community are essential for its growth.
 
 ## Ways to Contribute
 
@@ -34,22 +34,22 @@ SelfPrivacy uses a small but carefully chosen technology stack designed for reli
 
 ### NixOS
 
-SelfPrivacy servers run on **NixOS**.
+SelfPrivacy servers run on [NixOS](https://nixos.org/).
 
-NixOS allows us to describe infrastructure declaratively, which makes deployments reproducible and predictable.  
+NixOS allows us to describe infrastructure declaratively, which makes deployments reproducible and predictable. 
 This approach simplifies maintenance and makes automated server configuration possible.
 
 ### Flutter
 
-The SelfPrivacy application is written in **Flutter**, allowing us to maintain a single codebase across multiple platforms.
+The SelfPrivacy application is written in [Flutter](https://flutter.dev/), allowing us to maintain a single codebase across multiple platforms.
 
 ### Material You
 
-The interface follows **Material You** design principles to provide a modern and consistent user experience.
+The interface follows [Material You](https://m3.material.io/) design principles to provide a modern and consistent user experience.
 
 ### Forgejo
 
-We host our code on our own **Forgejo** instance. A Forgejo account is required not only for contributing code, but also for many other types of contributions.
+We host our code on our own [Forgejo](https://forgejo.org/) instance. A Forgejo account is required not only for contributing code, but also for many other types of contributions.
 
 With a Forgejo account you can:
 
@@ -62,36 +62,26 @@ With a Forgejo account you can:
 - review other contributions
 - comment on issues and pull requests
 
-[How to use Forgejo](https://forgejo.org/docs/latest/admin/installation/)
-
 ## How to Start Contributing Code
 
-To contribute code you need an account on our Forgejo instance.
+To contribute code you need an account on [our Forgejo instance](https://git.selfprivacy.org/). Registration is **manual** to prevent spam bots and avoid moderation overhead.
 
-Registration is **manual** to prevent spam bots and avoid moderation overhead.
-
-## Steps
-
-1. Join the contributor chat
+1. Join the contributor chat in Matrix `@dev:selfprivacy.org` or [Telegram](https://t.me/selfprivacy_dev)
 2. Tell us what you would like to work on
-3. A team member will create an account for you
+3. A [team](https://selfprivacy.org/about-us/team) member will create an account for you
 4. You will receive login credentials by email
 
 [Guide for Contributors](https://git.selfprivacy.org/SelfPrivacy/selfprivacy-rest-api/src/branch/master/CONTRIBUTING.md)
 
-[Telegram: @selfprivacy_dev](https://t.me/selfprivacy_dev)
-Matrix: @dev:selfprivacy.org 
-
 After that you can:
 
-- fork [repositories](https://git.selfprivacy.org/SelfPrivacy/selfprivacy.org.app)
+- fork [repositories](https://git.selfprivacy.org/explore/repos)
 - open pull requests
 - submit issues
 - propose documentation changes
 - participate in discussions
 
-If you are unsure where to start, check the open issues in the repositories.
-
+If you are unsure where to start, check the [open issues](https://git.selfprivacy.org/issues) in the repositories.
 
 ## How to Start Contributing Translations
 
@@ -99,7 +89,7 @@ Translations help make SelfPrivacy accessible to users around the world.
 
 We use [**Weblate**](https://weblate.selfprivacy.org/projects/selfprivacy/selfprivacy-app/) to manage localization.
 
-**New to Weblate?**
+### New to Weblate?
 
 If you are new to the platform, the guide [Weblate user documentation for translation contributors](https://docs.weblate.org/en/latest/user/basic.html) explains how to create suggestions, review translations, and work with translation components.
 
@@ -154,11 +144,10 @@ You can support SelfPrivacy by:
 - recommending SelfPrivacy to friends and communities
 
 Even simple reposts help more people discover the project.
-[Join the chat](https://t.me/selfprivacy_dev)
 
 ## Communication
 
-SelfPrivacy is maintained by a distributed team.
+SelfPrivacy is maintained by a [distributed team](http://selfprivacy.org/about-us/team).
 
 Most communication happens through:
 
@@ -172,7 +161,7 @@ If you are unsure who should review your work, simply ask in the contributor cha
 
 ## Using AI Tools
 
-AI tools can be useful for brainstorming, exploring ideas, and creating early prototypes.  
+AI tools can be useful for brainstorming, exploring ideas, and creating early prototypes.
 However, the SelfPrivacy project values **clarity, maintainability, and human understanding** of all contributions.
 
 We occasionally receive contributions that contain large amounts of unreviewed AI-generated code or documentation. This often introduces unnecessary complexity, incorrect assumptions, or security risks.
@@ -209,8 +198,4 @@ Our goal is not to discourage experimentation, but to ensure that the project re
 
 ## Thank You
 
-SelfPrivacy exists thanks to the work of contributors around the world.
-
-By contributing you help build tools that give people **control over their own digital infrastructure**.
-
-**Your infrastructure — your rules.**
+SelfPrivacy exists thanks to the work of contributors around the world. By contributing you help build tools that give people **control over their own digital infrastructure**.
