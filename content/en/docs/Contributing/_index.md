@@ -62,7 +62,7 @@ With a Forgejo account you can:
 - review other contributions
 - comment on issues and pull requests
 
-## Contributing Code
+## Code
 
 To contribute code you need an account on [our Forgejo instance](https://git.selfprivacy.org/). Registration is **manual** to prevent spam bots and avoid moderation overhead.
 
@@ -83,7 +83,7 @@ After that you can:
 
 If you are unsure where to start, check the [open issues](https://git.selfprivacy.org/issues) in the repositories.
 
-## Contributing Translations
+## Translations
 
 Translations help make SelfPrivacy accessible to users around the world.
 
@@ -102,7 +102,7 @@ You can contribute by:
 
 Even small corrections can significantly improve usability for speakers of your language.
 
-## Contributing Documentation
+## Documentation
 
 Good [documentation](https://selfprivacy.org/docs/theory/) makes SelfPrivacy accessible to more people.
 
@@ -116,7 +116,7 @@ You can help by:
 
 Documentation is stored in our repositories and updated through Forgejo pull requests.
 
-## Contributing Testing and QA
+## Testing and QA
 
 Testing helps us improve stability and detect problems early.
 
@@ -131,7 +131,7 @@ Bug reports can be submitted through the Forgejo issue tracker.
 
 Clear steps to reproduce issues are extremely helpful.
 
-## Contributing to Community and Outreach
+## Community and Outreach
 
 Open-source projects grow when people share them.
 
@@ -184,7 +184,7 @@ All submitted work must:
 - be **fully reviewed by the contributor**
 - be **understood by the contributor**
 - follow the project's existing architecture and coding standards
-- be **maintainable by human developers**
+- be **maintainable by human developeryours**
 
 Contributors should avoid submitting large blocks of AI-generated content without careful review and refinement.
 
