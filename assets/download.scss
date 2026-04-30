@@ -1,0 +1,61 @@
+.book-type-download main .book-page .book-article {
+    @media (min-width: 992px) {
+      padding: 6rem 12rem;
+    }
+    @media (min-width: 576px) {
+      padding: 6rem 6rem;
+    }
+}
+
+.sp-screenshot-gallery {
+  padding: 2rem;
+  display: grid;
+  gap: 1rem;
+  &>img {
+    border: solid 1px gainsboro;
+    border-radius: .5rem;
+    grid-row: 1;
+    max-width: 100%;
+  }
+
+ @media (min-width: 1200px) {
+    display: grid;
+    gap: 16px;
+    grid-template-columns: repeat(auto-fill, 30vh);
+    overflow-x: auto;
+    grid-auto-flow: column;
+    grid-auto-columns: 30vh;
+  }
+}
+
+.book-card.guide {
+  max-width: 50% !important;
+  padding: unset !important;
+  margin: 3rem 0 0 auto;
+  object {
+    max-width: 100%;
+    svg {
+      width: 50% !important;
+      height: auto !important;
+    }
+  };
+}
+
+.dl-links {
+  @media (min-width: 1120px) {
+    columns: 3;
+    text-align: center;
+  }
+  columns: 1;
+  a.book-btn cta {
+    display: inline-block;
+  }
+  a {
+    display: block;
+  }
+}
+
+.book-header nav {
+    display: flex;
+    justify-content: space-between;
+}

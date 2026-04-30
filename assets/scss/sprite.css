@@ -1,0 +1,36 @@
+.icon {
+  display: inline-block;
+  background-repeat: no-repeat;
+  background-image: url(sprite.svg);
+}
+.icon-apple {
+  width: 22px;
+  height: 28px;
+  background-position: 0 0;
+}
+.icon-windows {
+  width: 26px;
+  height: 28px;
+  background-position: -44px 0;
+}
+.icon-linux {
+  width: 25px;
+  height: 28px;
+  background-position: -88px 0;
+}
+.icon-file {
+  width: 24px;
+  height: 28px;
+  background-position: -132px 0;
+}
+.icon-android {
+  width: 32px;
+  height: 32px;
+  background-position: 0 -44px;
+}
+.icon-play3 {
+  width: 32px;
+  height: 32px;
+  background-position: 0 -92px;
+}
+

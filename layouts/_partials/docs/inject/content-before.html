@@ -1,0 +1,6 @@
+{{ if (eq .Section "docs") }}
+    <h1 class="title">{{ .Page.Title }}</h1>
+    <div class="reading-time">
+        {{ .ReadingTime }} minute read
+    </div>
+{{ end }}

@@ -1,3 +1,7 @@
+@import "./colors.scss";
+@import "./landing.scss";
+@import "./download.scss";
+
 html {
   font-family: Barlow, sans-serif;
   // todo
@@ -5,44 +9,280 @@ html {
   // see: https://developer.chrome.com/blog/font-fallbacks
 }
 
-h1 {
-  font-size: 3rem !important;
+hr {
+  margin: 0 $page-margin;
 }
 
-.cta {
-  font-size: 2rem !important;
-  line-height: 3rem !important;
-}
-
-h1, h2, h3, strong {
-  font-weight: 600 !important;
-}
-
-h1, h2, h3 {
-  margin-bottom: 0.5rem !important;
+a:link, a:visited {
+  text-decoration: underline 2px !important;
+  text-decoration-color: color-mix(in srgb, currentColor 25%, transparent) !important;
+  text-underline-offset: 4px !important;
 }
 
 section {
-  margin: 4rem 0 8rem 0;
+  padding: 4rem 0 0 0 !important;
 }
-.screenshots {
+
+.book-page {
+  margin-top: $page-margin;
+  padding: unset;
+  & > h1.title { // page title is set outside the .markdown container
+    font-size: 3rem;
+    font-weight: 700;
+    margin: $page-margin $page-margin 0;
+    @media (max-width: 1124px) {
+      margin-top: 4rem;
+    }
+  }
+}
+
+svg { // logo colors
+  @media (prefers-color-scheme: light) {
+    path#sp-logo-text {
+        fill: $gray !important;
+    }
+    path#sp-logo-icon {
+      fill: $gray !important;
+    }
+    path#sp-logo-keyhole {
+      fill: $accent !important;
+    }
+  }
+
+  @media (prefers-color-scheme: dark) {
+    path#sp-logo-text {
+        fill: $white !important;
+    }
+    path#sp-logo-icon {
+        fill: $gray !important;
+    }
+    path#sp-logo-keyhole {
+    fill: $accent !important;
+    }
+  }
+}
+
+.reading-time {
+  margin: 0 $page-margin 4rem;
   display: flex;
-  flex-direction: row;
-  height: 24rem;
-  margin: 4rem 0px;
+  font-weight: 600;
 }
 
-.screenshot {
-  max-height: 60vh;
-  width: auto
-}
+.markdown {
+  @media (max-width: 1120px) {
+    margin-top: 3rem;
+  }
 
-object {
-  mix-blend-mode: multiply;
-  max-width: 40ch;
+  & h2 {
+    font-size: 2.5rem;
+  }
+  & h3 {
+    font-size: 1.8rem;
+  }
+  & h2, & h3 {
+    margin-bottom: 0.5rem !important;
+    letter-spacing: -2%;
+  }
+  & h2, & h3, & strong {
+    font-weight: 600 !important;
+  }
+  & h4 {
+    font-size: 1.5rem;
+    font-weight: 600;
+  }
+  & ul, & ol, & details {
+    margin-left: 2rem !important;
+  }
+  & details summary {
+    line-height: 2rem !important;
+  }
+  & blockquote {
+    margin: 1rem $page-margin;
+    padding: 1rem !important;
+  }
+  & code {
+    font-family: OldTimeyCode, mono !important;
+    border: none !important;
+    border-radius: 0;
+    padding: 0;
+    font-weight: bold;
+  }
+  & pre {
+    margin: $page-margin;
+    border: none !important;
+    border-radius: unset !important;
+  }
+
+  & table tr {
+    &:nth-child(2n) {
+      background-color: unset !important;
+    }
+    & th, & td {
+      padding: .5rem 2rem .5rem 0 !important;
+      border: unset !important;
+      vertical-align: baseline;
+    }
+  }
+  
+  & .book-tabs {
+    margin: 1rem;
+    padding: 0 !important;
+    & ul, & ol {
+      margin: 0 !important;
+    }
+    & input[type="radio"]:checked + label {
+      border-bottom: none !important;
+      border-top: 2px solid $accent;
+      &, & + .book-tabs-content {
+        background-color: var(--gray-100);
+          @media (prefers-color-scheme: dark) {
+          a[href] {
+            color: var(--body-font-color) !important;
+          }
+      }
+      }
+    }
+  }
+
+  &.book-article > *,
+  &.book-post > * {
+    padding: 0 $page-margin;
+  }
+
+  .book-image input {
+    & + img {
+      max-width: 80% !important;
+    }
+
+    &:checked + img {
+      max-width: 100% !important;
+    }
+  }
 }
 
 .book-btn:hover {
-  background-color: var(--color-link) !important;
+  background-color: $sp-green !important;
   color: var(--body-background) !important;
+}
+
+.book-header {
+  top: 0;
+  background-color: $dark !important;
+  padding: .5rem;
+  position: fixed !important;
+  width: 100%;
+
+  & nav ul li>a {
+    font-weight: 600;
+    color: $accent !important;
+  }
+  img.book-icon {
+    filter: invert(100%) !important;
+  }
+}
+
+.error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 2rem;
+  padding: 1rem;
+  background-color: transparent;
+  border: lightgray solid .25rem;
+  border-radius: .5rem;
+  & > i {
+    color: lightgray;
+  }
+}
+
+.book-menu {
+  border-right: 1px solid var(--gray-100);
+  & .book-menu-content {
+    & > nav > ul > li > label > a {
+      font-weight: 600;
+    }
+    a.active {
+      font-weight: 700;
+      text-decoration: none !important;
+      &::after {
+        content: "•";
+      }
+    }
+  }
+}
+
+.book-search {
+  & input:focus {
+    outline: $accent solid 2px;
+    border: none;
+  }
+}
+
+.book-layout-landing {
+  margin: 0 !important;
+  main.container {
+    flex-direction: column;
+    max-width: unset !important;
+  }
+}
+
+footer {
+  &>div {
+    padding: 1rem $page-margin;
+  }
+  ul {
+    padding-left: 0;
+  }
+  li {
+    list-style-type: none;
+    margin: 0.3rem 0px;
+  }
+  nav {
+    padding: $page-margin;
+    background-color: #454640;
+    color: $accent;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    @media (min-width: 992px) {
+      flex-direction: row;
+    }
+    gap: 4rem;
+    a {
+      color: $accent !important;
+    }
+    h2, h3 {
+      font-weight: 650;
+    }
+  }
+}
+
+thead {
+  border-bottom: 3px solid var(--gray-200);
+}
+
+object {
+  color-scheme: light !important;
+}
+
+.book-brand {
+  width: 13rem;
+  display: block;
+  margin-bottom: unset;
+  nav {
+    align-items: center;
+  }
+}
+
+.book-footer {
+  font-size: unset;
+  padding-top: unset;
+}
+
+footer svg {
+  fill: currentColor !important;
+  height: 1rem;
+  width: 1rem;
 }

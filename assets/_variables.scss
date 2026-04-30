@@ -1,0 +1,84 @@
+/*
+
+Override variables from the theme here.
+
+*/
+
+@import "colors.scss";
+
+$page-margin: 2vw;
+
+:root {
+    --font-size: 20px !important;
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+        --body-background: #f1f3f1 !important;
+        --body-font-color: #222 !important;
+    }
+    body {
+        background-color: var(--body-background) !important;
+        color: var(--body-font-color) !important;
+    }
+    .reading-time {
+        background-color: var(--body-background) !important;
+    }
+    .markdown code {
+          background-color: #f1e2b6 !important;
+    }
+
+    .book-kind-section.book-type-docs {
+        background-color: $shade;
+    }
+
+    .book-toc-content, .book-article, .book-post {
+        background-color: var(--body-background);
+    }
+
+    .book-menu-content {
+        border-right: 1px solid #dee2e6;
+        background-color: $shade;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --body-background: #30312C !important;
+        --body-font-color: #f1f3f1 !important;
+        --gray-100: #454640 !important;
+    }
+    body {
+        background-color: var(--body-background) !important;
+        color: var(--body-font-color) !important;
+    }
+
+    .markdown code {
+          color: $accent !important;
+          background-color: var(--gray-100) !important;
+    }
+
+    .sp-service-card {
+        background-color: var(--gray-100) !important;
+    }
+
+    .sp-feature {
+        &.green {
+            background-color: #475a43 !important;
+        }
+        &.blue {
+            background-color: #344444 !important;
+        }
+        &.purple {
+            background-color: #523c4c !important;
+        }
+    }
+
+    .book-menu a.active {
+      color: $accent !important;
+    }
+
+    ul#book-search-results {
+        color: $accent;
+    }
+}

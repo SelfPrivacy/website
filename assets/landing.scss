@@ -1,0 +1,168 @@
+.lp {
+  &.lead {
+    display: flex;
+    flex-direction: column-reverse;
+    @media (min-width: 992px) {
+      flex-direction: row;
+      padding: 4rem 12rem !important;
+    }
+    padding: $page-margin !important;
+    justify-content: center;
+    align-content: center;
+    background-color: $dark;
+    gap: 2rem;
+    & h1 {
+      margin: 0 !important;
+      max-width: 30ch;
+    }
+    a {
+      text-decoration: none !important;
+    }
+    .img img {
+      max-height: 80vh !important;
+    }
+  }
+  & h1 {
+    font-weight: 500 !important;
+    font-size: 2.5rem !important;
+    color: $white !important;
+  }
+  &.services {
+    margin-top: 4rem;
+    h2 {
+      margin: 0 auto;
+      text-align: center;
+      font-weight: bolder;
+    }
+    .sp-service-container {
+      margin-top: 5rem;
+      h3 {
+        text-align: center;
+      }
+      .sp-services-row {
+        gap: 2rem;
+        min-height: 100%;
+        flex-wrap: wrap;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        margin-top: 2rem;
+      }
+    }
+  }
+
+  &.advantages {
+    row-gap: 0px;
+    &>h2 {
+      display: block;
+      position: sticky;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .sp-feature {
+      position: sticky;
+      top: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      margin: auto 0;
+      padding: 2rem;
+      &.green {
+        background-color: #e9f1da;
+      }
+      &.blue {
+        background-color: #e1eaea;
+      }
+      &.purple {
+        background-color: #ebe0e8;
+      }
+      & div {
+          max-width: 70ch;
+      }
+      @media (min-width: 576px) {
+        & {
+          flex-direction: row;
+        }
+        & div {
+          max-width: 40ch;
+        }
+      }
+    }
+  }
+}
+
+.sp-service-icon {
+  margin-top: -4rem;
+  min-height: 6rem;
+  min-width: 4rem;
+  max-width: 12rem;
+  max-height: 8rem;
+  margin-left: 2rem;
+  width: max-content;
+  & > .error {
+    min-height: 6rem;
+    min-width: 6rem;
+  }
+}
+
+.sp-feature-img {
+  min-height: 20rem;
+  min-width: 20rem;
+  max-width: 40rem;
+  max-height: 40rem;
+}
+
+.sp-service-card {
+  background-color: white;
+  box-shadow: 0 8px 8px rgba(0, 0, 0, 0.25);
+  border-radius: 10px;
+  border: none;
+  flex-grow: 1;
+  min-height: 100%;
+  margin-top: 10vh;
+  max-width: 20rem;
+  padding: 2rem;
+}
+
+a.sp-supported-by {
+    display: flex;
+    flex-direction: row;
+    margin: 2rem 0;
+    gap: .5rem;
+    padding: 0 !important;
+    color: $white !important;
+    img {
+        height: 3rem !important;
+    }
+    h4 {
+        margin: auto 0 !important;
+        padding: 0 !important;
+    }
+}
+
+.sp-feature {
+  position: sticky;
+  top: 0;
+  min-height: 100vh;
+}
+
+.cta {
+  font-size: 2rem !important;
+  line-height: 3rem !important;
+  color: $dark !important;
+  font-weight: 600;
+  background-color: $accent;
+  margin-top: 2rem;
+  padding: 0 1rem !important;
+  border: none !important;
+  border-radius: 3rem !important;
+  &:hover {
+    background-color: $sp-green !important;
+  }
+}
+
+object {
+  max-width: 40ch;
+}

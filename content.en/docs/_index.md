@@ -208,10 +208,10 @@ DigitalOcean has a [good guide](https://docs.digitalocean.com/products/networkin
 Here are the instructions for [Porkbun](https://porkbun.com), but you can use your domain registrar; the steps should be roughly similar.
 
 1. Go to the **Domain management panel**.
-{{< image src="porkbun.png" >}}
+{{< image src="porkbun.jpeg" >}}
 
 2. **Hover over** the purchased domain and click **DNS**.
-{{< image src="porkbun2.png" >}}
+{{< image src="porkbun2.jpeg" >}}
 
 3. In the Domain management panel, find the **Authoritative nameservers** setting.
 {{< image src="porkbun3.png" >}}
@@ -250,14 +250,14 @@ To manage the Domain, SelfPrivacy needs a `DNS provider` token, not a `Domain re
 1. Go to the [**Token management**](https://desec.io/tokens) tab.
 
 2. Click on the round **Plus** button in the upper right corner.
-{{< image src="desec.png" >}}
+{{< image src="desec_add_domain.png" >}}
 
 3. **Generate New Token** dialogue will be displayed. Enter any **Token name** you wish. Advanced settings are not required, so do not touch anything there.
 
 4. Click on **Save**.
 
 5. Make sure you save the token's **secret value** as it will only be displayed once.
-{{< image src="dncsec.png" >}}
+{{< image src="desec-tokenmanagement.png" >}}
 
 {{% /tab %}}
   {{% tab "Cloudflare" %}}
