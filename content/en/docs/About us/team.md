@@ -13,7 +13,7 @@ description: >
   Working on the SelfPrivacy server-side API and documentation. 
 - **[Inex Code](https://inex.rocks/)** *Full stack developer*
   Self-hosting is my passion and I want to make it more approachable for everyone.
-- **Nhnn**
+- **[nhnn](https://nhnn.dev)**
 - **Thary**
 - **Nevfy**
 
@@ -68,11 +68,6 @@ Their contributions remain an important part of the project's history.
 ## Contributors
 
 SelfPrivacy is an open-source project, and many people have contributed code, documentation, testing, and ideas.
-
-You can view the full list of contributors here:
-- [Forgejo contributors](https://git.selfprivacy.org/SelfPrivacy/selfprivacy.org.app/activity/contributors)
-- [GitHub contributors](https://github.com/SelfPrivacy/selfprivacy/graphs/contributors)
-
 If you would like to get involved, please visit [our contributor guide](https://selfprivacy.org/docs/contributing/).
 
 ## Translators
